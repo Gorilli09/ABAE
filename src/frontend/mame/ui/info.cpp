@@ -347,7 +347,7 @@ machine_static_info::machine_static_info(const ui_options &options, machine_conf
 			case IPT_DIPSWITCH: m_has_dips = true;          break;
 			case IPT_CONFIG:    m_has_configs = true;       break;
 			case IPT_KEYBOARD:  m_has_keyboard = true;      break;
-			case IPT_SERVICE:   m_has_test_switch = true;   break;
+			case IPT_TEST:   m_has_test_switch = true;   break;
 			default: break;
 			}
 			if (field.is_analog())

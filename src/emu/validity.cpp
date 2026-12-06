@@ -2455,7 +2455,7 @@ void validity_checker::validate_analog_input_field(const ioport_field &field)
 		osd_printf_error("Analog port with a default value (%X) out of the bitmask range (%X)\n", field.defvalue(), field.mask());
 
 	// tests for positional devices
-	if (field.type() == IPT_POSITIONAL || field.type() == IPT_POSITIONAL_V)
+	if (field.type() == IPT_ROTARY_X || field.type() == IPT_ROTARY_Y)
 	{
 		int shift;
 		for (shift = 0; shift <= 31 && (~field.mask() & (1 << shift)) != 0; shift++) { }
@@ -2501,7 +2501,7 @@ void validity_checker::validate_analog_input_field(const ioport_field &field)
 			osd_printf_error("Absolute analog port using PORT_WRAPS\n");
 	}
 
-	// tests for non IPT_POSITIONAL relative devices
+	// tests for non IPT_ROTARY_X relative devices
 	else
 	{
 		// relative devices do not use PORT_MINMAX

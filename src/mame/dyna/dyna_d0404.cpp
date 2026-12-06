@@ -463,7 +463,7 @@ static INPUT_PORTS_START( cm2005 ) // names from the switch test
 
 	PORT_START("IN1")
 	PORT_BIT( 0x0001, IP_ACTIVE_LOW, IPT_COIN1 ) // BIOS checks the pulse is longer than 1 frame and not longer than 16
-	PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_BILL1 ) // BIOS counts the presses
+	PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_BILL ) // BIOS counts the presses
 	PORT_BIT( 0x0004, IP_ACTIVE_LOW, IPT_COIN2 ) // BIOS checks the pulse is longer than 1 frame and not longer than 16
 	PORT_BIT( 0x0008, IP_ACTIVE_LOW, IPT_COIN3 )
 	PORT_BIT( 0x0010, IP_ACTIVE_LOW, IPT_UNKNOWN )

@@ -689,16 +689,16 @@ void menu_analog::find_fields()
 				bool use_autocenter = false;
 				switch (field.type())
 				{
-				case IPT_POSITIONAL:
-				case IPT_POSITIONAL_V:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 					use_autocenter = !field.analog_wraps();
 					break;
 
-				case IPT_AD_STICK_X:
-				case IPT_AD_STICK_Y:
-				case IPT_AD_STICK_Z:
-				case IPT_PADDLE:
-				case IPT_PADDLE_V:
+				case IPT_ANALOG_JOYSTICK_X:
+				case IPT_ANALOG_JOYSTICK_Y:
+				case IPT_ANALOG_JOYSTICK_Z:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 				case IPT_PEDAL:
 				case IPT_PEDAL2:
 				case IPT_PEDAL3:

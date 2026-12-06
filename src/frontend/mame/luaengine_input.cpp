@@ -298,17 +298,17 @@ void lua_engine::initialize_input(sol::table &emu)
 					luaL_error(s, "set_centerdelta is only applicable to analog fields");
 				switch (f.type())
 				{
-				case IPT_POSITIONAL:
-				case IPT_POSITIONAL_V:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 					if (f.analog_wraps())
 						luaL_error(s, "set_centerdelta is not applicable to wrapping fields");
 					break;
 
-				case IPT_AD_STICK_X:
-				case IPT_AD_STICK_Y:
-				case IPT_AD_STICK_Z:
-				case IPT_PADDLE:
-				case IPT_PADDLE_V:
+				case IPT_ANALOG_JOYSTICK_X:
+				case IPT_ANALOG_JOYSTICK_Y:
+				case IPT_ANALOG_JOYSTICK_Z:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 				case IPT_PEDAL:
 				case IPT_PEDAL2:
 				case IPT_PEDAL3:
@@ -434,16 +434,16 @@ void lua_engine::initialize_input(sol::table &emu)
 				bool use_autocenter = false;
 				switch (f.type())
 				{
-				case IPT_POSITIONAL:
-				case IPT_POSITIONAL_V:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 					use_autocenter = !f.analog_wraps();
 					break;
 
-				case IPT_AD_STICK_X:
-				case IPT_AD_STICK_Y:
-				case IPT_AD_STICK_Z:
-				case IPT_PADDLE:
-				case IPT_PADDLE_V:
+				case IPT_ANALOG_JOYSTICK_X:
+				case IPT_ANALOG_JOYSTICK_Y:
+				case IPT_ANALOG_JOYSTICK_Z:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 				case IPT_PEDAL:
 				case IPT_PEDAL2:
 				case IPT_PEDAL3:
@@ -463,16 +463,16 @@ void lua_engine::initialize_input(sol::table &emu)
 				bool use_autocenter = false;
 				switch (f.type())
 				{
-				case IPT_POSITIONAL:
-				case IPT_POSITIONAL_V:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 					use_autocenter = !f.analog_wraps();
 					break;
 
-				case IPT_AD_STICK_X:
-				case IPT_AD_STICK_Y:
-				case IPT_AD_STICK_Z:
-				case IPT_PADDLE:
-				case IPT_PADDLE_V:
+				case IPT_ANALOG_JOYSTICK_X:
+				case IPT_ANALOG_JOYSTICK_Y:
+				case IPT_ANALOG_JOYSTICK_Z:
+				case IPT_ROTARY_X:
+				case IPT_ROTARY_Y:
 				case IPT_PEDAL:
 				case IPT_PEDAL2:
 				case IPT_PEDAL3:

@@ -565,7 +565,7 @@
 		end
 
 		-- An INFINITE rotary knob (e.g. the TEMPO/PROGRAM wheel). A circular drag rotates the `finger_id`
-		-- element around the knob centre and steps the attached relative encoder (a wrapping IPT_POSITIONAL the
+		-- element around the knob centre and steps the attached relative encoder (a wrapping IPT_ROTARY_X the
 		-- device diffs wrap-aware). `finger_id` is repositioned every frame via set_bounds_callback; the running
 		-- angle accumulates without limit, so the finger just keeps going round and round.
 		-- Every rotary knob, for the per-frame finger update. MUST be declared before

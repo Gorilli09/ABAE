@@ -425,7 +425,7 @@ bits 0 and 1 ? I'll try to have another look when the sprites stuff is finished.
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_JOYSTICK_UP ) PORT_PLAYER(_n_) PORT_8WAY \
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_BUTTON1 ) PORT_PLAYER(_n_) \
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_BUTTON2 ) PORT_PLAYER(_n_) \
-	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_SERVICE##_n_ ) \
+	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_TEST##_n_ ) \
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_START##_n_ )
 
 

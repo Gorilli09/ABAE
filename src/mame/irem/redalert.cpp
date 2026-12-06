@@ -347,7 +347,7 @@ static INPUT_PORTS_START( panther )
 	PORT_START("VOLUM")
 	// vertical lever according to cabinet pic, no centering
 	// TODO: more akin to AD_STICK_Z? Verify in-game ranges
-	PORT_BIT( 0xff, 0x80, IPT_POSITIONAL_V ) PORT_SENSITIVITY(70) PORT_KEYDELTA(3) PORT_CENTERDELTA(0)
+	PORT_BIT( 0xff, 0x80, IPT_ROTARY_Y ) PORT_SENSITIVITY(70) PORT_KEYDELTA(3) PORT_CENTERDELTA(0)
 INPUT_PORTS_END
 
 static INPUT_PORTS_START( demoneye )

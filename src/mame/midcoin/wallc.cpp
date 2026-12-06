@@ -339,7 +339,7 @@ static INPUT_PORTS_START( wallc )
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_START1 ) //ok
 
 	PORT_START("DIAL")      // b400 - player position 8 bit analog input - value read is used as position of the player directly - what type of input is that ? DIAL ?
-	PORT_BIT( 0xff, 0x00, IPT_DIAL ) PORT_SENSITIVITY(50) PORT_KEYDELTA(3) PORT_REVERSE PORT_PLAYER(1)
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_SENSITIVITY(50) PORT_KEYDELTA(3) PORT_REVERSE PORT_PLAYER(1)
 
 	PORT_START("DSW1")      // b000
 	PORT_DIPNAME( 0x03, 0x01, DEF_STR( Lives ) )            PORT_DIPLOCATION("SW1:1,2")

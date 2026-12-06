@@ -1503,28 +1503,28 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[0] |= DIR_RIGHT;
 				break;
 
-			case IPT_JOYSTICKLEFT_UP:
+			case IPT_LEFTJOYSTICK_UP:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].ways = field.way();
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[1] |= DIR_UP;
 				break;
-			case IPT_JOYSTICKLEFT_DOWN:
+			case IPT_LEFTJOYSTICK_DOWN:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].ways = field.way();
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[1] |= DIR_DOWN;
 				break;
-			case IPT_JOYSTICKLEFT_LEFT:
+			case IPT_LEFTJOYSTICK_LEFT:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].ways = field.way();
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[1] |= DIR_LEFT;
 				break;
-			case IPT_JOYSTICKLEFT_RIGHT:
+			case IPT_LEFTJOYSTICK_RIGHT:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
@@ -1532,28 +1532,28 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[1] |= DIR_RIGHT;
 				break;
 
-			case IPT_JOYSTICKRIGHT_UP:
+			case IPT_RIGHTJOYSTICK_UP:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].ways = field.way();
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[2] |= DIR_UP;
 				break;
-			case IPT_JOYSTICKRIGHT_DOWN:
+			case IPT_RIGHTJOYSTICK_DOWN:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].ways = field.way();
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[2] |= DIR_DOWN;
 				break;
-			case IPT_JOYSTICKRIGHT_LEFT:
+			case IPT_RIGHTJOYSTICK_LEFT:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].ways = field.way();
 				control_info[field.player() * CTRL_COUNT + ctrl_type].helper[2] |= DIR_LEFT;
 				break;
-			case IPT_JOYSTICKRIGHT_RIGHT:
+			case IPT_RIGHTJOYSTICK_RIGHT:
 				ctrl_type = CTRL_DIGITAL_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "joy";
 				control_info[field.player() * CTRL_COUNT + ctrl_type].player = field.player() + 1;
@@ -1562,9 +1562,9 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				break;
 
 			// map analog inputs
-			case IPT_AD_STICK_X:
-			case IPT_AD_STICK_Y:
-			case IPT_AD_STICK_Z:
+			case IPT_ANALOG_JOYSTICK_X:
+			case IPT_ANALOG_JOYSTICK_Y:
+			case IPT_ANALOG_JOYSTICK_Z:
 				ctrl_analog = true;
 				ctrl_type = CTRL_ANALOG_JOYSTICK;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "stick";
@@ -1572,8 +1572,8 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				control_info[field.player() * CTRL_COUNT + ctrl_type].analog = true;
 				break;
 
-			case IPT_PADDLE:
-			case IPT_PADDLE_V:
+			case IPT_ROTARY_X:
+			case IPT_ROTARY_Y:
 				ctrl_analog = true;
 				ctrl_type = CTRL_ANALOG_PADDLE;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "paddle";
@@ -1600,8 +1600,8 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				control_info[field.player() * CTRL_COUNT + ctrl_type].analog = true;
 				break;
 
-			case IPT_POSITIONAL:
-			case IPT_POSITIONAL_V:
+			case IPT_ROTARY_X:
+			case IPT_ROTARY_Y:
 				ctrl_analog = true;
 				ctrl_type = CTRL_ANALOG_POSITIONAL;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "positional";
@@ -1609,8 +1609,8 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				control_info[field.player() * CTRL_COUNT + ctrl_type].analog = true;
 				break;
 
-			case IPT_DIAL:
-			case IPT_DIAL_V:
+			case IPT_ROTARY_X:
+			case IPT_ROTARY_Y:
 				ctrl_analog = true;
 				ctrl_type = CTRL_ANALOG_DIAL;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "dial";
@@ -1618,8 +1618,8 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				control_info[field.player() * CTRL_COUNT + ctrl_type].analog = true;
 				break;
 
-			case IPT_TRACKBALL_X:
-			case IPT_TRACKBALL_Y:
+			case IPT_ROTARY_X:
+			case IPT_ROTARY_Y:
 				ctrl_analog = true;
 				ctrl_type = CTRL_ANALOG_TRACKBALL;
 				control_info[field.player() * CTRL_COUNT + ctrl_type].type = "trackball";
@@ -1696,7 +1696,7 @@ void output_input(std::ostream &out, const ioport_list &portlist)
 				break;
 
 			// additional types
-			case IPT_SERVICE:
+			case IPT_TEST:
 				service = true;
 				break;
 

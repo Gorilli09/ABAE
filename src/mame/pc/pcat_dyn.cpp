@@ -134,10 +134,10 @@ static INPUT_PORTS_START( pcat_dyn )
 	// M,N,Numpad 6 -- Hang
 	// Enter,Numpad 4 -- 5 Credits
 	PORT_START("pc_keyboard_0")
-	PORT_BIT(0x0200, IP_ACTIVE_HIGH, IPT_SERVICE) PORT_NAME("Bookkeeping")
+	PORT_BIT(0x0200, IP_ACTIVE_HIGH, IPT_TEST) PORT_NAME("Bookkeeping")
 
 	PORT_START("pc_keyboard_1")
-	PORT_BIT(0x1000, IP_ACTIVE_HIGH, IPT_BILL1)
+	PORT_BIT(0x1000, IP_ACTIVE_HIGH, IPT_BILL)
 
 	PORT_START("pc_keyboard_2")
 	// Don't use IPT_BUTTON1 or the mouse axes are mapped incorrectly

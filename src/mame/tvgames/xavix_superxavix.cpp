@@ -1825,7 +1825,7 @@ static INPUT_PORTS_START( tmy_thom )
 	PORT_CONFSETTING(    0x02, "AC Adapter" )
 
 	PORT_START("WHEEL")
-	PORT_BIT( 0xff, 0x00, IPT_DIAL ) PORT_NAME("Drive Wheel") PORT_SENSITIVITY(100) PORT_KEYDELTA(1)
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_NAME("Drive Wheel") PORT_SENSITIVITY(100) PORT_KEYDELTA(1)
 
 	PORT_INCLUDE(superxavix_battery_status)
 	PORT_INCLUDE(xavix_hard_power_control)

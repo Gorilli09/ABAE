@@ -44,7 +44,7 @@ static INPUT_PORTS_START(cpc_symbiface2)
 
 	// TODO: mouse scroll wheel support
 //  PORT_START("sf2_mouse_scroll")
-//  PORT_BIT(0x1f , 0, IPT_TRACKBALL_Y)
+//  PORT_BIT(0x1f , 0, IPT_ROTARY_Y)
 //  PORT_SENSITIVITY(100)
 //  PORT_KEYDELTA(10)
 //  PORT_PLAYER(1)

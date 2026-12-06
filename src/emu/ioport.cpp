@@ -1852,13 +1852,11 @@ time_t ioport_manager::initialize()
 		port.second->init_live_state();
 
 	// handle autoselection of devices
-	init_autoselect_devices({ IPT_AD_STICK_X,  IPT_AD_STICK_Y,   IPT_AD_STICK_Z }, OPTION_ADSTICK_DEVICE,    "analog joystick");
-	init_autoselect_devices({ IPT_PADDLE,      IPT_PADDLE_V },                     OPTION_PADDLE_DEVICE,     "paddle");
+	init_autoselect_devices({ IPT_ANALOG_JOYSTICK_X,  IPT_ANALOG_JOYSTICK_Y,   IPT_ANALOG_JOYSTICK_Z }, OPTION_ANALOGJOYSTICK_DEVICE,    "analog joystick");
 	init_autoselect_devices({ IPT_PEDAL,       IPT_PEDAL2,       IPT_PEDAL3 },     OPTION_PEDAL_DEVICE,      "pedal");
-	init_autoselect_devices({ IPT_LIGHTGUN_X,  IPT_LIGHTGUN_Y },                   OPTION_LIGHTGUN_DEVICE,   "lightgun");
-	init_autoselect_devices({ IPT_POSITIONAL,  IPT_POSITIONAL_V },                 OPTION_POSITIONAL_DEVICE, "positional");
-	init_autoselect_devices({ IPT_DIAL,        IPT_DIAL_V },                       OPTION_DIAL_DEVICE,       "dial");
-	init_autoselect_devices({ IPT_TRACKBALL_X, IPT_TRACKBALL_Y },                  OPTION_TRACKBALL_DEVICE,  "trackball");
+	init_autoselect_devices({ IPT_WHEEL,      IPT_WHEEL_V },                     OPTION_WHEEL_DEVICE,     "paddle");
+	init_autoselect_devices({ IPT_LIGHTGUN_X,  IPT_LIGHTGUN_Y },                   OPTION_LIGHTGUN_DEVICE,   "lightgun");Z
+	init_autoselect_devices({ IPT_ROTARY_X, IPT_ROTARY_Y },                  OPTION_ROTARY_DEVICE,  "rotary");
 	init_autoselect_devices({ IPT_MOUSE_X,     IPT_MOUSE_Y },                      OPTION_MOUSE_DEVICE,      "mouse");
 
 	// register callbacks for when we load configurations
@@ -3584,11 +3582,11 @@ analog_field::analog_field(ioport_field &field) :
 	switch (field.type())
 	{
 		// paddles and analog joysticks are absolute and autocenter
-		case IPT_AD_STICK_X:
-		case IPT_AD_STICK_Y:
-		case IPT_AD_STICK_Z:
-		case IPT_PADDLE:
-		case IPT_PADDLE_V:
+		case IPT_ANALOG_JOYSTICK_X:
+		case IPT_ANALOG_JOYSTICK_Y:
+		case IPT_ANALOG_JOYSTICK_Z:
+		case IPT_ROTARY_X:
+		case IPT_ROTARY_Y:
 			m_absolute = true;
 			m_autocenter = true;
 			m_interpolate = !field.analog_reset();
@@ -3615,8 +3613,8 @@ analog_field::analog_field(ioport_field &field) :
 
 		// positional devices are absolute, but can also wrap like relative devices
 		// set each position to be 512 units
-		case IPT_POSITIONAL:
-		case IPT_POSITIONAL_V:
+		case IPT_ROTARY_X:
+		case IPT_ROTARY_Y:
 			m_positionalscale = compute_scale(field.maxval(), osd::input_device::ABSOLUTE_MAX - osd::input_device::ABSOLUTE_MIN);
 			m_adjmin = 0;
 			m_adjmax = field.maxval() - 1;
@@ -3628,10 +3626,10 @@ analog_field::analog_field(ioport_field &field) :
 		// these have fixed "min" and "max" values based on how many bits are in the port
 		// in addition, we set the wrap around min/max values to 512 * the min/max values
 		// this takes into account the mapping that one mouse unit ~= 512 analog units
-		case IPT_DIAL:
-		case IPT_DIAL_V:
-		case IPT_TRACKBALL_X:
-		case IPT_TRACKBALL_Y:
+		case IPT_ROTARY_X:
+		case IPT_ROTARY_Y:
+		case IPT_ROTARY_X:
+		case IPT_ROTARY_Y:
 		case IPT_MOUSE_X:
 		case IPT_MOUSE_Y:
 			m_absolute = false;
@@ -3711,7 +3709,7 @@ analog_field::analog_field(ioport_field &field) :
 			if (m_wraps)
 			{
 				// FIXME: positional needs -1, using osd::input_device::RELATIVE_PER_PIXEL skips a position (and reads outside the table array)
-				if (field.type() == IPT_POSITIONAL || field.type() == IPT_POSITIONAL_V)
+				if (field.type() == IPT_ROTARY_X || field.type() == IPT_ROTARY_Y)
 					m_reverse_val--;
 				else
 					m_reverse_val -= osd::input_device::RELATIVE_PER_PIXEL;

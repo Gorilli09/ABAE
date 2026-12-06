@@ -575,7 +575,7 @@ void cntsteer_state::cntsteer_main_irq_w(uint8_t data)
 }
 
 /* Convert weird input handling with MAME standards.*/
-// TODO: convert to IPT_POSITIONAL
+// TODO: convert to IPT_ROTARY_X
 uint8_t cntsteer_state::cntsteer_adx_r()
 {
 	uint8_t res = 0, adx_val;
@@ -789,7 +789,7 @@ static INPUT_PORTS_START( cntsteer )
 	PORT_DIPSETTING(    0x00, DEF_STR( On ) )
 
 	PORT_START("AN_STEERING")
-	PORT_BIT( 0xff, 0x80, IPT_AD_STICK_X ) PORT_MINMAX(0x00,0xff) PORT_SENSITIVITY(10) PORT_KEYDELTA(100)
+	PORT_BIT( 0xff, 0x80, IPT_ANALOG_JOYSTICK_X ) PORT_MINMAX(0x00,0xff) PORT_SENSITIVITY(10) PORT_KEYDELTA(100)
 
 	PORT_START("COINS")
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_COIN1 ) PORT_IMPULSE(1) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(cntsteer_state::coin_inserted), 0)

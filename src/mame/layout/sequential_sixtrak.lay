@@ -1176,7 +1176,7 @@ copyright-holders:m1macrophage
 			local field = get_port_field(port_name)
 			if not field or not field.analog_wraps then
 				emu.print_error("Encoder port '" .. port_name .."' must either be " ..
-					"an IPT_ADJUSTER or IPT_POSITIONAL[_V], and it must use PORT_WRAPS.")
+					"an IPT_ADJUSTER or IPT_ROTARY_X[_V], and it must use PORT_WRAPS.")
 				return
 			end
 			add_knob_internal(view, clickarea_id, field, scale, drag_direction, dot_id)

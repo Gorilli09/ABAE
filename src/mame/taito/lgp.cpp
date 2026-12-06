@@ -290,7 +290,7 @@ static INPUT_PORTS_START( lgp )
 
 
 	PORT_START("IN0")
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_SERVICE )   /* Manual says service switch simply increases credit count. */
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_TEST )   /* Manual says service switch simply increases credit count. */
 	PORT_BIT( 0x02, IP_ACTIVE_HIGH, IPT_TILT )
 	PORT_BIT( 0x04, IP_ACTIVE_HIGH, IPT_UNKNOWN )
 	PORT_BIT( 0x08, IP_ACTIVE_HIGH, IPT_UNKNOWN )

@@ -142,7 +142,7 @@ static INPUT_PORTS_START(wsa1r_cpanel)
 	// Wire 0xD7, a relative encoder: the packet is [0xD7, signed detent count]
 	// and is never de-duplicated.  The rack has one data dial.
 	PORT_START("CP_DIAL")
-	PORT_BIT(0xff, 0x00, IPT_DIAL) PORT_SENSITIVITY(25) PORT_KEYDELTA(1) PORT_NAME("DATA ENTRY DIAL")
+	PORT_BIT(0xff, 0x00, IPT_ROTARY_X) PORT_SENSITIVITY(25) PORT_KEYDELTA(1) PORT_NAME("DATA ENTRY DIAL")
 
 	// The same wheel, dragged by the layout widget.  It is a separate adjuster
 	// because writing an analog field from Lua detaches it from the input system
@@ -545,7 +545,7 @@ TIMER_CALLBACK_MEMBER(wsa1r_cpanel_device::scan_tick)
 	// Wire 0xD7, the DATA ENTRY DIAL.  Sent as a SIGNED STEP -- see the ioport comment for
 	// why, and for the fact that this is inference and not decode.
 	//
-	// TWO controls feed one wheel: the IPT_DIAL (keys and the mouse axis, 256 positions)
+	// TWO controls feed one wheel: the IPT_ROTARY_X (keys and the mouse axis, 256 positions)
 	// and the layout's drag adjuster (0..100, wrapped by the script).  Both are relative,
 	// so their deltas simply add; neither one's absolute value means anything.
 	{
@@ -564,7 +564,7 @@ TIMER_CALLBACK_MEMBER(wsa1r_cpanel_device::scan_tick)
 //-------------------------------------------------
 //  one relative control's movement since the last scan
 //
-//  Wrap-aware, because both fields wrap: the IPT_DIAL at 256 and the layout's
+//  Wrap-aware, because both fields wrap: the IPT_ROTARY_X at 256 and the layout's
 //  adjuster at 101 (the script does `user_value = (user_value + n) % 101`).  The
 //  first read only ADOPTS the position -- a step reported before the firmware is
 //  servicing the link would sit in the queue and block every later request.

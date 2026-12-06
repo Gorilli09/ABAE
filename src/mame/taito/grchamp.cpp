@@ -663,7 +663,7 @@ static INPUT_PORTS_START( grchamp )
 	//mask,default,type,sensitivity,delta,min,max
 
 	PORT_START("WHEEL")
-	PORT_BIT( 0xff, 0x00, IPT_DIAL ) PORT_SENSITIVITY(25) PORT_KEYDELTA(5) PORT_REVERSE
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_SENSITIVITY(25) PORT_KEYDELTA(5) PORT_REVERSE
 	//mask,default,type,sensitivity,delta,min,max
 
 	PORT_START("DSWA")

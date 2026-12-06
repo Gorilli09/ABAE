@@ -195,11 +195,11 @@ void joystick_assignment_helper::add_directional_assignments(
 	{
 		// use this for horizontal axis movement
 		input_seq const xseq(make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, xaxis));
-		assignments.emplace_back(IPT_PADDLE,       SEQ_TYPE_STANDARD, xseq);
-		assignments.emplace_back(IPT_POSITIONAL,   SEQ_TYPE_STANDARD, xseq);
-		assignments.emplace_back(IPT_DIAL,         SEQ_TYPE_STANDARD, xseq);
-		assignments.emplace_back(IPT_TRACKBALL_X,  SEQ_TYPE_STANDARD, xseq);
-		assignments.emplace_back(IPT_AD_STICK_X,   SEQ_TYPE_STANDARD, xseq);
+		assignments.emplace_back(IPT_ROTARY_X,       SEQ_TYPE_STANDARD, xseq);
+		assignments.emplace_back(IPT_ROTARY_X,   SEQ_TYPE_STANDARD, xseq);
+		assignments.emplace_back(IPT_ROTARY_X,         SEQ_TYPE_STANDARD, xseq);
+		assignments.emplace_back(IPT_ROTARY_X,  SEQ_TYPE_STANDARD, xseq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_X,   SEQ_TYPE_STANDARD, xseq);
 		assignments.emplace_back(IPT_LIGHTGUN_X,   SEQ_TYPE_STANDARD, xseq);
 
 		// use it for the main left/right control, too
@@ -280,11 +280,11 @@ void joystick_assignment_helper::add_directional_assignments(
 	{
 		// use this for vertical axis movement
 		input_seq const yseq(make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, yaxis));
-		assignments.emplace_back(IPT_PADDLE_V,     SEQ_TYPE_STANDARD, yseq);
-		assignments.emplace_back(IPT_POSITIONAL_V, SEQ_TYPE_STANDARD, yseq);
-		assignments.emplace_back(IPT_DIAL_V,       SEQ_TYPE_STANDARD, yseq);
-		assignments.emplace_back(IPT_TRACKBALL_Y,  SEQ_TYPE_STANDARD, yseq);
-		assignments.emplace_back(IPT_AD_STICK_Y,   SEQ_TYPE_STANDARD, yseq);
+		assignments.emplace_back(IPT_ROTARY_Y,     SEQ_TYPE_STANDARD, yseq);
+		assignments.emplace_back(IPT_ROTARY_Y, SEQ_TYPE_STANDARD, yseq);
+		assignments.emplace_back(IPT_ROTARY_Y,       SEQ_TYPE_STANDARD, yseq);
+		assignments.emplace_back(IPT_ROTARY_Y,  SEQ_TYPE_STANDARD, yseq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_Y,   SEQ_TYPE_STANDARD, yseq);
 		assignments.emplace_back(IPT_LIGHTGUN_Y,   SEQ_TYPE_STANDARD, yseq);
 
 		// use it for the main up/down control, too
@@ -345,41 +345,41 @@ void joystick_assignment_helper::add_directional_assignments(
 		if (ITEM_ID_INVALID != leftswitch)
 		{
 			input_seq const leftseq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, leftswitch));
-			assignments.emplace_back(IPT_PADDLE,       SEQ_TYPE_DECREMENT, leftseq);
-			assignments.emplace_back(IPT_POSITIONAL,   SEQ_TYPE_DECREMENT, leftseq);
-			assignments.emplace_back(IPT_DIAL,         SEQ_TYPE_DECREMENT, leftseq);
-			assignments.emplace_back(IPT_TRACKBALL_X,  SEQ_TYPE_DECREMENT, leftseq);
-			assignments.emplace_back(IPT_AD_STICK_X,   SEQ_TYPE_DECREMENT, leftseq);
+			assignments.emplace_back(IPT_ROTARY_X,       SEQ_TYPE_DECREMENT, leftseq);
+			assignments.emplace_back(IPT_ROTARY_X,   SEQ_TYPE_DECREMENT, leftseq);
+			assignments.emplace_back(IPT_ROTARY_X,         SEQ_TYPE_DECREMENT, leftseq);
+			assignments.emplace_back(IPT_ROTARY_X,  SEQ_TYPE_DECREMENT, leftseq);
+			assignments.emplace_back(IPT_ANALOG_JOYSTICK_X,   SEQ_TYPE_DECREMENT, leftseq);
 			assignments.emplace_back(IPT_LIGHTGUN_X,   SEQ_TYPE_DECREMENT, leftseq);
 		}
 		if (ITEM_ID_INVALID != rightswitch)
 		{
 			input_seq const rightseq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, rightswitch));
-			assignments.emplace_back(IPT_PADDLE,       SEQ_TYPE_INCREMENT, rightseq);
-			assignments.emplace_back(IPT_POSITIONAL,   SEQ_TYPE_INCREMENT, rightseq);
-			assignments.emplace_back(IPT_DIAL,         SEQ_TYPE_INCREMENT, rightseq);
-			assignments.emplace_back(IPT_TRACKBALL_X,  SEQ_TYPE_INCREMENT, rightseq);
-			assignments.emplace_back(IPT_AD_STICK_X,   SEQ_TYPE_INCREMENT, rightseq);
+			assignments.emplace_back(IPT_ROTARY_X,       SEQ_TYPE_INCREMENT, rightseq);
+			assignments.emplace_back(IPT_ROTARY_X,   SEQ_TYPE_INCREMENT, rightseq);
+			assignments.emplace_back(IPT_ROTARY_X,         SEQ_TYPE_INCREMENT, rightseq);
+			assignments.emplace_back(IPT_ROTARY_X,  SEQ_TYPE_INCREMENT, rightseq);
+			assignments.emplace_back(IPT_ANALOG_JOYSTICK_X,   SEQ_TYPE_INCREMENT, rightseq);
 			assignments.emplace_back(IPT_LIGHTGUN_X,   SEQ_TYPE_INCREMENT, rightseq);
 		}
 		if (ITEM_ID_INVALID != upswitch)
 		{
 			input_seq const upseq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, upswitch));
-			assignments.emplace_back(IPT_PADDLE_V,     SEQ_TYPE_DECREMENT, upseq);
-			assignments.emplace_back(IPT_POSITIONAL_V, SEQ_TYPE_DECREMENT, upseq);
-			assignments.emplace_back(IPT_DIAL_V,       SEQ_TYPE_DECREMENT, upseq);
-			assignments.emplace_back(IPT_TRACKBALL_Y,  SEQ_TYPE_DECREMENT, upseq);
-			assignments.emplace_back(IPT_AD_STICK_Y,   SEQ_TYPE_DECREMENT, upseq);
+			assignments.emplace_back(IPT_ROTARY_Y,     SEQ_TYPE_DECREMENT, upseq);
+			assignments.emplace_back(IPT_ROTARY_Y, SEQ_TYPE_DECREMENT, upseq);
+			assignments.emplace_back(IPT_ROTARY_Y,       SEQ_TYPE_DECREMENT, upseq);
+			assignments.emplace_back(IPT_ROTARY_Y,  SEQ_TYPE_DECREMENT, upseq);
+			assignments.emplace_back(IPT_ANALOG_JOYSTICK_Y,   SEQ_TYPE_DECREMENT, upseq);
 			assignments.emplace_back(IPT_LIGHTGUN_Y,   SEQ_TYPE_DECREMENT, upseq);
 		}
 		if (ITEM_ID_INVALID != downswitch)
 		{
 			input_seq const downseq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, downswitch));
-			assignments.emplace_back(IPT_PADDLE_V,     SEQ_TYPE_INCREMENT, downseq);
-			assignments.emplace_back(IPT_POSITIONAL_V, SEQ_TYPE_INCREMENT, downseq);
-			assignments.emplace_back(IPT_DIAL_V,       SEQ_TYPE_INCREMENT, downseq);
-			assignments.emplace_back(IPT_TRACKBALL_Y,  SEQ_TYPE_INCREMENT, downseq);
-			assignments.emplace_back(IPT_AD_STICK_Y,   SEQ_TYPE_INCREMENT, downseq);
+			assignments.emplace_back(IPT_ROTARY_Y,     SEQ_TYPE_INCREMENT, downseq);
+			assignments.emplace_back(IPT_ROTARY_Y, SEQ_TYPE_INCREMENT, downseq);
+			assignments.emplace_back(IPT_ROTARY_Y,       SEQ_TYPE_INCREMENT, downseq);
+			assignments.emplace_back(IPT_ROTARY_Y,  SEQ_TYPE_INCREMENT, downseq);
+			assignments.emplace_back(IPT_ANALOG_JOYSTICK_Y,   SEQ_TYPE_INCREMENT, downseq);
 			assignments.emplace_back(IPT_LIGHTGUN_Y,   SEQ_TYPE_INCREMENT, downseq);
 		}
 	}
@@ -522,21 +522,21 @@ void joystick_assignment_helper::add_twin_stick_assignments(
 
 	// now add collected assignments
 	if (!leftleftseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKLEFT_LEFT, SEQ_TYPE_STANDARD, leftleftseq);
+		assignments.emplace_back(IPT_LEFTJOYSTICK_LEFT, SEQ_TYPE_STANDARD, leftleftseq);
 	if (!leftrightseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKLEFT_RIGHT, SEQ_TYPE_STANDARD, leftrightseq);
+		assignments.emplace_back(IPT_LEFTJOYSTICK_RIGHT, SEQ_TYPE_STANDARD, leftrightseq);
 	if (!leftupseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKLEFT_UP, SEQ_TYPE_STANDARD, leftupseq);
+		assignments.emplace_back(IPT_LEFTJOYSTICK_UP, SEQ_TYPE_STANDARD, leftupseq);
 	if (!leftdownseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKLEFT_DOWN, SEQ_TYPE_STANDARD, leftdownseq);
+		assignments.emplace_back(IPT_LEFTJOYSTICK_DOWN, SEQ_TYPE_STANDARD, leftdownseq);
 	if (!rightleftseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKRIGHT_LEFT, SEQ_TYPE_STANDARD, rightleftseq);
+		assignments.emplace_back(IPT_RIGHTJOYSTICK_LEFT, SEQ_TYPE_STANDARD, rightleftseq);
 	if (!rightrightseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKRIGHT_RIGHT, SEQ_TYPE_STANDARD, rightrightseq);
+		assignments.emplace_back(IPT_RIGHTJOYSTICK_RIGHT, SEQ_TYPE_STANDARD, rightrightseq);
 	if (!rightupseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKRIGHT_UP, SEQ_TYPE_STANDARD, rightupseq);
+		assignments.emplace_back(IPT_RIGHTJOYSTICK_UP, SEQ_TYPE_STANDARD, rightupseq);
 	if (!rightdownseq.empty())
-		assignments.emplace_back(IPT_JOYSTICKRIGHT_DOWN, SEQ_TYPE_STANDARD, rightdownseq);
+		assignments.emplace_back(IPT_RIGHTJOYSTICK_DOWN, SEQ_TYPE_STANDARD, rightdownseq);
 }
 
 

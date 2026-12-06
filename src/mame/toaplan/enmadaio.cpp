@@ -254,7 +254,7 @@ static INPUT_PORTS_START( enmadaio )
 	PORT_DIPSETTING(      0x0000, DEF_STR( On ) )
 
 	PORT_START("UNK")
-	PORT_BIT( 0xff, 0x00, IPT_DIAL ) PORT_SENSITIVITY(30) PORT_KEYDELTA(15) // this is the sensor, not sure what it measures, pulse / heartbeat?
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_SENSITIVITY(30) PORT_KEYDELTA(15) // this is the sensor, not sure what it measures, pulse / heartbeat?
 	PORT_DIPNAME( 0x0100, 0x0100, "Freeze" ) // not sure
 	PORT_DIPSETTING(      0x0100, DEF_STR( Off ) )
 	PORT_DIPSETTING(      0x0000, DEF_STR( On ) )

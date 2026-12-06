@@ -1542,7 +1542,7 @@ void gms_prot_customs_state::smatch03_mem(address_map &map)
 		PORT_BIT( 0x0020, IP_ACTIVE_HIGH, IPT_OUTPUT )            PORT_CONDITION(dsw_port, dsw_bit, NOTEQUALS, dsw_on)  PORT_WRITE_LINE_MEMBER(FUNC(gms_base_state::counter_w<2>)) /* coin out */ \
 		PORT_START("IN1") \
 		PORT_BIT( 0x0001, IP_ACTIVE_LOW, IPT_MEMORY_RESET )       PORT_CONDITION(dsw_port, dsw_bit, EQUALS,    dsw_on) \
-		PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_SERVICE )                                                                  PORT_NAME(DEF_STR(Test)) \
+		PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_TEST )                                                                  PORT_NAME(DEF_STR(Test)) \
 		PORT_BIT( 0x00fc, IP_ACTIVE_LOW, IPT_UNKNOWN )            PORT_CONDITION(dsw_port, dsw_bit, EQUALS,    dsw_on) \
 		PORT_BIT( 0x0100, IP_ACTIVE_LOW, IPT_COIN1 )              PORT_CONDITION(dsw_port, dsw_bit, EQUALS,    dsw_on) \
 		PORT_BIT( 0x0200, IP_ACTIVE_LOW, IPT_GAMBLE_KEYIN )       PORT_CONDITION(dsw_port, dsw_bit, EQUALS,    dsw_on) \
@@ -1993,7 +1993,7 @@ static INPUT_PORTS_START( magslot )
 
 	PORT_START("IN1")
 	PORT_BIT( 0x0001, IP_ACTIVE_LOW, IPT_UNKNOWN )
-	PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_SERVICE )
+	PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_TEST )
 	PORT_BIT( 0x0004, IP_ACTIVE_LOW, IPT_COIN1 )
 	PORT_BIT( 0x0008, IP_ACTIVE_LOW, IPT_START1 )        PORT_NAME("Start / Stop All Reels / Take Score")
 	PORT_BIT( 0x0010, IP_ACTIVE_LOW, IPT_SLOT_STOP_ALL ) PORT_NAME("Bet Max")                              // seems to be used to bet the allowed maximum
@@ -2137,7 +2137,7 @@ static INPUT_PORTS_START( super555 )
 	PORT_START("IN2")
 	PORT_BIT( 0x0001, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK )
 	PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_MEMORY_RESET )
-	PORT_BIT( 0x0004, IP_ACTIVE_LOW, IPT_BILL1 )
+	PORT_BIT( 0x0004, IP_ACTIVE_LOW, IPT_BILL )
 	PORT_BIT( 0x0008, IP_ACTIVE_LOW, IPT_UNKNOWN )
 	PORT_BIT( 0x0010, IP_ACTIVE_LOW, IPT_UNKNOWN )
 	PORT_BIT( 0x0020, IP_ACTIVE_LOW, IPT_UNKNOWN )
@@ -3313,7 +3313,7 @@ static INPUT_PORTS_START( sglc )
 
 	PORT_START("IN1")
 	PORT_BIT( 0x0001, IP_ACTIVE_LOW, IPT_UNKNOWN )
-	PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_SERVICE )        PORT_NAME(DEF_STR(Test))
+	PORT_BIT( 0x0002, IP_ACTIVE_LOW, IPT_TEST )        PORT_NAME(DEF_STR(Test))
 	PORT_BIT( 0x0004, IP_ACTIVE_LOW, IPT_COIN1 )
 	PORT_BIT( 0x0008, IP_ACTIVE_LOW, IPT_START1 )         PORT_NAME("Start / Stop All")         // also functions as Take Score
 	PORT_BIT( 0x0010, IP_ACTIVE_LOW, IPT_SLOT_STOP2 )

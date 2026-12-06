@@ -409,7 +409,7 @@ static INPUT_PORTS_START(crzyddz2)
 
 	PORT_BIT( 0x00010000, IP_ACTIVE_LOW, IPT_START1 ) // start (secret code screen)
 	PORT_BIT( 0x00020000, IP_ACTIVE_LOW, IPT_SERVICE1 ) PORT_NAME("Operator Mode")
-	PORT_BIT( 0x00040000, IP_ACTIVE_LOW, IPT_SERVICE ) // .. 1  (secret code screen / service mode)
+	PORT_BIT( 0x00040000, IP_ACTIVE_LOW, IPT_TEST ) // .. 1  (secret code screen / service mode)
 	PORT_BIT( 0x00080000, IP_ACTIVE_LOW, IPT_COIN1 )
 	PORT_BIT( 0x00100000, IP_ACTIVE_LOW, IPT_UNKNOWN )
 	PORT_BIT( 0x00200000, IP_ACTIVE_LOW, IPT_SERVICE2 ) // not service mode

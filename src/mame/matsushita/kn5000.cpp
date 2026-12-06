@@ -491,7 +491,7 @@ static INPUT_PORTS_START(kn5000)
 	// TEMPO/PROGRAM data wheel below the LCD: an endless rotary encoder, so a wrapping
 	// positional control.  Each step becomes one detent for the control panel device.
 	PORT_START("ENCODER")
-	PORT_BIT(0x1f, 0x00, IPT_POSITIONAL) PORT_NAME("Tempo / Program Data Wheel")
+	PORT_BIT(0x1f, 0x00, IPT_ROTARY_X) PORT_NAME("Tempo / Program Data Wheel")
 		PORT_POSITIONS(ENCODER_POSITIONS) PORT_WRAPS PORT_SENSITIVITY(20) PORT_KEYDELTA(1)
 		PORT_CODE_DEC(KEYCODE_OPENBRACE) PORT_CODE_INC(KEYCODE_CLOSEBRACE)
 		PORT_FULL_TURN_COUNT(ENCODER_POSITIONS)

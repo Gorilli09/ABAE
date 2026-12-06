@@ -369,7 +369,7 @@ void gba_rom_drilldoz_device::gpio_dev_write(uint16_t data, int gpio_dirs)
 
 static INPUT_PORTS_START( wariotws_gyroscope )
 	PORT_START("GYROZ")
-	PORT_BIT( 0xfff, 0x6c0, IPT_AD_STICK_Z ) PORT_MINMAX(0x354,0x9e3) PORT_SENSITIVITY(0x10) PORT_KEYDELTA(0x50)
+	PORT_BIT( 0xfff, 0x6c0, IPT_ANALOG_JOYSTICK_Z ) PORT_MINMAX(0x354,0x9e3) PORT_SENSITIVITY(0x10) PORT_KEYDELTA(0x50)
 INPUT_PORTS_END
 
 ioport_constructor gba_rom_wariotws_device::device_input_ports() const
@@ -612,9 +612,9 @@ void gba_rom_eeprom64_device::write_ram(offs_t offset, uint32_t data, uint32_t m
 
 static INPUT_PORTS_START( yoshiug_tilt )
 	PORT_START("TILTX")
-	PORT_BIT( 0xfff, 0x3a0, IPT_AD_STICK_X ) PORT_MINMAX(0x2af,0x477) PORT_SENSITIVITY(0x30) PORT_KEYDELTA(0x50)
+	PORT_BIT( 0xfff, 0x3a0, IPT_ANALOG_JOYSTICK_X ) PORT_MINMAX(0x2af,0x477) PORT_SENSITIVITY(0x30) PORT_KEYDELTA(0x50)
 	PORT_START("TILTY")
-	PORT_BIT( 0xfff, 0x3a0, IPT_AD_STICK_Y ) PORT_MINMAX(0x2c3,0x480) PORT_SENSITIVITY(0x30) PORT_KEYDELTA(0x50)
+	PORT_BIT( 0xfff, 0x3a0, IPT_ANALOG_JOYSTICK_Y ) PORT_MINMAX(0x2c3,0x480) PORT_SENSITIVITY(0x30) PORT_KEYDELTA(0x50)
 INPUT_PORTS_END
 
 ioport_constructor gba_rom_yoshiug_device::device_input_ports() const

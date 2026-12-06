@@ -1521,7 +1521,7 @@ static INPUT_PORTS_START( bishjan )
 
 	PORT_START("SYSTEM") // IN A
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_UNKNOWN        )
-	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_SERVICE        )   PORT_IMPULSE(1) // service mode (press twice for inputs)
+	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_TEST        )   PORT_IMPULSE(1) // service mode (press twice for inputs)
 	PORT_BIT( 0x04, IP_ACTIVE_HIGH, IPT_CUSTOM        )   PORT_READ_LINE_DEVICE_MEMBER("hopper", FUNC(ticket_dispenser_device::line_r)) // hopper sensor
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_SERVICE1       )   // stats
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_SERVICE2       )   // pay out? "hopper empty"
@@ -1619,7 +1619,7 @@ static INPUT_PORTS_START( new2001 )
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 
 	PORT_START("IN-A") // c00005
-	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_SERVICE       ) PORT_IMPULSE(1) // service mode (press twice for inputs)
+	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_TEST       ) PORT_IMPULSE(1) // service mode (press twice for inputs)
 	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_POKER_HOLD3   ) PORT_NAME("Hold 3 / Black")
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_GAMBLE_D_UP   ) PORT_NAME("Double Up / Help")
@@ -1648,7 +1648,7 @@ static INPUT_PORTS_START( humlan )
 	// JAMMA inputs:
 	PORT_START("IN-C") // c00003
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_GAMBLE_KEYIN  )
-	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_SERVICE       ) PORT_IMPULSE(1) // service mode (press twice for inputs)
+	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_TEST       ) PORT_IMPULSE(1) // service mode (press twice for inputs)
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_UNKNOWN       ) // ?
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN       ) // ?
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_UNKNOWN       )
@@ -1761,7 +1761,7 @@ static INPUT_PORTS_START( expcard )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN      )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_GAMBLE_KEYIN )                                   // key in
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_UNKNOWN      )
-	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_SERVICE      ) PORT_IMPULSE(1)                   // service mode
+	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_TEST      ) PORT_IMPULSE(1)                   // service mode
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_UNKNOWN      )
 
 	PORT_START("IN-D")
@@ -1834,7 +1834,7 @@ static INPUT_PORTS_START( jgaoshou )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_GAMBLE_BET )
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK )
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_GAMBLE_DEAL )
-	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_SERVICE )
+	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_TEST )
 
 	PORT_START("IN-C")
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_POKER_HOLD1 )
@@ -1969,7 +1969,7 @@ static INPUT_PORTS_START( mtrain )
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK   )  // stats
-	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_SERVICE       )  // service mode
+	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_TEST       )  // service mode
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_GAMBLE_PAYOUT )  // payout (hopper error)
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT )  // key out
 
@@ -2116,7 +2116,7 @@ static INPUT_PORTS_START( strain ) // inputs need verifying
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK   )  // stats
-	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_SERVICE       )  // service mode
+	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_TEST       )  // service mode
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_GAMBLE_PAYOUT )  // payout (hopper error)
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT )  // key out
 
@@ -2263,7 +2263,7 @@ static INPUT_PORTS_START( tbonusal ) // inputs need verifying
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK   )  // stats
-	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_SERVICE       )  // service mode
+	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_TEST       )  // service mode
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_GAMBLE_PAYOUT )  // payout (hopper error)
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT )  // key out
 
@@ -2402,7 +2402,7 @@ static INPUT_PORTS_START( saklove )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN  )   // used?
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_COIN2    )   // key in
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_UNKNOWN  )   // used?
-	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_SERVICE  ) PORT_IMPULSE(2)   // service mode
+	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_TEST  ) PORT_IMPULSE(2)   // service mode
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_UNKNOWN  )   // used?
 
 	PORT_START("IN-D")  // bits 3 and 4 shown in test mode
@@ -2552,7 +2552,7 @@ static INPUT_PORTS_START( treacity )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN  )   // used?
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_COIN2    )   // key in
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_UNKNOWN  )   // used?
-	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_SERVICE  ) PORT_IMPULSE(2)   // service mode
+	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_TEST  ) PORT_IMPULSE(2)   // service mode
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_UNKNOWN  )   // used?
 
 	PORT_START("IN-D")  // bits 3 and 4 shown in test mode
@@ -2620,7 +2620,7 @@ static INPUT_PORTS_START( xplan )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_GAMBLE_KEYIN  )                      // key in
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_UNKNOWN       )
-	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_SERVICE       )  PORT_IMPULSE(1)     // service mode
+	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_TEST       )  PORT_IMPULSE(1)     // service mode
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_GAMBLE_PAYOUT )                      // pay-out
 
 	PORT_START("IN-D")  // bits 3 and 4 shown in test mode
@@ -2686,7 +2686,7 @@ static INPUT_PORTS_START( xtrain )
 	PORT_BIT(0x08, IP_ACTIVE_LOW, IPT_UNKNOWN)
 	PORT_BIT(0x10, IP_ACTIVE_LOW, IPT_GAMBLE_KEYIN)
 	PORT_BIT(0x20, IP_ACTIVE_LOW, IPT_UNKNOWN)
-	PORT_BIT(0x40, IP_ACTIVE_LOW, IPT_SERVICE)
+	PORT_BIT(0x40, IP_ACTIVE_LOW, IPT_TEST)
 	PORT_BIT(0x80, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT)
 
 	PORT_START("IN-D")
@@ -2830,7 +2830,7 @@ static INPUT_PORTS_START( wtrnymph )
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN       )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK   )  // stats
-	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_SERVICE       )  // service mode
+	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_TEST       )  // service mode
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_GAMBLE_PAYOUT )  // payout (hopper error)
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT )  // key out
 

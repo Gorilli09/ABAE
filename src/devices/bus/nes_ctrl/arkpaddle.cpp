@@ -41,7 +41,7 @@ static INPUT_PORTS_START( arkanoid_paddle )
 	PORT_START("PADDLE")
 	// MINMAX range large enough to encompass what Taito games expect, Ark1 will glitch if MIN is too low
 	// This may be too wide compared with real paddles, even accounting for those with adjustment screws
-	PORT_BIT( 0x1ff, 0x130, IPT_PADDLE ) PORT_SENSITIVITY(50) PORT_KEYDELTA(35) PORT_CENTERDELTA(0) PORT_MINMAX(0x78, 0x1f8)
+	PORT_BIT( 0x1ff, 0x130, IPT_ROTARY_X ) PORT_SENSITIVITY(50) PORT_KEYDELTA(35) PORT_CENTERDELTA(0) PORT_MINMAX(0x78, 0x1f8)
 
 	PORT_START("BUTTON")
 	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON1 ) PORT_NAME("Paddle button")

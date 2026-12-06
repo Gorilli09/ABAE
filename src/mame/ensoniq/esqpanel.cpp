@@ -854,7 +854,7 @@ static INPUT_PORTS_START(esqpanel2x40_vfx_device)
 	PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(esqpanel2x40_vfx_device::patch_select_change), 1)
 
 	PORT_START("analog_pitch_bend")
-	PORT_BIT(0x3ff, 0x200, IPT_PADDLE) PORT_NAME("Pitch Bend") PORT_MINMAX(0, 0x3ff) PORT_SENSITIVITY(30) PORT_KEYDELTA(15) PORT_CENTERDELTA(128)
+	PORT_BIT(0x3ff, 0x200, IPT_ROTARY_X) PORT_NAME("Pitch Bend") PORT_MINMAX(0, 0x3ff) PORT_SENSITIVITY(30) PORT_KEYDELTA(15) PORT_CENTERDELTA(128)
 	PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(esqpanel2x40_vfx_device::analog_value_change), 0)
 
 	PORT_START("analog_mod_wheel")
@@ -879,7 +879,7 @@ static INPUT_PORTS_START(esqpanel2x40_vfx_device)
 	{
 		std::string port_name = util::string_format("key_%d", i);
 		PORT_START(port_name.c_str());
-		PORT_BIT(0x3fff, 0x0, IPT_PADDLE)
+		PORT_BIT(0x3fff, 0x0, IPT_ROTARY_X)
 		PORT_GM_NOTE(36 + i)
 
 		// the following must be set ot MAME complains, but we don't use them:

@@ -1452,7 +1452,7 @@ ATTR_COLD void INPUT_PORTS_NAME(_name)(device_t &owner, ioport_list &portlist, s
 	PORT_SPECIAL_ONOFF(_mask, _default, Service_Mode)
 
 #define PORT_SERVICE_NO_TOGGLE(_mask, _default) \
-	PORT_BIT( _mask, _mask & _default, IPT_SERVICE ) PORT_NAME( DEF_STR( Service_Mode ))
+	PORT_BIT( _mask, _mask & _default, IPT_TEST ) PORT_NAME( DEF_STR( Service_Mode ))
 
 //**************************************************************************
 //  INLINE FUNCTIONS

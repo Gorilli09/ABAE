@@ -247,10 +247,10 @@ input_item_id const AXIS_IDS_GAMEPAD[]{
 		ITEM_ID_SLIDER2 };
 
 char const *const HAT_NAMES_GAMEPAD[]{
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"POV Hat Up",
 		"POV Hat Down",
 		"POV Hat Left",
@@ -269,8 +269,8 @@ char const *const HAT_NAMES_ARCADE_STICK[]{
 char const *const HAT_NAMES_GUITAR[]{
 		"Strum/D-pad Up",
 		"Strum/D-pad Down",
-		"D-pad Left",
-		"D-pad Right" };
+		"D-Pad Left",
+		"D-Pad Right" };
 
 char const *const BUTTON_NAMES_GAMEPAD[]{
 		"A",
@@ -1029,7 +1029,7 @@ void xinput_joystick_device::configure(input_device &device)
 	// assign a secondary stick axis to joystick Z if available
 	bool const stick_z = add_assignment(
 			assignments,
-			IPT_AD_STICK_Z,
+			IPT_ANALOG_JOYSTICK_Z,
 			SEQ_TYPE_STANDARD,
 			ITEM_CLASS_ABSOLUTE,
 			ITEM_MODIFIER_NONE,
@@ -1040,17 +1040,17 @@ void xinput_joystick_device::configure(input_device &device)
 		if ((ITEM_ID_INVALID != axis_ids[AXIS_LT]) && (ITEM_ID_INVALID != axis_ids[AXIS_RT]))
 		{
 			assignments.emplace_back(
-					IPT_AD_STICK_Z,
+					IPT_ANALOG_JOYSTICK_Z,
 					SEQ_TYPE_STANDARD,
 					input_seq(
 							make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, axis_ids[AXIS_LT]),
 							make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_REVERSE, axis_ids[AXIS_RT])));
 		}
-		else if (add_axis_inc_dec_assignment(assignments, IPT_AD_STICK_Z, switch_ids[SWITCH_LB], switch_ids[SWITCH_RB]))
+		else if (add_axis_inc_dec_assignment(assignments, IPT_ANALOG_JOYSTICK_Z, switch_ids[SWITCH_LB], switch_ids[SWITCH_RB]))
 		{
 			// took shoulder buttons
 		}
-		else if (add_axis_inc_dec_assignment(assignments, IPT_AD_STICK_Z, switch_ids[SWITCH_LT], switch_ids[SWITCH_RT]))
+		else if (add_axis_inc_dec_assignment(assignments, IPT_ANALOG_JOYSTICK_Z, switch_ids[SWITCH_LT], switch_ids[SWITCH_RT]))
 		{
 			// took trigger buttons
 		}
@@ -1475,7 +1475,7 @@ void xinput_flight_stick_device::configure(input_device &device)
 	// use throttle for joystick Z, or rudder if it isn't available
 	add_assignment(
 			assignments,
-			IPT_AD_STICK_Z,
+			IPT_ANALOG_JOYSTICK_Z,
 			SEQ_TYPE_STANDARD,
 			ITEM_CLASS_ABSOLUTE,
 			ITEM_MODIFIER_NONE,
@@ -1966,8 +1966,8 @@ void xinput_guitar_device::configure(input_device &device)
 	if (ITEM_ID_INVALID != axis_ids[AXIS_SLIDER])
 	{
 		input_seq const seq(make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, axis_ids[AXIS_SLIDER]));
-		assignments.emplace_back(IPT_PADDLE,     SEQ_TYPE_STANDARD, seq);
-		assignments.emplace_back(IPT_AD_STICK_X, SEQ_TYPE_STANDARD, seq);
+		assignments.emplace_back(IPT_ROTARY_X,     SEQ_TYPE_STANDARD, seq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_X, SEQ_TYPE_STANDARD, seq);
 	}
 
 	// assign UI select/back/clear/help
@@ -2517,17 +2517,17 @@ void xinput_turntable_device::configure(input_device &device)
 	input_seq joystick_right_seq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, turntable_id));
 	input_seq joystick_up_seq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, effect_id));
 	input_seq joystick_down_seq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, effect_id));
-	assignments.emplace_back(IPT_PADDLE,       SEQ_TYPE_STANDARD, turntable_seq);
-	assignments.emplace_back(IPT_PADDLE_V,     SEQ_TYPE_STANDARD, effect_seq);
-	assignments.emplace_back(IPT_POSITIONAL,   SEQ_TYPE_STANDARD, crossfade_seq);
-	assignments.emplace_back(IPT_POSITIONAL_V, SEQ_TYPE_STANDARD, effect_seq);
-	assignments.emplace_back(IPT_DIAL,         SEQ_TYPE_STANDARD, turntable_seq);
-	assignments.emplace_back(IPT_DIAL_V,       SEQ_TYPE_STANDARD, effect_seq);
-	assignments.emplace_back(IPT_TRACKBALL_X,  SEQ_TYPE_STANDARD, turntable_seq);
-	assignments.emplace_back(IPT_TRACKBALL_Y,  SEQ_TYPE_STANDARD, effect_seq);
-	assignments.emplace_back(IPT_AD_STICK_X,   SEQ_TYPE_STANDARD, turntable_seq);
-	assignments.emplace_back(IPT_AD_STICK_Y,   SEQ_TYPE_STANDARD, effect_seq);
-	assignments.emplace_back(IPT_AD_STICK_Z,   SEQ_TYPE_STANDARD, crossfade_seq);
+	assignments.emplace_back(IPT_ROTARY_X,       SEQ_TYPE_STANDARD, turntable_seq);
+	assignments.emplace_back(IPT_ROTARY_Y,     SEQ_TYPE_STANDARD, effect_seq);
+	assignments.emplace_back(IPT_ROTARY_X,   SEQ_TYPE_STANDARD, crossfade_seq);
+	assignments.emplace_back(IPT_ROTARY_Y, SEQ_TYPE_STANDARD, effect_seq);
+	assignments.emplace_back(IPT_ROTARY_X,         SEQ_TYPE_STANDARD, turntable_seq);
+	assignments.emplace_back(IPT_ROTARY_Y,       SEQ_TYPE_STANDARD, effect_seq);
+	assignments.emplace_back(IPT_ROTARY_X,  SEQ_TYPE_STANDARD, turntable_seq);
+	assignments.emplace_back(IPT_ROTARY_Y,  SEQ_TYPE_STANDARD, effect_seq);
+	assignments.emplace_back(IPT_ANALOG_JOYSTICK_X,   SEQ_TYPE_STANDARD, turntable_seq);
+	assignments.emplace_back(IPT_ANALOG_JOYSTICK_Y,   SEQ_TYPE_STANDARD, effect_seq);
+	assignments.emplace_back(IPT_ANALOG_JOYSTICK_Z,   SEQ_TYPE_STANDARD, crossfade_seq);
 	assignments.emplace_back(IPT_LIGHTGUN_X,   SEQ_TYPE_STANDARD, turntable_seq);
 	assignments.emplace_back(IPT_LIGHTGUN_Y,   SEQ_TYPE_STANDARD, effect_seq);
 	assignments.emplace_back(IPT_MOUSE_X,      SEQ_TYPE_STANDARD, turntable_seq);
@@ -2544,11 +2544,11 @@ void xinput_turntable_device::configure(input_device &device)
 		input_seq const left_seq(code);
 		joystick_left_seq += input_seq::or_code;
 		joystick_left_seq += code;
-		assignments.emplace_back(IPT_PADDLE,      SEQ_TYPE_DECREMENT, left_seq);
-		assignments.emplace_back(IPT_POSITIONAL,  SEQ_TYPE_DECREMENT, left_seq);
-		assignments.emplace_back(IPT_DIAL,        SEQ_TYPE_DECREMENT, left_seq);
-		assignments.emplace_back(IPT_TRACKBALL_X, SEQ_TYPE_DECREMENT, left_seq);
-		assignments.emplace_back(IPT_AD_STICK_X,  SEQ_TYPE_DECREMENT, left_seq);
+		assignments.emplace_back(IPT_ROTARY_X,      SEQ_TYPE_DECREMENT, left_seq);
+		assignments.emplace_back(IPT_ROTARY_X,  SEQ_TYPE_DECREMENT, left_seq);
+		assignments.emplace_back(IPT_ROTARY_X,        SEQ_TYPE_DECREMENT, left_seq);
+		assignments.emplace_back(IPT_ROTARY_X, SEQ_TYPE_DECREMENT, left_seq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_X,  SEQ_TYPE_DECREMENT, left_seq);
 		assignments.emplace_back(IPT_LIGHTGUN_X,  SEQ_TYPE_DECREMENT, left_seq);
 	}
 	if (have_dpad_right)
@@ -2557,11 +2557,11 @@ void xinput_turntable_device::configure(input_device &device)
 		input_seq const right_seq(code);
 		joystick_right_seq += input_seq::or_code;
 		joystick_right_seq += code;
-		assignments.emplace_back(IPT_PADDLE,      SEQ_TYPE_INCREMENT, right_seq);
-		assignments.emplace_back(IPT_POSITIONAL,  SEQ_TYPE_INCREMENT, right_seq);
-		assignments.emplace_back(IPT_DIAL,        SEQ_TYPE_INCREMENT, right_seq);
-		assignments.emplace_back(IPT_TRACKBALL_X, SEQ_TYPE_INCREMENT, right_seq);
-		assignments.emplace_back(IPT_AD_STICK_X,  SEQ_TYPE_INCREMENT, right_seq);
+		assignments.emplace_back(IPT_ROTARY_X,      SEQ_TYPE_INCREMENT, right_seq);
+		assignments.emplace_back(IPT_ROTARY_X,  SEQ_TYPE_INCREMENT, right_seq);
+		assignments.emplace_back(IPT_ROTARY_X,        SEQ_TYPE_INCREMENT, right_seq);
+		assignments.emplace_back(IPT_ROTARY_X, SEQ_TYPE_INCREMENT, right_seq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_X,  SEQ_TYPE_INCREMENT, right_seq);
 		assignments.emplace_back(IPT_LIGHTGUN_X,  SEQ_TYPE_INCREMENT, right_seq);
 	}
 	if (have_dpad_up)
@@ -2570,11 +2570,11 @@ void xinput_turntable_device::configure(input_device &device)
 		input_seq const up_seq(code);
 		joystick_up_seq += input_seq::or_code;
 		joystick_up_seq += code;
-		assignments.emplace_back(IPT_PADDLE_V,     SEQ_TYPE_DECREMENT, up_seq);
-		assignments.emplace_back(IPT_POSITIONAL_V, SEQ_TYPE_DECREMENT, up_seq);
-		assignments.emplace_back(IPT_DIAL_V,       SEQ_TYPE_DECREMENT, up_seq);
-		assignments.emplace_back(IPT_TRACKBALL_Y,  SEQ_TYPE_DECREMENT, up_seq);
-		assignments.emplace_back(IPT_AD_STICK_Y,   SEQ_TYPE_DECREMENT, up_seq);
+		assignments.emplace_back(IPT_ROTARY_Y,     SEQ_TYPE_DECREMENT, up_seq);
+		assignments.emplace_back(IPT_ROTARY_Y, SEQ_TYPE_DECREMENT, up_seq);
+		assignments.emplace_back(IPT_ROTARY_Y,       SEQ_TYPE_DECREMENT, up_seq);
+		assignments.emplace_back(IPT_ROTARY_Y,  SEQ_TYPE_DECREMENT, up_seq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_Y,   SEQ_TYPE_DECREMENT, up_seq);
 		assignments.emplace_back(IPT_LIGHTGUN_Y,   SEQ_TYPE_DECREMENT, up_seq);
 	}
 	if (have_dpad_down)
@@ -2583,11 +2583,11 @@ void xinput_turntable_device::configure(input_device &device)
 		input_seq const down_seq(code);
 		joystick_down_seq += input_seq::or_code;
 		joystick_down_seq += code;
-		assignments.emplace_back(IPT_PADDLE_V,     SEQ_TYPE_INCREMENT, down_seq);
-		assignments.emplace_back(IPT_POSITIONAL_V, SEQ_TYPE_INCREMENT, down_seq);
-		assignments.emplace_back(IPT_DIAL_V,       SEQ_TYPE_INCREMENT, down_seq);
-		assignments.emplace_back(IPT_TRACKBALL_Y,  SEQ_TYPE_INCREMENT, down_seq);
-		assignments.emplace_back(IPT_AD_STICK_Y,   SEQ_TYPE_INCREMENT, down_seq);
+		assignments.emplace_back(IPT_ROTARY_Y,     SEQ_TYPE_INCREMENT, down_seq);
+		assignments.emplace_back(IPT_ROTARY_Y, SEQ_TYPE_INCREMENT, down_seq);
+		assignments.emplace_back(IPT_ROTARY_Y,       SEQ_TYPE_INCREMENT, down_seq);
+		assignments.emplace_back(IPT_ROTARY_Y,  SEQ_TYPE_INCREMENT, down_seq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_Y,   SEQ_TYPE_INCREMENT, down_seq);
 		assignments.emplace_back(IPT_LIGHTGUN_Y,   SEQ_TYPE_INCREMENT, down_seq);
 	}
 	assignments.emplace_back(IPT_JOYSTICK_LEFT,  SEQ_TYPE_STANDARD, joystick_left_seq);

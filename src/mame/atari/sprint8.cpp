@@ -377,7 +377,7 @@ void sprint8_state::program_map(address_map &map)
 	PORT_BIT( 0x80, IP_ACTIVE_LOW,  IPT_UNUSED ) \
 												 \
 	PORT_START("DIAL" #player) \
-	PORT_BIT( 0xff, 0x00, IPT_DIAL ) PORT_SENSITIVITY(100) PORT_KEYDELTA(10) PORT_PLAYER(player)
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_SENSITIVITY(100) PORT_KEYDELTA(10) PORT_PLAYER(player)
 
 static INPUT_PORTS_START( sprint8 )
 	SPRINT8_PLAYER_INPUT( 1 )

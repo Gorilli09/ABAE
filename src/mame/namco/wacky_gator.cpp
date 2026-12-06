@@ -214,7 +214,7 @@ void wackygtr_state::set_lamps(int p, uint8_t value)
 static INPUT_PORTS_START( wackygtr )
 	PORT_START("IN0")
 	PORT_BIT(0x1f, IP_ACTIVE_LOW, IPT_CUSTOM) PORT_CUSTOM_MEMBER(FUNC(wackygtr_state::alligators_rear_sensors_r))
-	PORT_BIT(0x20, IP_ACTIVE_LOW, IPT_SERVICE)
+	PORT_BIT(0x20, IP_ACTIVE_LOW, IPT_TEST)
 	PORT_BIT(0x40, IP_ACTIVE_LOW, IPT_SERVICE1)
 	PORT_BIT(0x80, IP_ACTIVE_LOW, IPT_COIN1)
 

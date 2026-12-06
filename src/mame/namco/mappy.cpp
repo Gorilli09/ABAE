@@ -884,7 +884,7 @@ static INPUT_PORTS_START( grobda )
 	PORT_DIPNAME( 0x04, 0x04, DEF_STR( Cabinet ) )
 	PORT_DIPSETTING(    0x04, DEF_STR( Upright ) )
 	PORT_DIPSETTING(    0x00, DEF_STR( Cocktail ) )
-	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_SERVICE )    // service mode again
+	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_TEST )    // service mode again
 
 	PORT_START("DSW1")  // 56XX #1 pins 22-29
 	PORT_SERVICE_DIPLOC(  0x01, IP_ACTIVE_LOW, "SW1:1" )
@@ -1087,7 +1087,7 @@ static INPUT_PORTS_START( todruaga )
 	PORT_DIPNAME( 0x04, 0x04, DEF_STR( Cabinet ) )
 	PORT_DIPSETTING(    0x04, DEF_STR( Upright ) )
 	PORT_DIPSETTING(    0x00, DEF_STR( Cocktail ) )
-	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_SERVICE )    // service mode again
+	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_TEST )    // service mode again
 
 	PORT_START("DSW1")  // 56XX #1 pins 22-29
 	PORT_DIPNAME( 0x03, 0x03, DEF_STR( Lives ) )        PORT_DIPLOCATION("SW1:1,2")
@@ -1132,7 +1132,7 @@ static INPUT_PORTS_START( digdug2 )
 	PORT_DIPNAME( 0x04, 0x04, DEF_STR( Cabinet ) )
 	PORT_DIPSETTING(    0x04, DEF_STR( Upright ) )
 	PORT_DIPSETTING(    0x00, DEF_STR( Cocktail ) )
-	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_SERVICE )    // service mode again
+	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_TEST )    // service mode again
 
 	PORT_START("DSW1")  // 56XX #1 pins 22-29
 	PORT_SERVICE_DIPLOC(  0x01, IP_ACTIVE_LOW, "SW1:1" )
@@ -1178,7 +1178,7 @@ static INPUT_PORTS_START( motos )
 	PORT_DIPNAME( 0x04, 0x04, DEF_STR( Cabinet ) )
 	PORT_DIPSETTING(    0x04, DEF_STR( Upright ) )
 	PORT_DIPSETTING(    0x00, DEF_STR( Cocktail ) )
-	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_SERVICE )    // service mode again
+	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_TEST )    // service mode again
 
 	PORT_START("DSW1")  // 56XX #1 pins 22-29
 	PORT_SERVICE_DIPLOC(  0x01, IP_ACTIVE_LOW, "SW1:1" )

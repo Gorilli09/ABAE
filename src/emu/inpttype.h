@@ -53,7 +53,7 @@ enum ioport_type : osd::u32
 	IPT_COIN10,
 	IPT_COIN11,
 	IPT_COIN12,
-	IPT_BILL1,
+	IPT_BILL,
 
 	// service coin
 	IPT_SERVICE1,
@@ -64,7 +64,7 @@ enum ioport_type : osd::u32
 	// misc other digital inputs
 	IPT_POWER_ON,
 	IPT_POWER_OFF,
-	IPT_SERVICE,
+	IPT_TEST,
 	IPT_TILT,
 	IPT_DOOR,
 	IPT_MEMORY_RESET,
@@ -85,14 +85,14 @@ enum ioport_type : osd::u32
 		IPT_JOYSTICK_RIGHT,
 
 		// use IPT_JOYSTICKLEFT and IPT_JOYSTICKRIGHT for dual joystick panels
-		IPT_JOYSTICKRIGHT_UP,
-		IPT_JOYSTICKRIGHT_DOWN,
-		IPT_JOYSTICKRIGHT_LEFT,
-		IPT_JOYSTICKRIGHT_RIGHT,
-		IPT_JOYSTICKLEFT_UP,
-		IPT_JOYSTICKLEFT_DOWN,
-		IPT_JOYSTICKLEFT_LEFT,
-		IPT_JOYSTICKLEFT_RIGHT,
+		IPT_LEFTJOYSTICK_UP,
+		IPT_LEFTJOYSTICK_DOWN,
+		IPT_LEFTJOYSTICK_LEFT,
+		IPT_LEFTJOYSTICK_RIGHT,
+		IPT_RIGHTJOYSTICK_UP,
+		IPT_RIGHTJOYSTICK_DOWN,
+		IPT_RIGHTJOYSTICK_LEFT,
+		IPT_RIGHTJOYSTICK_RIGHT,
 
 	IPT_DIGITAL_JOYSTICK_LAST,
 
@@ -205,25 +205,21 @@ enum ioport_type : osd::u32
 
 		IPT_ANALOG_ABSOLUTE_FIRST,
 
-			IPT_AD_STICK_X,     // absolute // autocenter
-			IPT_AD_STICK_Y,     // absolute // autocenter
-			IPT_AD_STICK_Z,     // absolute // autocenter
-			IPT_PADDLE,         // absolute // autocenter
-			IPT_PADDLE_V,       // absolute // autocenter
+			IPT_ANALOG_JOYSTICK_X,     // absolute // autocenter
+			IPT_ANALOG_JOYSTICK_Y,     // absolute // autocenter
+			IPT_ANALOG_JOYSTICK_Z,     // absolute // autocenter
+			IPT_WHEEL,         // absolute // autocenter
+			IPT_WHEEL_V,       // absolute // autocenter
 			IPT_PEDAL,          // absolute // autocenter
 			IPT_PEDAL2,         // absolute // autocenter
 			IPT_PEDAL3,         // absolute // autocenter
 			IPT_LIGHTGUN_X,     // absolute
 			IPT_LIGHTGUN_Y,     // absolute
-			IPT_POSITIONAL,     // absolute // autocenter if not wraps
-			IPT_POSITIONAL_V,   // absolute // autocenter if not wraps
 
 		IPT_ANALOG_ABSOLUTE_LAST,
 
-		IPT_DIAL,           // relative
-		IPT_DIAL_V,         // relative
-		IPT_TRACKBALL_X,    // relative
-		IPT_TRACKBALL_Y,    // relative
+		IPT_ROTARY_X,    // relative
+		IPT_ROTARY_Y,    // relative
 		IPT_MOUSE_X,        // relative
 		IPT_MOUSE_Y,        // relative
 
@@ -319,10 +315,7 @@ enum ioport_type : osd::u32
 	IPT_COUNT,
 
 	// aliases for some types
-	IPT_PADDLE_H        = IPT_PADDLE,
-	IPT_PEDAL1          = IPT_PEDAL,
-	IPT_POSITIONAL_H    = IPT_POSITIONAL,
-	IPT_DIAL_H          = IPT_DIAL
+	IPT_PEDAL1          = IPT_PEDAL
 };
 
 DECLARE_ENUM_INCDEC_OPERATORS(ioport_type)

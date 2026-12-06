@@ -602,7 +602,7 @@ void mame_ui_manager::initialize(running_machine &machine)
 		for (auto &port : machine.ioport().ports())
 			for (ioport_field &field : port.second->fields())
 				if ((field.type() == IPT_DIPSWITCH) && (field.name() == service_mode_dipname)) // FIXME: probably breaks with localisation, also issues with multiple devices
-					field.set_defseq(machine.ioport().type_seq(IPT_SERVICE));
+					field.set_defseq(machine.ioport().type_seq(IPT_TEST));
 	}
 
 	// handle throttle-related options and initial muting state now that the sound manager has been brought up

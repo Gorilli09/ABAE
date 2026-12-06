@@ -685,7 +685,7 @@ static INPUT_PORTS_START( dunhuang )
 	PORT_START("SERVICE") // IN5 - SERVICE
 	PORT_BIT( 0x01, IP_ACTIVE_LOW,  IPT_MEMORY_RESET ) // during boot
 	PORT_BIT( 0x02, IP_ACTIVE_LOW,  IPT_GAMBLE_BOOK )
-	PORT_BIT( 0x04, IP_ACTIVE_LOW,  IPT_SERVICE  ) // test (in game: dips, during boot: service mode)
+	PORT_BIT( 0x04, IP_ACTIVE_LOW,  IPT_TEST  ) // test (in game: dips, during boot: service mode)
 	PORT_BIT( 0x08, IP_ACTIVE_HIGH, IPT_CUSTOM ) PORT_READ_LINE_DEVICE_MEMBER("hopper", FUNC(ticket_dispenser_device::line_r))
 	PORT_BIT( 0x10, IP_ACTIVE_LOW,  IPT_GAMBLE_KEYOUT )                PORT_CONDITION("DSW1", 0x80, EQUALS, 0x80)
 	PORT_BIT( 0x10, IP_ACTIVE_LOW,  IPT_GAMBLE_PAYOUT )                PORT_CONDITION("DSW1", 0x80, EQUALS, 0x00)

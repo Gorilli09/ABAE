@@ -946,7 +946,7 @@ void dinput_joystick_device::configure(input_device &device)
 		// Z or slider 0 is usually the throttle - use one of them for joystick Z
 		add_assignment(
 				assignments,
-				IPT_AD_STICK_Z,
+				IPT_ANALOG_JOYSTICK_Z,
 				SEQ_TYPE_STANDARD,
 				ITEM_CLASS_ABSOLUTE,
 				ITEM_MODIFIER_NONE,
@@ -1107,7 +1107,7 @@ void dinput_joystick_device::configure(input_device &device)
 		// assign a secondary stick axis to joystick Z
 		add_assignment(
 				assignments,
-				IPT_AD_STICK_Z,
+				IPT_ANALOG_JOYSTICK_Z,
 				SEQ_TYPE_STANDARD,
 				ITEM_CLASS_ABSOLUTE,
 				ITEM_MODIFIER_NONE,

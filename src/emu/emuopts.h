@@ -145,13 +145,13 @@
 #define OPTION_COIN_IMPULSE         "coin_impulse"
 
 // input autoenable options
-#define OPTION_PADDLE_DEVICE        "paddle_device"
-#define OPTION_ADSTICK_DEVICE       "adstick_device"
+#define OPTION_WHEEL_DEVICE        "paddle_device"
+#define OPTION_ANALOGJOYSTICK_DEVICE       "adstick_device"
 #define OPTION_PEDAL_DEVICE         "pedal_device"
-#define OPTION_DIAL_DEVICE          "dial_device"
-#define OPTION_TRACKBALL_DEVICE     "trackball_device"
+#define OPTION_ROTARY_DEVICE          "dial_device"
+#define OPTION_ROTARY_DEVICE     "trackball_device"
 #define OPTION_LIGHTGUN_DEVICE      "lightgun_device"
-#define OPTION_POSITIONAL_DEVICE    "positional_device"
+#define OPTION_ROTARY_DEVICE    "positional_device"
 #define OPTION_MOUSE_DEVICE         "mouse_device"
 
 // core debugging options
@@ -419,13 +419,13 @@ public:
 	bool lightgun() const { return bool_value(OPTION_LIGHTGUN); }
 	bool multi_keyboard() const { return bool_value(OPTION_MULTIKEYBOARD); }
 	bool multi_mouse() const { return bool_value(OPTION_MULTIMOUSE); }
-	const char *paddle_device() const { return value(OPTION_PADDLE_DEVICE); }
-	const char *adstick_device() const { return value(OPTION_ADSTICK_DEVICE); }
+	const char *paddle_device() const { return value(OPTION_WHEEL_DEVICE); }
+	const char *adstick_device() const { return value(OPTION_ANALOGJOYSTICK_DEVICE); }
 	const char *pedal_device() const { return value(OPTION_PEDAL_DEVICE); }
-	const char *dial_device() const { return value(OPTION_DIAL_DEVICE); }
-	const char *trackball_device() const { return value(OPTION_TRACKBALL_DEVICE); }
+	const char *dial_device() const { return value(OPTION_ROTARY_DEVICE); }
+	const char *trackball_device() const { return value(OPTION_ROTARY_DEVICE); }
 	const char *lightgun_device() const { return value(OPTION_LIGHTGUN_DEVICE); }
-	const char *positional_device() const { return value(OPTION_POSITIONAL_DEVICE); }
+	const char *positional_device() const { return value(OPTION_ROTARY_DEVICE); }
 	const char *mouse_device() const { return value(OPTION_MOUSE_DEVICE); }
 	const char *joystick_map() const { return value(OPTION_JOYSTICK_MAP); }
 	float joystick_deadzone() const { return float_value(OPTION_JOYSTICK_DEADZONE); }

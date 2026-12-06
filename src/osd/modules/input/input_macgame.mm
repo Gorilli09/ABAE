@@ -240,10 +240,10 @@ public:
 		// the D-pad becomes a hat switch
 		static const struct { input_item_id item; const char *name; } hatdefs[HAT_TOTAL] =
 		{
-			{ ITEM_ID_HAT1UP,    "D-pad Up" },
-			{ ITEM_ID_HAT1DOWN,  "D-pad Down" },
-			{ ITEM_ID_HAT1LEFT,  "D-pad Left" },
-			{ ITEM_ID_HAT1RIGHT, "D-pad Right" }
+			{ ITEM_ID_HAT1UP,    "D-Pad Up" },
+			{ ITEM_ID_HAT1DOWN,  "D-Pad Down" },
+			{ ITEM_ID_HAT1LEFT,  "D-Pad Left" },
+			{ ITEM_ID_HAT1RIGHT, "D-Pad Right" }
 		};
 
 		input_item_id hatactual[HAT_TOTAL];
@@ -272,7 +272,7 @@ public:
 		// assign the secondary stick to joystick Z, or combined triggers failing that
 		const bool zaxis = add_assignment(
 				assignments,
-				IPT_AD_STICK_Z,
+				IPT_ANALOG_JOYSTICK_Z,
 				SEQ_TYPE_STANDARD,
 				ITEM_CLASS_ABSOLUTE,
 				ITEM_MODIFIER_NONE,
@@ -280,7 +280,7 @@ public:
 		if (!zaxis)
 		{
 			assignments.emplace_back(
-					IPT_AD_STICK_Z,
+					IPT_ANALOG_JOYSTICK_Z,
 					SEQ_TYPE_STANDARD,
 					input_seq(
 							make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, axisactual[AXIS_LT]),

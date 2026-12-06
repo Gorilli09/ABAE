@@ -550,7 +550,7 @@ static INPUT_PORTS_START( dyna_d0703 ) // names from the switch test
 	PORT_BIT( 0x00000010, IP_ACTIVE_HIGH, IPT_UNKNOWN )
 	PORT_BIT( 0x00000020, IP_ACTIVE_HIGH, IPT_UNKNOWN )
 	PORT_BIT( 0x00000040, IP_ACTIVE_HIGH, IPT_COIN1 ) // BIOS checks the pulse is longer than 1 frame and not longer than 16, same counter as bit 9
-	PORT_BIT( 0x00000080, IP_ACTIVE_HIGH, IPT_BILL1 ) // BIOS counts the presses
+	PORT_BIT( 0x00000080, IP_ACTIVE_HIGH, IPT_BILL ) // BIOS counts the presses
 	PORT_BIT( 0x00000100, IP_ACTIVE_HIGH, IPT_COIN2 ) // BIOS checks the pulse is longer than 1 frame and not longer than 16
 	PORT_BIT( 0x00000200, IP_ACTIVE_HIGH, IPT_COIN3 ) // BIOS checks the pulse is longer than 1 frame and not longer than 16, same counter as bit 6
 	PORT_BIT( 0x00000400, IP_ACTIVE_HIGH, IPT_GAMBLE_BOOK ) // also checked when the BIOS starts the program

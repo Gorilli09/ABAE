@@ -94,10 +94,10 @@ char const *const CONTROLLER_BUTTON_XBOX360[]{
 		"RSB",
 		"LB",
 		"RB",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Share",
 		"P1",
 		"P2",
@@ -111,16 +111,16 @@ char const *const CONTROLLER_BUTTON_XBOXONE[]{
 		"X",
 		"Y",
 		"View",
-		"Logo",
+		"Guide",
 		"Menu",
 		"LSB",
 		"RSB",
 		"LB",
 		"RB",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Share",
 		"P1",
 		"P2",
@@ -140,10 +140,10 @@ char const *const CONTROLLER_BUTTON_PS3[]{
 		"R3",
 		"L1",
 		"R1",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Mute",
 		"P1",
 		"P2",
@@ -163,10 +163,10 @@ char const *const CONTROLLER_BUTTON_PS4[]{
 		"R3",
 		"L1",
 		"R1",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Mute",
 		"P1",
 		"P2",
@@ -186,10 +186,10 @@ char const *const CONTROLLER_BUTTON_PS5[]{
 		"R3",
 		"L1",
 		"R1",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Mute",
 		"P1",
 		"P2",
@@ -209,10 +209,10 @@ char const *const CONTROLLER_BUTTON_SWITCH[]{
 		"RSB",
 		"L",
 		"R",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Capture",
 		"RSR",
 		"LSL",
@@ -226,16 +226,16 @@ char const *const CONTROLLER_BUTTON_SWITCH[]{
 		"X",
 		"Y",
 		"Options",
-		"Logo",
+		"Guide",
 		"Menu",
 		"L3",
 		"R3",
 		"L1",
 		"R1",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Capture",
 		"P1",
 		"P2",
@@ -249,16 +249,16 @@ char const *const CONTROLLER_BUTTON_SWITCH[]{
 		"X",
 		"Y",
 		"Back",
-		"Logo",
+		"Guide",
 		"Start",
 		"LSB",
 		"RSB",
 		"LB",
 		"RB",
-		"D-pad Up",
-		"D-pad Down",
-		"D-pad Left",
-		"D-pad Right",
+		"D-Pad Up",
+		"D-Pad Down",
+		"D-Pad Left",
+		"D-Pad Right",
 		"Share",
 		"P1",
 		"P2",
@@ -1533,7 +1533,7 @@ public:
 		// assign a secondary stick axis to joystick Z if available
 		bool const zaxis = add_assignment(
 				assignments,
-				IPT_AD_STICK_Z,
+				IPT_ANALOG_JOYSTICK_Z,
 				SEQ_TYPE_STANDARD,
 				ITEM_CLASS_ABSOLUTE,
 				ITEM_MODIFIER_NONE,
@@ -1544,25 +1544,25 @@ public:
 			if ((ITEM_ID_INVALID != axisitems[SDL_GAMEPAD_AXIS_LEFT_TRIGGER].first) && (ITEM_ID_INVALID != axisitems[SDL_GAMEPAD_AXIS_RIGHT_TRIGGER].first))
 			{
 				assignments.emplace_back(
-						IPT_AD_STICK_Z,
+						IPT_ANALOG_JOYSTICK_Z,
 						SEQ_TYPE_STANDARD,
 						input_seq(
 								make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, axisitems[SDL_GAMEPAD_AXIS_LEFT_TRIGGER].first),
 								make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_REVERSE, axisitems[SDL_GAMEPAD_AXIS_RIGHT_TRIGGER].first)));
 			}
-			else if (add_axis_inc_dec_assignment(assignments, IPT_AD_STICK_Z, buttonitems[SDL_GAMEPAD_BUTTON_LEFT_SHOULDER], buttonitems[SDL_GAMEPAD_BUTTON_RIGHT_SHOULDER]))
+			else if (add_axis_inc_dec_assignment(assignments, IPT_ANALOG_JOYSTICK_Z, buttonitems[SDL_GAMEPAD_BUTTON_LEFT_SHOULDER], buttonitems[SDL_GAMEPAD_BUTTON_RIGHT_SHOULDER]))
 			{
 				// took shoulder buttons
 			}
-			else if (add_axis_inc_dec_assignment(assignments, IPT_AD_STICK_Z, axisitems[SDL_GAMEPAD_AXIS_LEFT_TRIGGER].second, axisitems[SDL_GAMEPAD_AXIS_RIGHT_TRIGGER].second))
+			else if (add_axis_inc_dec_assignment(assignments, IPT_ANALOG_JOYSTICK_Z, axisitems[SDL_GAMEPAD_AXIS_LEFT_TRIGGER].second, axisitems[SDL_GAMEPAD_AXIS_RIGHT_TRIGGER].second))
 			{
 				// took trigger buttons
 			}
-			else if (add_axis_inc_dec_assignment(assignments, IPT_AD_STICK_Z, buttonitems[SDL_GAMEPAD_BUTTON_RIGHT_PADDLE1], buttonitems[SDL_GAMEPAD_BUTTON_LEFT_PADDLE1]))
+			else if (add_axis_inc_dec_assignment(assignments, IPT_ANALOG_JOYSTICK_Z, buttonitems[SDL_GAMEPAD_BUTTON_RIGHT_PADDLE1], buttonitems[SDL_GAMEPAD_BUTTON_LEFT_PADDLE1]))
 			{
 				// took P1/P2
 			}
-			else if (add_axis_inc_dec_assignment(assignments, IPT_AD_STICK_Z, buttonitems[SDL_GAMEPAD_BUTTON_RIGHT_PADDLE2], buttonitems[SDL_GAMEPAD_BUTTON_LEFT_PADDLE2]))
+			else if (add_axis_inc_dec_assignment(assignments, IPT_ANALOG_JOYSTICK_Z, buttonitems[SDL_GAMEPAD_BUTTON_RIGHT_PADDLE2], buttonitems[SDL_GAMEPAD_BUTTON_LEFT_PADDLE2]))
 			{
 				// took P3/P4
 			}

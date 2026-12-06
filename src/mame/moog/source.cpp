@@ -1026,7 +1026,7 @@ INPUT_PORTS_START(source)
 	// Custom assembly on Board 6. A radial film around the knob has
 	// approximately 100 black stripes.
 	PORT_START("incremental_controller")
-	PORT_BIT(0xff, 0x00, IPT_POSITIONAL_V) PORT_POSITIONS(99) PORT_WRAPS
+	PORT_BIT(0xff, 0x00, IPT_ROTARY_Y) PORT_POSITIONS(99) PORT_WRAPS
 		PORT_SENSITIVITY(30) PORT_KEYDELTA(5)
 		PORT_CODE_DEC(KEYCODE_DOWN) PORT_CODE_INC(KEYCODE_UP) PORT_FULL_TURN_COUNT(100)
 		PORT_CHANGED_MEMBER("encoder", FUNC(quadencoder_device::changed), 0)
@@ -1083,7 +1083,7 @@ INPUT_PORTS_START(source)
 	PORT_ADJUSTER(100, "VOLUME")
 
 	PORT_START("pitch_wheel")  // R229 (wheel section), 10K linear.
-	PORT_BIT(0xff, 50, IPT_PADDLE) PORT_NAME("PITCH WHEEL") PORT_MINMAX(0, 100)
+	PORT_BIT(0xff, 50, IPT_ROTARY_X) PORT_NAME("PITCH WHEEL") PORT_MINMAX(0, 100)
 		PORT_SENSITIVITY(30) PORT_KEYDELTA(15) PORT_CENTERDELTA(30)
 
 	PORT_START("mod_wheel")  // R230 (wheel section), 10K (taper not mentioned in schematic).

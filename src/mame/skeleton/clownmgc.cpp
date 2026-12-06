@@ -175,7 +175,7 @@ static INPUT_PORTS_START( clownmgc )
 	PORT_BIT( 0x00000800, IP_ACTIVE_LOW, IPT_UNKNOWN )
 	PORT_BIT( 0x00001000, IP_ACTIVE_LOW, IPT_UNKNOWN )
 	PORT_BIT( 0x00002000, IP_ACTIVE_LOW, IPT_UNKNOWN )
-	PORT_BIT( 0x00004000, IP_ACTIVE_LOW, IPT_SERVICE ) PORT_NAME("Test") // called "Test Sw." in input test. If pressed during boot gives access to input / monitor test
+	PORT_BIT( 0x00004000, IP_ACTIVE_LOW, IPT_TEST ) PORT_NAME("Test") // called "Test Sw." in input test. If pressed during boot gives access to input / monitor test
 	PORT_BIT( 0x00008000, IP_ACTIVE_LOW, IPT_UNKNOWN )
 	PORT_BIT( 0xffff0000, IP_ACTIVE_LOW, IPT_UNKNOWN )
 

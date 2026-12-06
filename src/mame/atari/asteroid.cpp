@@ -772,7 +772,7 @@ static INPUT_PORTS_START( llander )
 	/* I don't think it ever expected to get to 0xff. We can not emulate the external DAC circuit exactly, */
 	/* so changing the range to 0xfe seems to solve the problem. */
 	/* The thrust control is basically a hand operated pedal. */
-	/* so IPT_PEDAL is used because it more accurately emulates the control then using IPT_PADDLE */
+	/* so IPT_PEDAL is used because it more accurately emulates the control then using IPT_ROTARY_X */
 	PORT_START("THRUST")
 	PORT_BIT( 0xff, 0x00, IPT_PEDAL ) PORT_MINMAX(0,254) PORT_SENSITIVITY(100) PORT_KEYDELTA(10)
 INPUT_PORTS_END

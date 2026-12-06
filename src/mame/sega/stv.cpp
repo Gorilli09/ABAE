@@ -1541,8 +1541,8 @@ static INPUT_PORTS_START( stv )
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_SERVICE1 )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_START1 )
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_START2 )
-	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_SERVICE ) PORT_NAME("1P Push Switch (Multi Cart Select)") PORT_CODE(KEYCODE_7) // selects game in multi-cart mode
-	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_SERVICE ) PORT_NAME("2P Push Switch (Pause)") PORT_CODE(KEYCODE_8) // for games that supports it, most of them needs to be enabled in game assignment first
+	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_TEST ) PORT_NAME("1P Push Switch (Multi Cart Select)") PORT_CODE(KEYCODE_7) // selects game in multi-cart mode
+	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_TEST ) PORT_NAME("2P Push Switch (Pause)") PORT_CODE(KEYCODE_8) // for games that supports it, most of them needs to be enabled in game assignment first
 
 	PORT_START("PORTE")
 	STV_PLAYER_INPUTS(3, BUTTON1, BUTTON2, BUTTON3, START)
@@ -1966,9 +1966,9 @@ static INPUT_PORTS_START( patocar )
 
 	// TODO: sense/delta values seems wrong
 	PORT_MODIFY("PORTG.0")
-	PORT_BIT( 0xffff, 0x0000, IPT_TRACKBALL_X ) PORT_SENSITIVITY(500) PORT_KEYDELTA(100) PORT_PLAYER(1)
+	PORT_BIT( 0xffff, 0x0000, IPT_ROTARY_X ) PORT_SENSITIVITY(500) PORT_KEYDELTA(100) PORT_PLAYER(1)
 	PORT_MODIFY("PORTG.1")
-	PORT_BIT( 0xffff, 0x0000, IPT_TRACKBALL_Y ) PORT_SENSITIVITY(500) PORT_KEYDELTA(100) PORT_PLAYER(1)
+	PORT_BIT( 0xffff, 0x0000, IPT_ROTARY_Y ) PORT_SENSITIVITY(500) PORT_KEYDELTA(100) PORT_PLAYER(1)
 
 	PORT_MODIFY("PORTC")
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_COIN1)    PORT_NAME("10Yen")
@@ -2020,8 +2020,8 @@ static INPUT_PORTS_START( fanzonem )
 	// has its own test switches
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_SERVICE2 ) PORT_NAME("Test Switch (game)")
 	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_SERVICE3 ) PORT_NAME("Reset Switch (game)")
-	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_SERVICE ) PORT_NAME("Upper Door Switch")
-	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_SERVICE ) PORT_NAME("Machine Door Switch")
+	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_TEST ) PORT_NAME("Upper Door Switch")
+	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_TEST ) PORT_NAME("Machine Door Switch")
 	PORT_BIT( 0x10, IP_ACTIVE_HIGH, IPT_UNKNOWN ) // Hopper Count Switch
 	PORT_BIT( 0x60, IP_ACTIVE_HIGH, IPT_UNKNOWN ) // Trigger Sensor 2
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_UNUSED )

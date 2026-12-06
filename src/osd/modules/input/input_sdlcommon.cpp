@@ -178,10 +178,10 @@ void sdl_joystick_device_common::configure_common(
 			// assign the first trackball to dial, trackball, mouse and lightgun inputs
 			input_seq const xseq(make_code(ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, xactual));
 			input_seq const yseq(make_code(ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, yactual));
-			assignments.emplace_back(IPT_DIAL,        SEQ_TYPE_STANDARD, xseq);
-			assignments.emplace_back(IPT_DIAL_V,      SEQ_TYPE_STANDARD, yseq);
-			assignments.emplace_back(IPT_TRACKBALL_X, SEQ_TYPE_STANDARD, xseq);
-			assignments.emplace_back(IPT_TRACKBALL_Y, SEQ_TYPE_STANDARD, yseq);
+			assignments.emplace_back(IPT_ROTARY_X,        SEQ_TYPE_STANDARD, xseq);
+			assignments.emplace_back(IPT_ROTARY_Y,      SEQ_TYPE_STANDARD, yseq);
+			assignments.emplace_back(IPT_ROTARY_X, SEQ_TYPE_STANDARD, xseq);
+			assignments.emplace_back(IPT_ROTARY_Y, SEQ_TYPE_STANDARD, yseq);
 			assignments.emplace_back(IPT_LIGHTGUN_X,  SEQ_TYPE_STANDARD, xseq);
 			assignments.emplace_back(IPT_LIGHTGUN_Y,  SEQ_TYPE_STANDARD, yseq);
 			assignments.emplace_back(IPT_MOUSE_X,     SEQ_TYPE_STANDARD, xseq);
@@ -189,20 +189,20 @@ void sdl_joystick_device_common::configure_common(
 			if (2 > axiscount)
 			{
 				// use it for joystick inputs if axes are limited
-				assignments.emplace_back(IPT_AD_STICK_X, SEQ_TYPE_STANDARD, xseq);
-				assignments.emplace_back(IPT_AD_STICK_Y, SEQ_TYPE_STANDARD, yseq);
+				assignments.emplace_back(IPT_ANALOG_JOYSTICK_X, SEQ_TYPE_STANDARD, xseq);
+				assignments.emplace_back(IPT_ANALOG_JOYSTICK_Y, SEQ_TYPE_STANDARD, yseq);
 			}
 			else
 			{
 				// use for non-centring throttle control
-				assignments.emplace_back(IPT_AD_STICK_Z, SEQ_TYPE_STANDARD, yseq);
+				assignments.emplace_back(IPT_ANALOG_JOYSTICK_Z, SEQ_TYPE_STANDARD, yseq);
 			}
 		}
 		else if ((1 == ball) && (2 > axiscount))
 		{
 			// provide a non-centring throttle control
 			input_seq const yseq(make_code(ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, yactual));
-			assignments.emplace_back(IPT_AD_STICK_Z, SEQ_TYPE_STANDARD, yseq);
+			assignments.emplace_back(IPT_ANALOG_JOYSTICK_Z, SEQ_TYPE_STANDARD, yseq);
 		}
 	}
 
@@ -232,25 +232,25 @@ void sdl_joystick_device_common::configure_common(
 	{
 		// assign X/Y to one of the twin sticks
 		assignments.emplace_back(
-				(4 <= axiscount) ? IPT_JOYSTICKLEFT_LEFT : IPT_JOYSTICKRIGHT_LEFT,
+				(4 <= axiscount) ? IPT_LEFTJOYSTICK_LEFT : IPT_RIGHTJOYSTICK_LEFT,
 				SEQ_TYPE_STANDARD,
 				input_seq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_LEFT, axisactual[0])));
 		assignments.emplace_back(
-				(4 <= axiscount) ? IPT_JOYSTICKLEFT_RIGHT : IPT_JOYSTICKRIGHT_RIGHT,
+				(4 <= axiscount) ? IPT_LEFTJOYSTICK_RIGHT : IPT_RIGHTJOYSTICK_RIGHT,
 				SEQ_TYPE_STANDARD,
 				input_seq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_RIGHT, axisactual[0])));
 		assignments.emplace_back(
-				(4 <= axiscount) ? IPT_JOYSTICKLEFT_UP : IPT_JOYSTICKRIGHT_UP,
+				(4 <= axiscount) ? IPT_LEFTJOYSTICK_UP : IPT_RIGHTJOYSTICK_UP,
 				SEQ_TYPE_STANDARD,
 				input_seq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_UP, axisactual[1])));
 		assignments.emplace_back(
-				(4 <= axiscount) ? IPT_JOYSTICKLEFT_DOWN : IPT_JOYSTICKRIGHT_DOWN,
+				(4 <= axiscount) ? IPT_LEFTJOYSTICK_DOWN : IPT_RIGHTJOYSTICK_DOWN,
 				SEQ_TYPE_STANDARD,
 				input_seq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_DOWN, axisactual[1])));
 
 		// use third or fourth axis for Z
 		input_seq const seq(make_code(ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, axisactual[std::min(axiscount, 4) - 1]));
-		assignments.emplace_back(IPT_AD_STICK_Z, SEQ_TYPE_STANDARD, seq);
+		assignments.emplace_back(IPT_ANALOG_JOYSTICK_Z, SEQ_TYPE_STANDARD, seq);
 
 		// use this for focus next/previous to make system selection menu practical to navigate
 		input_seq const upseq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, axisactual[2]));
@@ -265,8 +265,8 @@ void sdl_joystick_device_common::configure_common(
 		}
 
 		// use this for twin sticks, too
-		assignments.emplace_back((4 <= axiscount) ? IPT_JOYSTICKRIGHT_LEFT : IPT_JOYSTICKLEFT_UP, SEQ_TYPE_STANDARD, upseq);
-		assignments.emplace_back((4 <= axiscount) ? IPT_JOYSTICKRIGHT_RIGHT : IPT_JOYSTICKLEFT_DOWN, SEQ_TYPE_STANDARD, downseq);
+		assignments.emplace_back((4 <= axiscount) ? IPT_RIGHTJOYSTICK_LEFT : IPT_LEFTJOYSTICK_UP, SEQ_TYPE_STANDARD, upseq);
+		assignments.emplace_back((4 <= axiscount) ? IPT_RIGHTJOYSTICK_RIGHT : IPT_LEFTJOYSTICK_DOWN, SEQ_TYPE_STANDARD, downseq);
 
 		// put previous/next group on the last of the third or fourth axis
 		input_item_id const groupitem = axisactual[std::min(axiscount, 4) - 1];
@@ -284,8 +284,8 @@ void sdl_joystick_device_common::configure_common(
 		// use this for twin sticks
 		input_seq const upseq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, axisactual[3]));
 		input_seq const downseq(make_code(ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, axisactual[3]));
-		assignments.emplace_back(IPT_JOYSTICKRIGHT_UP, SEQ_TYPE_STANDARD, upseq);
-		assignments.emplace_back(IPT_JOYSTICKRIGHT_DOWN, SEQ_TYPE_STANDARD, downseq);
+		assignments.emplace_back(IPT_RIGHTJOYSTICK_UP, SEQ_TYPE_STANDARD, upseq);
+		assignments.emplace_back(IPT_RIGHTJOYSTICK_DOWN, SEQ_TYPE_STANDARD, downseq);
 	}
 
 	// set default assignments

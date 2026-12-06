@@ -331,7 +331,7 @@ static INPUT_PORTS_START( getaway )
 
 	PORT_START("IN.2")
 	// steering wheel, signed byte, absolute values larger than 8 ignored
-	PORT_BIT( 0xff, 0x00, IPT_PADDLE ) PORT_MINMAX(0xf8, 0x08) PORT_SENSITIVITY(5) PORT_KEYDELTA(15)
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_MINMAX(0xf8, 0x08) PORT_SENSITIVITY(5) PORT_KEYDELTA(15)
 
 	PORT_START("DSW")
 	// credit display is shown if both extended plays are on "None"

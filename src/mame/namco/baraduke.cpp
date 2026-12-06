@@ -564,7 +564,7 @@ static INPUT_PORTS_START( baraduke )
 	PORT_DIPUNUSED_DIPLOC( 0x01, 0x01, "SWB:8" )        // Listed as "Unused"
 
 	PORT_START("EDGE")
-	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_SERVICE )        // service switch from the edge connector
+	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_TEST )        // service switch from the edge connector
 	PORT_DIPNAME( 0x02, 0x02, DEF_STR( Cabinet ) )      PORT_DIPLOCATION("EDGE21:1") // edge connector Pin 21
 	PORT_DIPSETTING(    0x02, DEF_STR( Upright ) )
 	PORT_DIPSETTING(    0x00, DEF_STR( Cocktail ) )

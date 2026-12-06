@@ -28,7 +28,7 @@ xavix_mtrk_wheel_device::xavix_mtrk_wheel_device(const machine_config &mconfig, 
 
 static INPUT_PORTS_START( wheel )
 	PORT_START("WHEEL")
-	PORT_BIT( 0xff, 0x80, IPT_PADDLE ) PORT_NAME("Steering Wheel") PORT_MINMAX(0x20,0xe0) PORT_SENSITIVITY(100) PORT_KEYDELTA(4) PORT_CENTERDELTA(20) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(xavix_mtrk_wheel_device::changed), 0)
+	PORT_BIT( 0xff, 0x80, IPT_ROTARY_X ) PORT_NAME("Steering Wheel") PORT_MINMAX(0x20,0xe0) PORT_SENSITIVITY(100) PORT_KEYDELTA(4) PORT_CENTERDELTA(20) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(xavix_mtrk_wheel_device::changed), 0)
 INPUT_PORTS_END
 
 
