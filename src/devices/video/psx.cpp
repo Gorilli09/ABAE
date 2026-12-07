@@ -250,19 +250,19 @@ void psxgpu_device::DebugMeshEnd()
 
 void psxgpu_device::DebugCheckKeys()
 {
-	if( machine().input().code_pressed_once( KEYCODE_M ) )
+	if( machine().input().code_pressed_once( KEY_M ) )
 	{
 		m_debug.b_mesh = !m_debug.b_mesh;
 		updatevisiblearea();
 	}
 
-	if( machine().input().code_pressed_once( KEYCODE_V ) )
+	if( machine().input().code_pressed_once( KEY_V ) )
 	{
 		m_debug.b_texture = !m_debug.b_texture;
 		updatevisiblearea();
 	}
 
-	if( machine().input().code_pressed_once( KEYCODE_I ) )
+	if( machine().input().code_pressed_once( KEY_I ) )
 	{
 		if( m_debug.b_texture )
 		{
@@ -290,7 +290,7 @@ void psxgpu_device::DebugCheckKeys()
 	}
 
 #if 0
-	if( machine().input().code_pressed_once( KEYCODE_D ) )
+	if( machine().input().code_pressed_once( KEY_D ) )
 	{
 		FILE *f = fopen( "dump.txt", "w" );
 		for( int n_y = 256; n_y < 512; n_y++ )
@@ -298,7 +298,7 @@ void psxgpu_device::DebugCheckKeys()
 				fprintf( f, "%04u,%04u = %04x\n", n_y, n_x, p_p_vram[ n_y ][ n_x ] );
 		fclose( f );
 	}
-	if( machine().input().code_pressed_once( KEYCODE_S ) )
+	if( machine().input().code_pressed_once( KEY_S ) )
 	{
 		popmessage( "saving..." );
 
@@ -307,7 +307,7 @@ void psxgpu_device::DebugCheckKeys()
 			fwrite( p_p_vram[ n_y ], 1024 * 2, 1, f );
 		fclose( f );
 	}
-	if( machine().input().code_pressed_once( KEYCODE_L ) )
+	if( machine().input().code_pressed_once( KEY_L ) )
 	{
 		popmessage( "loading..." );
 

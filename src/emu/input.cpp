@@ -1346,7 +1346,7 @@ bool input_manager::map_device_to_controller(const devicemap_table &table)
 		std::string_view deviceid = it.first;
 		std::string_view controllername = it.second;
 
-		// tokenize the controller name into device class and index (i.e. controller name should be of the form "GUNCODE_1")
+		// tokenize the controller name into device class and index (i.e. controller name should be of the form "GUN_1")
 		std::string token[2];
 		int numtokens = 0;
 		std::string_view _token = controllername;

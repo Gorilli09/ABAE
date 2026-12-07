@@ -26,7 +26,7 @@ xavix_survi_buster_device::xavix_survi_buster_device(const machine_config &mconf
 
 static INPUT_PORTS_START( xavix_survi_buster )
 	PORT_START("SURVI_BUSTER")
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON2 ) PORT_NAME("Survi-Buster Trigger / Shoot / Confirm") PORT_CODE(KEYCODE_LALT) PORT_CODE(MOUSECODE_BUTTON3_INDEXED(0)) PORT_CODE(GUNCODE_BUTTON2_INDEXED(0))
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON2 ) PORT_NAME("Survi-Buster Trigger / Shoot / Confirm") PORT_CODE(KEY_LALT) PORT_CODE(MOUSE_BUTTON3_INDEXED(0)) PORT_CODE(GUN_BUTTON2_INDEXED(0))
 	// The red side circle seen in photos has no verified firmware function.
 	PORT_BIT( 0xfe, IP_ACTIVE_HIGH, IPT_UNUSED )
 

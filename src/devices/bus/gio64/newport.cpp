@@ -1513,7 +1513,7 @@ uint32_t newport_base_device::screen_update(screen_device &device, bitmap_rgb32 
 	}
 
 #if ENABLE_NEWVIEW_LOG
-	if (machine().input().code_pressed_once(KEYCODE_TILDE))
+	if (machine().input().code_pressed_once(KEY_TILDE))
 	{
 		if (m_newview_log == nullptr)
 			start_logging();

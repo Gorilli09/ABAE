@@ -400,7 +400,7 @@ INPUT_PORTS_END
 static INPUT_PORTS_START( famicom )
 	// input devices go through slot options
 	PORT_START("FLIPDISK") // fake key
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_OTHER) PORT_NAME("Change Disk Side") PORT_CODE(KEYCODE_SPACE)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_OTHER) PORT_NAME("Change Disk Side") PORT_CODE(KEY_SPACE)
 INPUT_PORTS_END
 
 

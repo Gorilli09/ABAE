@@ -172,7 +172,7 @@ static void K053936_zoom_draw(int chip, uint16_t *ctrl, uint16_t *linectrl, scre
 	}
 
 #if 0
-if (machine.input().code_pressed(KEYCODE_D))
+if (machine.input().code_pressed(KEY_D))
 	popmessage("%04x %04x %04x %04x\n%04x %04x %04x %04x\n%04x %04x %04x %04x\n%04x %04x %04x %04x",
 			ctrl[0x00],
 			ctrl[0x01],
@@ -392,7 +392,7 @@ void k053936_device::zoom_draw_common(screen_device &screen, BitmapClass &bitmap
 	}
 
 #if 0
-if (machine.input().code_pressed(KEYCODE_D))
+if (machine.input().code_pressed(KEY_D))
 	popmessage("%04x %04x %04x %04x\n%04x %04x %04x %04x\n%04x %04x %04x %04x\n%04x %04x %04x %04x",
 			m_ctrl[0x00],
 			m_ctrl[0x01],

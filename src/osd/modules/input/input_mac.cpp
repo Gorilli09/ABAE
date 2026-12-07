@@ -867,35 +867,35 @@ void mac_osd_interface::customize_input_type_list(std::vector<input_type_entry> 
 		// alt-enter for fullscreen
 		case IPT_OSD_1:
 			entry.configure_osd("TOGGLE_FULLSCREEN", N_p("input-name", "Toggle Fullscreen"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_ENTER, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_ENTER, KEY_LALT);
 			break;
 
 		// page down for fastforward (must be OSD_3 as per src/emu/ui.c)
 		case IPT_UI_FAST_FORWARD:
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_PGDN);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_PGDN);
 			break;
 
 		// LALT-F10 to toggle OpenGL filtering
 		case IPT_OSD_5:
 			entry.configure_osd("TOGGLE_FILTER", N_p("input-name", "Toggle Filter"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F10, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F10, KEY_LALT);
 			break;
 
 		// add a Not LALT condition to the throttle key
 		case IPT_UI_THROTTLE:
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F10, input_seq::not_code, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F10, input_seq::not_code, KEY_LALT);
 			break;
 
 		// LALT-F8 to decrease OpenGL prescaling
 		case IPT_OSD_6:
 			entry.configure_osd("DECREASE_PRESCALE", N_p("input-name", "Decrease Prescaling"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F8, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F8, KEY_LALT);
 			break;
 
 		// LALT-F9 to increase OpenGL prescaling
 		case IPT_OSD_7:
 			entry.configure_osd("INCREASE_PRESCALE", N_p("input-name", "Increase Prescaling"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F9, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F9, KEY_LALT);
 			break;
 
 		default:

@@ -98,7 +98,7 @@ void c64_prologic_dos_classic_device::device_add_mconfig(machine_config &config)
 
 static INPUT_PORTS_START( c64_pdc )
 	PORT_START("RESET")
-	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_OTHER ) PORT_NAME("Reset") PORT_CODE(KEYCODE_F11) PORT_WRITE_LINE_DEVICE_MEMBER(DEVICE_SELF_OWNER, FUNC(c64_expansion_slot_device::reset_w))
+	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_OTHER ) PORT_NAME("Reset") PORT_CODE(KEY_F11) PORT_WRITE_LINE_DEVICE_MEMBER(DEVICE_SELF_OWNER, FUNC(c64_expansion_slot_device::reset_w))
 
 	PORT_START("DIP")
 	PORT_DIPNAME(0x01, 0x00, "ProLogic 1541") PORT_DIPLOCATION("DIP:1")

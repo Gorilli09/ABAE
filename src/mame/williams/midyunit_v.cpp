@@ -436,7 +436,7 @@ void midyunit_base_state::dma_w(offs_t offset, uint16_t data, uint16_t mem_mask)
 
 	if (LOG_DMA)
 	{
-		if (machine().input().code_pressed(KEYCODE_L))
+		if (machine().input().code_pressed(KEY_L))
 		{
 			logerror("----\n");
 			logerror("DMA command %04X: (xflip=%d yflip=%d)\n",

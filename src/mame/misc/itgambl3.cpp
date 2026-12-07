@@ -100,28 +100,28 @@ uint32_t itgambl3_state::screen_update_itgambl3(screen_device &screen, bitmap_rg
 {
 	uint8_t const *const blit_ram = memregion("gfx1")->base();
 
-	if(machine().input().code_pressed(KEYCODE_Z))
+	if(machine().input().code_pressed(KEY_Z))
 		m_test_x++;
 
-	if(machine().input().code_pressed(KEYCODE_X))
+	if(machine().input().code_pressed(KEY_X))
 		m_test_x--;
 
-	if(machine().input().code_pressed(KEYCODE_A))
+	if(machine().input().code_pressed(KEY_A))
 		m_test_y++;
 
-	if(machine().input().code_pressed(KEYCODE_S))
+	if(machine().input().code_pressed(KEY_S))
 		m_test_y--;
 
-	if(machine().input().code_pressed(KEYCODE_Q))
+	if(machine().input().code_pressed(KEY_Q))
 		m_start_offs+=0x200;
 
-	if(machine().input().code_pressed(KEYCODE_W))
+	if(machine().input().code_pressed(KEY_W))
 		m_start_offs-=0x200;
 
-	if(machine().input().code_pressed(KEYCODE_E))
+	if(machine().input().code_pressed(KEY_E))
 		m_start_offs++;
 
-	if(machine().input().code_pressed(KEYCODE_R))
+	if(machine().input().code_pressed(KEY_R))
 		m_start_offs--;
 
 	popmessage("%d %d %04x",m_test_x,m_test_y,m_start_offs);

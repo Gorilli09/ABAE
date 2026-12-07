@@ -88,9 +88,9 @@ bool menu_audio_mixer::handle(event const *ev)
 		return false;
 	}
 
-	const bool alt_pressed = machine().input().code_pressed(KEYCODE_LALT) || machine().input().code_pressed(KEYCODE_RALT);
-	const bool ctrl_pressed = machine().input().code_pressed(KEYCODE_LCONTROL) || machine().input().code_pressed(KEYCODE_RCONTROL);
-	const bool shift_pressed = machine().input().code_pressed(KEYCODE_LSHIFT) || machine().input().code_pressed(KEYCODE_RSHIFT);
+	const bool alt_pressed = machine().input().code_pressed(KEY_LALT) || machine().input().code_pressed(KEY_RALT);
+	const bool ctrl_pressed = machine().input().code_pressed(KEY_LCONTROL) || machine().input().code_pressed(KEY_RCONTROL);
+	const bool shift_pressed = machine().input().code_pressed(KEY_LSHIFT) || machine().input().code_pressed(KEY_RSHIFT);
 
 	const auto item_ref = uintptr_t(ev->itemref);
 	const uint32_t item_num = item_ref >> 3;

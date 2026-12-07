@@ -279,15 +279,15 @@ uint32_t lordgun_base_state::screen_update(screen_device &screen, bitmap_ind16 &
 	int layers_ctrl = -1;
 
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed(KEYCODE_Z))
+	if (machine().input().code_pressed(KEY_Z))
 	{
 		int msk = 0;
 
-		if (machine().input().code_pressed(KEYCODE_Q))  msk |= 1;
-		if (machine().input().code_pressed(KEYCODE_W))  msk |= 2;
-		if (machine().input().code_pressed(KEYCODE_E))  msk |= 4;
-		if (machine().input().code_pressed(KEYCODE_R))  msk |= 8;
-		if (machine().input().code_pressed(KEYCODE_A))  msk |= 16;
+		if (machine().input().code_pressed(KEY_Q))  msk |= 1;
+		if (machine().input().code_pressed(KEY_W))  msk |= 2;
+		if (machine().input().code_pressed(KEY_E))  msk |= 4;
+		if (machine().input().code_pressed(KEY_R))  msk |= 8;
+		if (machine().input().code_pressed(KEY_A))  msk |= 16;
 		if (msk != 0) layers_ctrl &= msk;
 	}
 #endif

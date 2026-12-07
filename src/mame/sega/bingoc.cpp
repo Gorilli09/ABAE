@@ -106,13 +106,13 @@ uint32_t bingoc_state::screen_update(screen_device &screen, bitmap_ind16 &bitmap
 */
 uint8_t bingoc_state::sound_test_r()
 {
-	if(machine().input().code_pressed_once(KEYCODE_Z))
+	if(machine().input().code_pressed_once(KEY_Z))
 		m_x++;
 
-	if(machine().input().code_pressed_once(KEYCODE_X))
+	if(machine().input().code_pressed_once(KEY_X))
 		m_x--;
 
-	if(machine().input().code_pressed_once(KEYCODE_A))
+	if(machine().input().code_pressed_once(KEY_A))
 		return 0xff;
 
 	popmessage("%02x",m_x);

@@ -361,24 +361,24 @@ void igs017_igs031_device::draw_sprites(bitmap_ind16 &bitmap,const rectangle &cl
 int igs017_igs031_device::debug_viewer(bitmap_ind16 &bitmap,const rectangle &cliprect)
 {
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed_once(KEYCODE_T))   m_toggle ^= 1;
+	if (machine().input().code_pressed_once(KEY_T))   m_toggle ^= 1;
 	if (m_toggle)    {
 		int h = 256, w = m_debug_width, a = m_debug_addr;
 
-		if (machine().input().code_pressed(KEYCODE_O))        w += 1;
-		if (machine().input().code_pressed(KEYCODE_I))        w -= 1;
+		if (machine().input().code_pressed(KEY_O))        w += 1;
+		if (machine().input().code_pressed(KEY_I))        w -= 1;
 
-		if (machine().input().code_pressed(KEYCODE_U))        w += 8;
-		if (machine().input().code_pressed(KEYCODE_Y))        w -= 8;
+		if (machine().input().code_pressed(KEY_U))        w += 8;
+		if (machine().input().code_pressed(KEY_Y))        w -= 8;
 
-		if (machine().input().code_pressed(KEYCODE_RIGHT))    a += 1;
-		if (machine().input().code_pressed(KEYCODE_LEFT))     a -= 1;
+		if (machine().input().code_pressed(KEY_RIGHT))    a += 1;
+		if (machine().input().code_pressed(KEY_LEFT))     a -= 1;
 
-		if (machine().input().code_pressed(KEYCODE_DOWN))     a += w;
-		if (machine().input().code_pressed(KEYCODE_UP))       a -= w;
+		if (machine().input().code_pressed(KEY_DOWN))     a += w;
+		if (machine().input().code_pressed(KEY_UP))       a -= w;
 
-		if (machine().input().code_pressed(KEYCODE_PGDN))     a += w * h;
-		if (machine().input().code_pressed(KEYCODE_PGUP))     a -= w * h;
+		if (machine().input().code_pressed(KEY_PGDN))     a += w * h;
+		if (machine().input().code_pressed(KEY_PGUP))     a -= w * h;
 
 		if (a < 0)      a = 0;
 		if (a > m_sprites_gfx_size)  a = m_sprites_gfx_size;
@@ -405,12 +405,12 @@ u32 igs017_igs031_device::screen_update(screen_device &screen, bitmap_ind16 &bit
 	int layers_ctrl = -1;
 
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed(KEYCODE_Z))
+	if (machine().input().code_pressed(KEY_Z))
 	{
 		int mask = 0;
-		if (machine().input().code_pressed(KEYCODE_Q))  mask |= 1;
-		if (machine().input().code_pressed(KEYCODE_W))  mask |= 2;
-		if (machine().input().code_pressed(KEYCODE_A))  mask |= 4;
+		if (machine().input().code_pressed(KEY_Q))  mask |= 1;
+		if (machine().input().code_pressed(KEY_W))  mask |= 2;
+		if (machine().input().code_pressed(KEY_A))  mask |= 4;
 		if (mask != 0) layers_ctrl &= mask;
 	}
 #endif

@@ -351,7 +351,7 @@ void ti_thermal_printer_device::device_add_mconfig(machine_config& config)
 
 INPUT_PORTS_START(ti99_thermal)
 	PORT_START("PAPERFEED")
-		PORT_BIT(0x01, IP_ACTIVE_LOW, IPT_KEYPAD) PORT_NAME("Paper feed") PORT_CODE(KEYCODE_END) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(ti_thermal_printer_device::feed_button), 1)
+		PORT_BIT(0x01, IP_ACTIVE_LOW, IPT_KEYPAD) PORT_NAME("Paper feed") PORT_CODE(KEY_END) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(ti_thermal_printer_device::feed_button), 1)
 INPUT_PORTS_END
 
 ioport_constructor ti_thermal_printer_device::device_input_ports() const

@@ -43,9 +43,9 @@ bool menu_audio_effect_compressor::handle(event const *ev)
 	if(!ev)
 		return false;
 
-	bool alt_pressed = machine().input().code_pressed(KEYCODE_LALT) || machine().input().code_pressed(KEYCODE_RALT);
-	bool ctrl_pressed = machine().input().code_pressed(KEYCODE_LCONTROL) || machine().input().code_pressed(KEYCODE_RCONTROL);
-	bool shift_pressed = machine().input().code_pressed(KEYCODE_LSHIFT) || machine().input().code_pressed(KEYCODE_RSHIFT);
+	bool alt_pressed = machine().input().code_pressed(KEY_LALT) || machine().input().code_pressed(KEY_RALT);
+	bool ctrl_pressed = machine().input().code_pressed(KEY_LCONTROL) || machine().input().code_pressed(KEY_RCONTROL);
+	bool shift_pressed = machine().input().code_pressed(KEY_LSHIFT) || machine().input().code_pressed(KEY_RSHIFT);
 
 	switch(ev->iptkey) {
 	case IPT_UI_SELECT: {

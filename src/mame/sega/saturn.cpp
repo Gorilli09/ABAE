@@ -2500,10 +2500,10 @@ void saturn_state::vdp1_video_update()
 	int framebuffer_changed = 0;
 
 //  int enable;
-//  if (machine.input().code_pressed (KEYCODE_R)) VDP1_LOG = 1;
-//  if (machine.input().code_pressed (KEYCODE_T)) VDP1_LOG = 0;
+//  if (machine.input().code_pressed (KEY_R)) VDP1_LOG = 1;
+//  if (machine.input().code_pressed (KEY_T)) VDP1_LOG = 0;
 
-//  if (machine.input().code_pressed (KEYCODE_Y)) VDP1_LOG = 0;
+//  if (machine.input().code_pressed (KEY_Y)) VDP1_LOG = 0;
 //  {
 //      FILE *fp;
 //
@@ -4796,10 +4796,10 @@ void saturn_state::vdp2_fill_rotation_parameter_table( uint8_t rot_parameter )
 	/*Attempt to show on screen the rotation table*/
 	if (DEBUG_DRAW_ROZ)
 	{
-		if(machine().input().code_pressed_once(JOYCODE_Y_UP_SWITCH))
+		if(machine().input().code_pressed_once(JOY_Y_UP_SWITCH))
 			m_vdpdebug_roz++;
 
-		if(machine().input().code_pressed_once(JOYCODE_Y_DOWN_SWITCH))
+		if(machine().input().code_pressed_once(JOY_Y_DOWN_SWITCH))
 			m_vdpdebug_roz--;
 
 		if(m_vdpdebug_roz > 10)
@@ -9551,7 +9551,7 @@ uint32_t saturn_state::screen_update_vdp2(screen_device &screen, bitmap_rgb32 &b
 
 	#if 0
 	/* Do NOT remove me, used to test video code performance. */
-	if(machine().input().code_pressed(KEYCODE_Q))
+	if(machine().input().code_pressed(KEY_Q))
 	{
 		popmessage("Halt CPUs");
 		m_maincpu->set_input_line(INPUT_LINE_HALT, ASSERT_LINE);

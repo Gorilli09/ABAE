@@ -920,16 +920,16 @@ int dynax_state::debug_mask()
 {
 #ifdef MAME_DEBUG
 	int msk = 0;
-	if (machine().input().code_pressed(KEYCODE_Z))
+	if (machine().input().code_pressed(KEY_Z))
 	{
-		if (machine().input().code_pressed(KEYCODE_Q))    msk |= 0x01;    // layer 0
-		if (machine().input().code_pressed(KEYCODE_W))    msk |= 0x02;    // layer 1
-		if (machine().input().code_pressed(KEYCODE_E))    msk |= 0x04;    // layer 2
-		if (machine().input().code_pressed(KEYCODE_R))    msk |= 0x08;    // layer 3
-		if (machine().input().code_pressed(KEYCODE_A))    msk |= 0x10;    // layer 4
-		if (machine().input().code_pressed(KEYCODE_S))    msk |= 0x20;    // layer 5
-		if (machine().input().code_pressed(KEYCODE_D))    msk |= 0x40;    // layer 6
-		if (machine().input().code_pressed(KEYCODE_F))    msk |= 0x80;    // layer 7
+		if (machine().input().code_pressed(KEY_Q))    msk |= 0x01;    // layer 0
+		if (machine().input().code_pressed(KEY_W))    msk |= 0x02;    // layer 1
+		if (machine().input().code_pressed(KEY_E))    msk |= 0x04;    // layer 2
+		if (machine().input().code_pressed(KEY_R))    msk |= 0x08;    // layer 3
+		if (machine().input().code_pressed(KEY_A))    msk |= 0x10;    // layer 4
+		if (machine().input().code_pressed(KEY_S))    msk |= 0x20;    // layer 5
+		if (machine().input().code_pressed(KEY_D))    msk |= 0x40;    // layer 6
+		if (machine().input().code_pressed(KEY_F))    msk |= 0x80;    // layer 7
 		if (msk != 0)   return msk;
 	}
 #endif
@@ -946,22 +946,22 @@ int dynax_state::debug_viewer(bitmap_ind16 &bitmap, const rectangle &cliprect )
 {
 #if 0 // needs rewrite
 	static int toggle;
-	if (machine().input().code_pressed_once(KEYCODE_T))   toggle = 1 - toggle;
+	if (machine().input().code_pressed_once(KEY_T))   toggle = 1 - toggle;
 	if (m_blitter_gfx.found() && toggle)
 	{
 		uint8_t *RAM = &m_blitter_gfx[0];
 		size_t size = m_blitter_gfx.bytes();
 		static int i = 0, c = 0, r = 0;
 
-		if (machine().input().code_pressed_once(KEYCODE_I))   c = (c - 1) & 0x1f;
-		if (machine().input().code_pressed_once(KEYCODE_O))   c = (c + 1) & 0x1f;
-		if (machine().input().code_pressed_once(KEYCODE_R))   { r = (r + 1) & 0x7;    i = size / 8 * r; }
-		if (machine().input().code_pressed(KEYCODE_M) | machine().input().code_pressed_once(KEYCODE_K))
+		if (machine().input().code_pressed_once(KEY_I))   c = (c - 1) & 0x1f;
+		if (machine().input().code_pressed_once(KEY_O))   c = (c + 1) & 0x1f;
+		if (machine().input().code_pressed_once(KEY_R))   { r = (r + 1) & 0x7;    i = size / 8 * r; }
+		if (machine().input().code_pressed(KEY_M) | machine().input().code_pressed_once(KEY_K))
 		{
 			while (i < size && RAM[i]) i++;
 			while (i < size && !RAM[i]) i++;
 		}
-		if (machine().input().code_pressed(KEYCODE_N) | machine().input().code_pressed_once(KEYCODE_J))
+		if (machine().input().code_pressed(KEY_N) | machine().input().code_pressed_once(KEY_J))
 		{
 			if (i >= 2) i -= 2;
 			while (i > 0 && RAM[i]) i--;

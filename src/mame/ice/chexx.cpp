@@ -398,19 +398,19 @@ TIMER_CALLBACK_MEMBER(chexx_state::update)
 	// Play the digitalker samples (it's not hooked up correctly yet)
 	static uint8_t sample = 0, bank = 0;
 
-	if (machine().input().code_pressed_once(KEYCODE_Q))
+	if (machine().input().code_pressed_once(KEY_Q))
 		--bank;
-	if (machine().input().code_pressed_once(KEYCODE_W))
+	if (machine().input().code_pressed_once(KEY_W))
 		++bank;
 	bank %= 3;
 	digitalker_set_bank(bank);
 
-	if (machine().input().code_pressed_once(KEYCODE_A))
+	if (machine().input().code_pressed_once(KEY_A))
 		--sample;
-	if (machine().input().code_pressed_once(KEYCODE_S))
+	if (machine().input().code_pressed_once(KEY_S))
 		++sample;
 
-	if (machine().input().code_pressed_once(KEYCODE_Z))
+	if (machine().input().code_pressed_once(KEY_Z))
 	{
 		m_digitalker->digitalker_0_cms_w(CLEAR_LINE);
 		m_digitalker->digitalker_0_cs_w(CLEAR_LINE);

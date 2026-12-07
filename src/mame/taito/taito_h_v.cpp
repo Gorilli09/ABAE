@@ -148,13 +148,13 @@ u32 taitoh_state::screen_update_recordbr(screen_device &screen, bitmap_ind16 &bi
 	bitmap.fill(0, cliprect);
 
 #ifdef MAME_DEBUG
-	if (!machine().input().code_pressed(KEYCODE_A))
+	if (!machine().input().code_pressed(KEY_A))
 		m_tc0080vco->tilemap_draw(screen, bitmap, cliprect, 0, TILEMAP_DRAW_OPAQUE, 0);
-	if (!machine().input().code_pressed(KEYCODE_S))
+	if (!machine().input().code_pressed(KEY_S))
 		recordbr_draw_sprites(bitmap, cliprect, 0);
-	if (!machine().input().code_pressed(KEYCODE_D))
+	if (!machine().input().code_pressed(KEY_D))
 		m_tc0080vco->tilemap_draw(screen, bitmap, cliprect, 1, 0, 0);
-	if (!machine().input().code_pressed(KEYCODE_F))
+	if (!machine().input().code_pressed(KEY_F))
 		recordbr_draw_sprites(bitmap, cliprect, 1);
 #else
 	m_tc0080vco->tilemap_draw(screen, bitmap, cliprect, 0, TILEMAP_DRAW_OPAQUE, 0);
@@ -177,13 +177,13 @@ u32 taitoh_state::screen_update_dleague(screen_device &screen, bitmap_ind16 &bit
 	bitmap.fill(0, cliprect);
 
 #ifdef MAME_DEBUG
-	if (!machine().input().code_pressed(KEYCODE_A))
+	if (!machine().input().code_pressed(KEY_A))
 		m_tc0080vco->tilemap_draw(screen, bitmap, cliprect, 0, TILEMAP_DRAW_OPAQUE, 0);
-	if (!machine().input().code_pressed(KEYCODE_S))
+	if (!machine().input().code_pressed(KEY_S))
 		dleague_draw_sprites(bitmap, cliprect, 0);
-	if (!machine().input().code_pressed(KEYCODE_D))
+	if (!machine().input().code_pressed(KEY_D))
 		m_tc0080vco->tilemap_draw(screen, bitmap, cliprect, 1, 0, 0);
-	if (!machine().input().code_pressed(KEYCODE_F))
+	if (!machine().input().code_pressed(KEY_F))
 		dleague_draw_sprites(bitmap, cliprect, 1);
 #else
 	m_tc0080vco->tilemap_draw(screen, bitmap, cliprect, 0, TILEMAP_DRAW_OPAQUE, 0);

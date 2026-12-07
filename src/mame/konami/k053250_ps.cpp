@@ -256,13 +256,13 @@ void k053250ps_device::draw(bitmap_rgb32 &bitmap, const rectangle &cliprect, int
 #if 0
 	static int16_t scroll_x;
 
-	if (machine().input().code_pressed(KEYCODE_A))
+	if (machine().input().code_pressed(KEY_A))
 	{
 		scroll_x--;
 		popmessage("SCROLL: %d\n", scroll_x);
 	}
 
-	else if (machine().input().code_pressed(KEYCODE_S))
+	else if (machine().input().code_pressed(KEY_S))
 	{
 		scroll_x++;
 		popmessage("SCROLL: %d\n", scroll_x);

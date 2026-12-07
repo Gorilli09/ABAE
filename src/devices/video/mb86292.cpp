@@ -1114,31 +1114,31 @@ u32 mb86292_device::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, r
 	static int m_test_x = 128, m_test_y = 256, m_start_offs;
 	static int m_test_trigger = 1;
 
-	if(machine().input().code_pressed(KEYCODE_Z))
+	if(machine().input().code_pressed(KEY_Z))
 		m_test_x+=4;
 
-	if(machine().input().code_pressed(KEYCODE_X))
+	if(machine().input().code_pressed(KEY_X))
 		m_test_x-=4;
 
-	if(machine().input().code_pressed(KEYCODE_A))
+	if(machine().input().code_pressed(KEY_A))
 		m_test_y++;
 
-	if(machine().input().code_pressed(KEYCODE_S))
+	if(machine().input().code_pressed(KEY_S))
 		m_test_y--;
 
-	if(machine().input().code_pressed(KEYCODE_Q))
+	if(machine().input().code_pressed(KEY_Q))
 		m_start_offs+=0x10000;
 
-	if(machine().input().code_pressed(KEYCODE_W))
+	if(machine().input().code_pressed(KEY_W))
 		m_start_offs-=0x10000;
 
-	if(machine().input().code_pressed_once(KEYCODE_E))
+	if(machine().input().code_pressed_once(KEY_E))
 		m_start_offs+=0x1000;
 
-	if(machine().input().code_pressed_once(KEYCODE_R))
+	if(machine().input().code_pressed_once(KEY_R))
 		m_start_offs-=0x1000;
 
-	if(machine().input().code_pressed_once(KEYCODE_C))
+	if(machine().input().code_pressed_once(KEY_C))
 		m_test_trigger ^= 1;
 
 	if (!m_test_trigger)

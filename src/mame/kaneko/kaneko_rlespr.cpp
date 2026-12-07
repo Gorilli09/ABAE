@@ -354,10 +354,10 @@ void kaneko_rle_sprites_device::draw_sprites(const rectangle &cliprect, u32* spr
 
 	//  popmessage ("x %08x y %08x x2 %08x y2 %08x",sprite_x_scroll, sprite_y_scroll,group_x_offset[1], group_y_offset[1]);
 	//  popmessage("%d %d %d %d A:%d B:%d", m_sprite_kludge_x, m_sprite_kludge_y, sprite_x_scroll, sprite_y_scroll, (skns_pal_regs[0x00/4] & 0x7000) >> 12, (skns_pal_regs[0x10/4] & 0x7000) >> 12);
-	//  if (keyboard_pressed(KEYCODE_Q)) m_sprite_kludge_x++;
-	//  if (keyboard_pressed(KEYCODE_W)) m_sprite_kludge_x--;
-	//  if (keyboard_pressed(KEYCODE_E)) m_sprite_kludge_y++;
-	//  if (keyboard_pressed(KEYCODE_D)) m_sprite_kludge_y--;
+	//  if (keyboard_pressed(KEY_Q)) m_sprite_kludge_x++;
+	//  if (keyboard_pressed(KEY_W)) m_sprite_kludge_x--;
+	//  if (keyboard_pressed(KEY_E)) m_sprite_kludge_y++;
+	//  if (keyboard_pressed(KEY_D)) m_sprite_kludge_y--;
 
 		// Tilemap Pri/enables
 	//  popmessage("A: %x %x B: %x %x", skns_v3_regs[0x10/4]>>3, skns_v3_regs[0x10/4]&7, skns_v3_regs[0x34/4]>>3, skns_v3_regs[0x34/4]&7);
@@ -489,8 +489,8 @@ void kaneko_rle_sprites_device::draw_sprites(const rectangle &cliprect, u32* spr
 			//  pickups etc. pri = 0x03
 
 			// PriTest
-//          if (!((keyboard_pressed(KEYCODE_Q)&&(pri==0)) || (keyboard_pressed(KEYCODE_W)&&(pri==1)) || (keyboard_pressed(KEYCODE_E)&&(pri==2)) || (keyboard_pressed(KEYCODE_D)&&(pri==3))))
-//          if (!(keyboard_pressed(KEYCODE_Q) && ((source[0] & 0x00800000)>>24)))
+//          if (!((keyboard_pressed(KEY_Q)&&(pri==0)) || (keyboard_pressed(KEY_W)&&(pri==1)) || (keyboard_pressed(KEY_E)&&(pri==2)) || (keyboard_pressed(KEY_D)&&(pri==3))))
+//          if (!(keyboard_pressed(KEY_Q) && ((source[0] & 0x00800000)>>24)))
 
 			{
 				u16 const out_colour = (colour << 8) | (pri << 14);

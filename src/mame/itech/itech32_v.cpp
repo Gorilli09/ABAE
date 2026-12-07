@@ -295,7 +295,7 @@ void itech32_state::bloodstm_paletteram_w(offs_t offset, u16 data, u16 mem_mask)
 
 void drivedge_state::logblit(const char *tag)
 {
-	if (!machine().input().code_pressed(KEYCODE_L))
+	if (!machine().input().code_pressed(KEY_L))
 		return;
 
 	if (VIDEO_TRANSFER_FLAGS == 0x5490)
@@ -321,7 +321,7 @@ void drivedge_state::logblit(const char *tag)
 
 void itech32_state::logblit(const char *tag)
 {
-	if (!machine().input().code_pressed(KEYCODE_L))
+	if (!machine().input().code_pressed(KEY_L))
 		return;
 
 	if (m_video[0x16/2] == 0x100 && m_video[0x18/2] == 0x100 &&

@@ -39,7 +39,7 @@ static INPUT_PORTS_START( xavix_cardnight_remote )
 	PORT_BIT( 0x80, IP_ACTIVE_HIGH, IPT_BUTTON3 ) PORT_NAME("Sound")
 
 	PORT_START("REMOTE_RESET")
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Remote Reset") PORT_CODE(KEYCODE_R) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(xavix_cardnight_remote_device::reset_changed), 0)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Remote Reset") PORT_CODE(KEY_R) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(xavix_cardnight_remote_device::reset_changed), 0)
 INPUT_PORTS_END
 
 ioport_constructor xavix_cardnight_remote_device::device_input_ports() const

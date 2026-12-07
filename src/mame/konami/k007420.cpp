@@ -258,8 +258,8 @@ void k007420_device::sprites_draw(bitmap_ind16 &bitmap, const rectangle &cliprec
 	{
 		static int current_sprite = 0;
 
-		if (machine().input().code_pressed_once(KEYCODE_Z)) current_sprite = (current_sprite+1) & ((K007420_SPRITERAM_SIZE/8)-1);
-		if (machine().input().code_pressed_once(KEYCODE_X)) current_sprite = (current_sprite-1) & ((K007420_SPRITERAM_SIZE/8)-1);
+		if (machine().input().code_pressed_once(KEY_Z)) current_sprite = (current_sprite+1) & ((K007420_SPRITERAM_SIZE/8)-1);
+		if (machine().input().code_pressed_once(KEY_X)) current_sprite = (current_sprite-1) & ((K007420_SPRITERAM_SIZE/8)-1);
 
 		popmessage("%02x:%02x %02x %02x %02x %02x %02x %02x %02x", current_sprite,
 			m_ram[(current_sprite*8)+0], m_ram[(current_sprite*8)+1],

@@ -453,618 +453,618 @@ private:
 #define INPUT_CODE_INVALID input_code()
 
 // keyboard codes
-constexpr input_code KEYCODE_A_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_A); }
-constexpr input_code KEYCODE_B_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_B); }
-constexpr input_code KEYCODE_C_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_C); }
-constexpr input_code KEYCODE_D_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_D); }
-constexpr input_code KEYCODE_E_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_E); }
-constexpr input_code KEYCODE_F_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F); }
-constexpr input_code KEYCODE_G_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_G); }
-constexpr input_code KEYCODE_H_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_H); }
-constexpr input_code KEYCODE_I_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_I); }
-constexpr input_code KEYCODE_J_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_J); }
-constexpr input_code KEYCODE_K_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_K); }
-constexpr input_code KEYCODE_L_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_L); }
-constexpr input_code KEYCODE_M_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_M); }
-constexpr input_code KEYCODE_N_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_N); }
-constexpr input_code KEYCODE_O_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_O); }
-constexpr input_code KEYCODE_P_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_P); }
-constexpr input_code KEYCODE_Q_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_Q); }
-constexpr input_code KEYCODE_R_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_R); }
-constexpr input_code KEYCODE_S_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_S); }
-constexpr input_code KEYCODE_T_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_T); }
-constexpr input_code KEYCODE_U_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_U); }
-constexpr input_code KEYCODE_V_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_V); }
-constexpr input_code KEYCODE_W_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_W); }
-constexpr input_code KEYCODE_X_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_X); }
-constexpr input_code KEYCODE_Y_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_Y); }
-constexpr input_code KEYCODE_Z_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_Z); }
-constexpr input_code KEYCODE_0_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_0); }
-constexpr input_code KEYCODE_1_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_1); }
-constexpr input_code KEYCODE_2_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_2); }
-constexpr input_code KEYCODE_3_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_3); }
-constexpr input_code KEYCODE_4_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_4); }
-constexpr input_code KEYCODE_5_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_5); }
-constexpr input_code KEYCODE_6_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_6); }
-constexpr input_code KEYCODE_7_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_7); }
-constexpr input_code KEYCODE_8_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_8); }
-constexpr input_code KEYCODE_9_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_9); }
-constexpr input_code KEYCODE_F1_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F1); }
-constexpr input_code KEYCODE_F2_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F2); }
-constexpr input_code KEYCODE_F3_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F3); }
-constexpr input_code KEYCODE_F4_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F4); }
-constexpr input_code KEYCODE_F5_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F5); }
-constexpr input_code KEYCODE_F6_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F6); }
-constexpr input_code KEYCODE_F7_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F7); }
-constexpr input_code KEYCODE_F8_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F8); }
-constexpr input_code KEYCODE_F9_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F9); }
-constexpr input_code KEYCODE_F10_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F10); }
-constexpr input_code KEYCODE_F11_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F11); }
-constexpr input_code KEYCODE_F12_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F12); }
-constexpr input_code KEYCODE_F13_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F13); }
-constexpr input_code KEYCODE_F14_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F14); }
-constexpr input_code KEYCODE_F15_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F15); }
-constexpr input_code KEYCODE_F16_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F16); }
-constexpr input_code KEYCODE_F17_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F17); }
-constexpr input_code KEYCODE_F18_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F18); }
-constexpr input_code KEYCODE_F19_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F19); }
-constexpr input_code KEYCODE_F20_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F20); }
-constexpr input_code KEYCODE_ESC_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ESC); }
-constexpr input_code KEYCODE_TILDE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TILDE); }
-constexpr input_code KEYCODE_MINUS_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MINUS); }
-constexpr input_code KEYCODE_EQUALS_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_EQUALS); }
-constexpr input_code KEYCODE_BACKSPACE_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACKSPACE); }
-constexpr input_code KEYCODE_TAB_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TAB); }
-constexpr input_code KEYCODE_OPENBRACE_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_OPENBRACE); }
-constexpr input_code KEYCODE_CLOSEBRACE_INDEXED(int n) { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_CLOSEBRACE); }
-constexpr input_code KEYCODE_ENTER_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ENTER); }
-constexpr input_code KEYCODE_COLON_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_COLON); }
-constexpr input_code KEYCODE_QUOTE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_QUOTE); }
-constexpr input_code KEYCODE_BACKSLASH_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACKSLASH); }
-constexpr input_code KEYCODE_BACKSLASH2_INDEXED(int n) { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACKSLASH2); }
-constexpr input_code KEYCODE_COMMA_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_COMMA); }
-constexpr input_code KEYCODE_STOP_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_STOP); }
-constexpr input_code KEYCODE_SLASH_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SLASH); }
-constexpr input_code KEYCODE_SPACE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SPACE); }
-constexpr input_code KEYCODE_INSERT_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_INSERT); }
-constexpr input_code KEYCODE_DEL_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DEL); }
-constexpr input_code KEYCODE_HOME_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HOME); }
-constexpr input_code KEYCODE_END_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_END); }
-constexpr input_code KEYCODE_PGUP_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PGUP); }
-constexpr input_code KEYCODE_PGDN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PGDN); }
-constexpr input_code KEYCODE_LEFT_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFT); }
-constexpr input_code KEYCODE_RIGHT_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHT); }
-constexpr input_code KEYCODE_UP_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_UP); }
-constexpr input_code KEYCODE_DOWN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DOWN); }
-constexpr input_code KEYCODE_0_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_0_PAD); }
-constexpr input_code KEYCODE_1_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_1_PAD); }
-constexpr input_code KEYCODE_2_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_2_PAD); }
-constexpr input_code KEYCODE_3_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_3_PAD); }
-constexpr input_code KEYCODE_4_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_4_PAD); }
-constexpr input_code KEYCODE_5_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_5_PAD); }
-constexpr input_code KEYCODE_6_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_6_PAD); }
-constexpr input_code KEYCODE_7_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_7_PAD); }
-constexpr input_code KEYCODE_8_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_8_PAD); }
-constexpr input_code KEYCODE_9_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_9_PAD); }
-constexpr input_code KEYCODE_SLASH_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SLASH_PAD); }
-constexpr input_code KEYCODE_ASTERISK_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ASTERISK); }
-constexpr input_code KEYCODE_MINUS_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MINUS_PAD); }
-constexpr input_code KEYCODE_PLUS_PAD_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PLUS_PAD); }
-constexpr input_code KEYCODE_DEL_PAD_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DEL_PAD); }
-constexpr input_code KEYCODE_ENTER_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ENTER_PAD); }
-constexpr input_code KEYCODE_BS_PAD_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BS_PAD); }
-constexpr input_code KEYCODE_TAB_PAD_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TAB_PAD); }
-constexpr input_code KEYCODE_00_PAD_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_00_PAD); }
-constexpr input_code KEYCODE_000_PAD_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_000_PAD); }
-constexpr input_code KEYCODE_COMMA_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_COMMA_PAD); }
-constexpr input_code KEYCODE_EQUALS_PAD_INDEXED(int n) { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_EQUALS_PAD); }
-constexpr input_code KEYCODE_PRTSCR_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PRTSCR); }
-constexpr input_code KEYCODE_PAUSE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PAUSE); }
-constexpr input_code KEYCODE_LSHIFT_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LSHIFT); }
-constexpr input_code KEYCODE_RSHIFT_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RSHIFT); }
-constexpr input_code KEYCODE_LCONTROL_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LCONTROL); }
-constexpr input_code KEYCODE_RCONTROL_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RCONTROL); }
-constexpr input_code KEYCODE_LALT_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LALT); }
-constexpr input_code KEYCODE_RALT_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RALT); }
-constexpr input_code KEYCODE_SCRLOCK_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SCRLOCK); }
-constexpr input_code KEYCODE_NUMLOCK_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_NUMLOCK); }
-constexpr input_code KEYCODE_CAPSLOCK_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_CAPSLOCK); }
-constexpr input_code KEYCODE_LWIN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LWIN); }
-constexpr input_code KEYCODE_RWIN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RWIN); }
-constexpr input_code KEYCODE_MENU_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MENU); }
-constexpr input_code KEYCODE_CANCEL_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_CANCEL); }
+constexpr input_code KEY_A_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_A); }
+constexpr input_code KEY_B_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_B); }
+constexpr input_code KEY_C_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_C); }
+constexpr input_code KEY_D_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_D); }
+constexpr input_code KEY_E_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_E); }
+constexpr input_code KEY_F_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F); }
+constexpr input_code KEY_G_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_G); }
+constexpr input_code KEY_H_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_H); }
+constexpr input_code KEY_I_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_I); }
+constexpr input_code KEY_J_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_J); }
+constexpr input_code KEY_K_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_K); }
+constexpr input_code KEY_L_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_L); }
+constexpr input_code KEY_M_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_M); }
+constexpr input_code KEY_N_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_N); }
+constexpr input_code KEY_O_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_O); }
+constexpr input_code KEY_P_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_P); }
+constexpr input_code KEY_Q_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_Q); }
+constexpr input_code KEY_R_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_R); }
+constexpr input_code KEY_S_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_S); }
+constexpr input_code KEY_T_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_T); }
+constexpr input_code KEY_U_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_U); }
+constexpr input_code KEY_V_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_V); }
+constexpr input_code KEY_W_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_W); }
+constexpr input_code KEY_X_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_X); }
+constexpr input_code KEY_Y_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_Y); }
+constexpr input_code KEY_Z_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_Z); }
+constexpr input_code KEY_0_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_0); }
+constexpr input_code KEY_1_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_1); }
+constexpr input_code KEY_2_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_2); }
+constexpr input_code KEY_3_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_3); }
+constexpr input_code KEY_4_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_4); }
+constexpr input_code KEY_5_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_5); }
+constexpr input_code KEY_6_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_6); }
+constexpr input_code KEY_7_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_7); }
+constexpr input_code KEY_8_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_8); }
+constexpr input_code KEY_9_INDEXED(int n)          { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_9); }
+constexpr input_code KEY_F1_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F1); }
+constexpr input_code KEY_F2_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F2); }
+constexpr input_code KEY_F3_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F3); }
+constexpr input_code KEY_F4_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F4); }
+constexpr input_code KEY_F5_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F5); }
+constexpr input_code KEY_F6_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F6); }
+constexpr input_code KEY_F7_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F7); }
+constexpr input_code KEY_F8_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F8); }
+constexpr input_code KEY_F9_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F9); }
+constexpr input_code KEY_F10_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F10); }
+constexpr input_code KEY_F11_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F11); }
+constexpr input_code KEY_F12_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F12); }
+constexpr input_code KEY_F13_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F13); }
+constexpr input_code KEY_F14_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F14); }
+constexpr input_code KEY_F15_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F15); }
+constexpr input_code KEY_F16_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F16); }
+constexpr input_code KEY_F17_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F17); }
+constexpr input_code KEY_F18_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F18); }
+constexpr input_code KEY_F19_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F19); }
+constexpr input_code KEY_F20_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_F20); }
+constexpr input_code KEY_ESC_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ESC); }
+constexpr input_code KEY_TILDE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TILDE); }
+constexpr input_code KEY_MINUS_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MINUS); }
+constexpr input_code KEY_EQUALS_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_EQUALS); }
+constexpr input_code KEY_BACKSPACE_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACKSPACE); }
+constexpr input_code KEY_TAB_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TAB); }
+constexpr input_code KEY_OPENBRACE_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_OPENBRACE); }
+constexpr input_code KEY_CLOSEBRACE_INDEXED(int n) { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_CLOSEBRACE); }
+constexpr input_code KEY_ENTER_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ENTER); }
+constexpr input_code KEY_COLON_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_COLON); }
+constexpr input_code KEY_QUOTE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_QUOTE); }
+constexpr input_code KEY_BACKSLASH_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACKSLASH); }
+constexpr input_code KEY_BACKSLASH2_INDEXED(int n) { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACKSLASH2); }
+constexpr input_code KEY_COMMA_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_COMMA); }
+constexpr input_code KEY_STOP_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_STOP); }
+constexpr input_code KEY_SLASH_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SLASH); }
+constexpr input_code KEY_SPACE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SPACE); }
+constexpr input_code KEY_INSERT_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_INSERT); }
+constexpr input_code KEY_DEL_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DEL); }
+constexpr input_code KEY_HOME_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HOME); }
+constexpr input_code KEY_END_INDEXED(int n)        { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_END); }
+constexpr input_code KEY_PGUP_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PGUP); }
+constexpr input_code KEY_PGDN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PGDN); }
+constexpr input_code KEY_LEFT_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFT); }
+constexpr input_code KEY_RIGHT_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHT); }
+constexpr input_code KEY_UP_INDEXED(int n)         { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_UP); }
+constexpr input_code KEY_DOWN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DOWN); }
+constexpr input_code KEY_0_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_0_PAD); }
+constexpr input_code KEY_1_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_1_PAD); }
+constexpr input_code KEY_2_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_2_PAD); }
+constexpr input_code KEY_3_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_3_PAD); }
+constexpr input_code KEY_4_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_4_PAD); }
+constexpr input_code KEY_5_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_5_PAD); }
+constexpr input_code KEY_6_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_6_PAD); }
+constexpr input_code KEY_7_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_7_PAD); }
+constexpr input_code KEY_8_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_8_PAD); }
+constexpr input_code KEY_9_PAD_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_9_PAD); }
+constexpr input_code KEY_SLASH_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SLASH_PAD); }
+constexpr input_code KEY_ASTERISK_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ASTERISK); }
+constexpr input_code KEY_MINUS_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MINUS_PAD); }
+constexpr input_code KEY_PLUS_PAD_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PLUS_PAD); }
+constexpr input_code KEY_DEL_PAD_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DEL_PAD); }
+constexpr input_code KEY_ENTER_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_ENTER_PAD); }
+constexpr input_code KEY_BS_PAD_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BS_PAD); }
+constexpr input_code KEY_TAB_PAD_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TAB_PAD); }
+constexpr input_code KEY_00_PAD_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_00_PAD); }
+constexpr input_code KEY_000_PAD_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_000_PAD); }
+constexpr input_code KEY_COMMA_PAD_INDEXED(int n)  { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_COMMA_PAD); }
+constexpr input_code KEY_EQUALS_PAD_INDEXED(int n) { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_EQUALS_PAD); }
+constexpr input_code KEY_PRTSCR_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PRTSCR); }
+constexpr input_code KEY_PAUSE_INDEXED(int n)      { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_PAUSE); }
+constexpr input_code KEY_LSHIFT_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LSHIFT); }
+constexpr input_code KEY_RSHIFT_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RSHIFT); }
+constexpr input_code KEY_LCONTROL_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LCONTROL); }
+constexpr input_code KEY_RCONTROL_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RCONTROL); }
+constexpr input_code KEY_LALT_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LALT); }
+constexpr input_code KEY_RALT_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RALT); }
+constexpr input_code KEY_SCRLOCK_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SCRLOCK); }
+constexpr input_code KEY_NUMLOCK_INDEXED(int n)    { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_NUMLOCK); }
+constexpr input_code KEY_CAPSLOCK_INDEXED(int n)   { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_CAPSLOCK); }
+constexpr input_code KEY_LWIN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LWIN); }
+constexpr input_code KEY_RWIN_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RWIN); }
+constexpr input_code KEY_MENU_INDEXED(int n)       { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MENU); }
+constexpr input_code KEY_CANCEL_INDEXED(int n)     { return input_code(DEVICE_CLASS_KEYBOARD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_CANCEL); }
 
-#define KEYCODE_A KEYCODE_A_INDEXED(0)
-#define KEYCODE_B KEYCODE_B_INDEXED(0)
-#define KEYCODE_C KEYCODE_C_INDEXED(0)
-#define KEYCODE_D KEYCODE_D_INDEXED(0)
-#define KEYCODE_E KEYCODE_E_INDEXED(0)
-#define KEYCODE_F KEYCODE_F_INDEXED(0)
-#define KEYCODE_G KEYCODE_G_INDEXED(0)
-#define KEYCODE_H KEYCODE_H_INDEXED(0)
-#define KEYCODE_I KEYCODE_I_INDEXED(0)
-#define KEYCODE_J KEYCODE_J_INDEXED(0)
-#define KEYCODE_K KEYCODE_K_INDEXED(0)
-#define KEYCODE_L KEYCODE_L_INDEXED(0)
-#define KEYCODE_M KEYCODE_M_INDEXED(0)
-#define KEYCODE_N KEYCODE_N_INDEXED(0)
-#define KEYCODE_O KEYCODE_O_INDEXED(0)
-#define KEYCODE_P KEYCODE_P_INDEXED(0)
-#define KEYCODE_Q KEYCODE_Q_INDEXED(0)
-#define KEYCODE_R KEYCODE_R_INDEXED(0)
-#define KEYCODE_S KEYCODE_S_INDEXED(0)
-#define KEYCODE_T KEYCODE_T_INDEXED(0)
-#define KEYCODE_U KEYCODE_U_INDEXED(0)
-#define KEYCODE_V KEYCODE_V_INDEXED(0)
-#define KEYCODE_W KEYCODE_W_INDEXED(0)
-#define KEYCODE_X KEYCODE_X_INDEXED(0)
-#define KEYCODE_Y KEYCODE_Y_INDEXED(0)
-#define KEYCODE_Z KEYCODE_Z_INDEXED(0)
-#define KEYCODE_0 KEYCODE_0_INDEXED(0)
-#define KEYCODE_1 KEYCODE_1_INDEXED(0)
-#define KEYCODE_2 KEYCODE_2_INDEXED(0)
-#define KEYCODE_3 KEYCODE_3_INDEXED(0)
-#define KEYCODE_4 KEYCODE_4_INDEXED(0)
-#define KEYCODE_5 KEYCODE_5_INDEXED(0)
-#define KEYCODE_6 KEYCODE_6_INDEXED(0)
-#define KEYCODE_7 KEYCODE_7_INDEXED(0)
-#define KEYCODE_8 KEYCODE_8_INDEXED(0)
-#define KEYCODE_9 KEYCODE_9_INDEXED(0)
-#define KEYCODE_F1 KEYCODE_F1_INDEXED(0)
-#define KEYCODE_F2 KEYCODE_F2_INDEXED(0)
-#define KEYCODE_F3 KEYCODE_F3_INDEXED(0)
-#define KEYCODE_F4 KEYCODE_F4_INDEXED(0)
-#define KEYCODE_F5 KEYCODE_F5_INDEXED(0)
-#define KEYCODE_F6 KEYCODE_F6_INDEXED(0)
-#define KEYCODE_F7 KEYCODE_F7_INDEXED(0)
-#define KEYCODE_F8 KEYCODE_F8_INDEXED(0)
-#define KEYCODE_F9 KEYCODE_F9_INDEXED(0)
-#define KEYCODE_F10 KEYCODE_F10_INDEXED(0)
-#define KEYCODE_F11 KEYCODE_F11_INDEXED(0)
-#define KEYCODE_F12 KEYCODE_F12_INDEXED(0)
-#define KEYCODE_F13 KEYCODE_F13_INDEXED(0)
-#define KEYCODE_F14 KEYCODE_F14_INDEXED(0)
-#define KEYCODE_F15 KEYCODE_F15_INDEXED(0)
-#define KEYCODE_F16 KEYCODE_F16_INDEXED(0)
-#define KEYCODE_F17 KEYCODE_F17_INDEXED(0)
-#define KEYCODE_F18 KEYCODE_F18_INDEXED(0)
-#define KEYCODE_F19 KEYCODE_F19_INDEXED(0)
-#define KEYCODE_F20 KEYCODE_F20_INDEXED(0)
-#define KEYCODE_ESC KEYCODE_ESC_INDEXED(0)
-#define KEYCODE_TILDE KEYCODE_TILDE_INDEXED(0)
-#define KEYCODE_MINUS KEYCODE_MINUS_INDEXED(0)
-#define KEYCODE_EQUALS KEYCODE_EQUALS_INDEXED(0)
-#define KEYCODE_BACKSPACE KEYCODE_BACKSPACE_INDEXED(0)
-#define KEYCODE_TAB KEYCODE_TAB_INDEXED(0)
-#define KEYCODE_OPENBRACE KEYCODE_OPENBRACE_INDEXED(0)
-#define KEYCODE_CLOSEBRACE KEYCODE_CLOSEBRACE_INDEXED(0)
-#define KEYCODE_ENTER KEYCODE_ENTER_INDEXED(0)
-#define KEYCODE_COLON KEYCODE_COLON_INDEXED(0)
-#define KEYCODE_QUOTE KEYCODE_QUOTE_INDEXED(0)
-#define KEYCODE_BACKSLASH KEYCODE_BACKSLASH_INDEXED(0)
-#define KEYCODE_BACKSLASH2 KEYCODE_BACKSLASH2_INDEXED(0)
-#define KEYCODE_COMMA KEYCODE_COMMA_INDEXED(0)
-#define KEYCODE_STOP KEYCODE_STOP_INDEXED(0)
-#define KEYCODE_SLASH KEYCODE_SLASH_INDEXED(0)
-#define KEYCODE_SPACE KEYCODE_SPACE_INDEXED(0)
-#define KEYCODE_INSERT KEYCODE_INSERT_INDEXED(0)
-#define KEYCODE_DEL KEYCODE_DEL_INDEXED(0)
-#define KEYCODE_HOME KEYCODE_HOME_INDEXED(0)
-#define KEYCODE_END KEYCODE_END_INDEXED(0)
-#define KEYCODE_PGUP KEYCODE_PGUP_INDEXED(0)
-#define KEYCODE_PGDN KEYCODE_PGDN_INDEXED(0)
-#define KEYCODE_LEFT KEYCODE_LEFT_INDEXED(0)
-#define KEYCODE_RIGHT KEYCODE_RIGHT_INDEXED(0)
-#define KEYCODE_UP KEYCODE_UP_INDEXED(0)
-#define KEYCODE_DOWN KEYCODE_DOWN_INDEXED(0)
-#define KEYCODE_0_PAD KEYCODE_0_PAD_INDEXED(0)
-#define KEYCODE_1_PAD KEYCODE_1_PAD_INDEXED(0)
-#define KEYCODE_2_PAD KEYCODE_2_PAD_INDEXED(0)
-#define KEYCODE_3_PAD KEYCODE_3_PAD_INDEXED(0)
-#define KEYCODE_4_PAD KEYCODE_4_PAD_INDEXED(0)
-#define KEYCODE_5_PAD KEYCODE_5_PAD_INDEXED(0)
-#define KEYCODE_6_PAD KEYCODE_6_PAD_INDEXED(0)
-#define KEYCODE_7_PAD KEYCODE_7_PAD_INDEXED(0)
-#define KEYCODE_8_PAD KEYCODE_8_PAD_INDEXED(0)
-#define KEYCODE_9_PAD KEYCODE_9_PAD_INDEXED(0)
-#define KEYCODE_SLASH_PAD KEYCODE_SLASH_PAD_INDEXED(0)
-#define KEYCODE_ASTERISK KEYCODE_ASTERISK_INDEXED(0)
-#define KEYCODE_MINUS_PAD KEYCODE_MINUS_PAD_INDEXED(0)
-#define KEYCODE_PLUS_PAD KEYCODE_PLUS_PAD_INDEXED(0)
-#define KEYCODE_DEL_PAD KEYCODE_DEL_PAD_INDEXED(0)
-#define KEYCODE_ENTER_PAD KEYCODE_ENTER_PAD_INDEXED(0)
-#define KEYCODE_BS_PAD KEYCODE_BS_PAD_INDEXED(0)
-#define KEYCODE_TAB_PAD KEYCODE_TAB_PAD_INDEXED(0)
-#define KEYCODE_00_PAD KEYCODE_00_PAD_INDEXED(0)
-#define KEYCODE_000_PAD KEYCODE_000_PAD_INDEXED(0)
-#define KEYCODE_COMMA_PAD KEYCODE_COMMA_PAD_INDEXED(0)
-#define KEYCODE_EQUALS_PAD KEYCODE_EQUALS_PAD_INDEXED(0)
-#define KEYCODE_PRTSCR KEYCODE_PRTSCR_INDEXED(0)
-#define KEYCODE_PAUSE KEYCODE_PAUSE_INDEXED(0)
-#define KEYCODE_LSHIFT KEYCODE_LSHIFT_INDEXED(0)
-#define KEYCODE_RSHIFT KEYCODE_RSHIFT_INDEXED(0)
-#define KEYCODE_LCONTROL KEYCODE_LCONTROL_INDEXED(0)
-#define KEYCODE_RCONTROL KEYCODE_RCONTROL_INDEXED(0)
-#define KEYCODE_LALT KEYCODE_LALT_INDEXED(0)
-#define KEYCODE_RALT KEYCODE_RALT_INDEXED(0)
-#define KEYCODE_SCRLOCK KEYCODE_SCRLOCK_INDEXED(0)
-#define KEYCODE_NUMLOCK KEYCODE_NUMLOCK_INDEXED(0)
-#define KEYCODE_CAPSLOCK KEYCODE_CAPSLOCK_INDEXED(0)
-#define KEYCODE_LWIN KEYCODE_LWIN_INDEXED(0)
-#define KEYCODE_RWIN KEYCODE_RWIN_INDEXED(0)
-#define KEYCODE_MENU KEYCODE_MENU_INDEXED(0)
-#define KEYCODE_CANCEL KEYCODE_CANCEL_INDEXED(0)
+#define KEY_A KEY_A_INDEXED(0)
+#define KEY_B KEY_B_INDEXED(0)
+#define KEY_C KEY_C_INDEXED(0)
+#define KEY_D KEY_D_INDEXED(0)
+#define KEY_E KEY_E_INDEXED(0)
+#define KEY_F KEY_F_INDEXED(0)
+#define KEY_G KEY_G_INDEXED(0)
+#define KEY_H KEY_H_INDEXED(0)
+#define KEY_I KEY_I_INDEXED(0)
+#define KEY_J KEY_J_INDEXED(0)
+#define KEY_K KEY_K_INDEXED(0)
+#define KEY_L KEY_L_INDEXED(0)
+#define KEY_M KEY_M_INDEXED(0)
+#define KEY_N KEY_N_INDEXED(0)
+#define KEY_O KEY_O_INDEXED(0)
+#define KEY_P KEY_P_INDEXED(0)
+#define KEY_Q KEY_Q_INDEXED(0)
+#define KEY_R KEY_R_INDEXED(0)
+#define KEY_S KEY_S_INDEXED(0)
+#define KEY_T KEY_T_INDEXED(0)
+#define KEY_U KEY_U_INDEXED(0)
+#define KEY_V KEY_V_INDEXED(0)
+#define KEY_W KEY_W_INDEXED(0)
+#define KEY_X KEY_X_INDEXED(0)
+#define KEY_Y KEY_Y_INDEXED(0)
+#define KEY_Z KEY_Z_INDEXED(0)
+#define KEY_0 KEY_0_INDEXED(0)
+#define KEY_1 KEY_1_INDEXED(0)
+#define KEY_2 KEY_2_INDEXED(0)
+#define KEY_3 KEY_3_INDEXED(0)
+#define KEY_4 KEY_4_INDEXED(0)
+#define KEY_5 KEY_5_INDEXED(0)
+#define KEY_6 KEY_6_INDEXED(0)
+#define KEY_7 KEY_7_INDEXED(0)
+#define KEY_8 KEY_8_INDEXED(0)
+#define KEY_9 KEY_9_INDEXED(0)
+#define KEY_F1 KEY_F1_INDEXED(0)
+#define KEY_F2 KEY_F2_INDEXED(0)
+#define KEY_F3 KEY_F3_INDEXED(0)
+#define KEY_F4 KEY_F4_INDEXED(0)
+#define KEY_F5 KEY_F5_INDEXED(0)
+#define KEY_F6 KEY_F6_INDEXED(0)
+#define KEY_F7 KEY_F7_INDEXED(0)
+#define KEY_F8 KEY_F8_INDEXED(0)
+#define KEY_F9 KEY_F9_INDEXED(0)
+#define KEY_F10 KEY_F10_INDEXED(0)
+#define KEY_F11 KEY_F11_INDEXED(0)
+#define KEY_F12 KEY_F12_INDEXED(0)
+#define KEY_F13 KEY_F13_INDEXED(0)
+#define KEY_F14 KEY_F14_INDEXED(0)
+#define KEY_F15 KEY_F15_INDEXED(0)
+#define KEY_F16 KEY_F16_INDEXED(0)
+#define KEY_F17 KEY_F17_INDEXED(0)
+#define KEY_F18 KEY_F18_INDEXED(0)
+#define KEY_F19 KEY_F19_INDEXED(0)
+#define KEY_F20 KEY_F20_INDEXED(0)
+#define KEY_ESC KEY_ESC_INDEXED(0)
+#define KEY_TILDE KEY_TILDE_INDEXED(0)
+#define KEY_MINUS KEY_MINUS_INDEXED(0)
+#define KEY_EQUALS KEY_EQUALS_INDEXED(0)
+#define KEY_BACKSPACE KEY_BACKSPACE_INDEXED(0)
+#define KEY_TAB KEY_TAB_INDEXED(0)
+#define KEY_OPENBRACE KEY_OPENBRACE_INDEXED(0)
+#define KEY_CLOSEBRACE KEY_CLOSEBRACE_INDEXED(0)
+#define KEY_ENTER KEY_ENTER_INDEXED(0)
+#define KEY_COLON KEY_COLON_INDEXED(0)
+#define KEY_QUOTE KEY_QUOTE_INDEXED(0)
+#define KEY_BACKSLASH KEY_BACKSLASH_INDEXED(0)
+#define KEY_BACKSLASH2 KEY_BACKSLASH2_INDEXED(0)
+#define KEY_COMMA KEY_COMMA_INDEXED(0)
+#define KEY_STOP KEY_STOP_INDEXED(0)
+#define KEY_SLASH KEY_SLASH_INDEXED(0)
+#define KEY_SPACE KEY_SPACE_INDEXED(0)
+#define KEY_INSERT KEY_INSERT_INDEXED(0)
+#define KEY_DEL KEY_DEL_INDEXED(0)
+#define KEY_HOME KEY_HOME_INDEXED(0)
+#define KEY_END KEY_END_INDEXED(0)
+#define KEY_PGUP KEY_PGUP_INDEXED(0)
+#define KEY_PGDN KEY_PGDN_INDEXED(0)
+#define KEY_LEFT KEY_LEFT_INDEXED(0)
+#define KEY_RIGHT KEY_RIGHT_INDEXED(0)
+#define KEY_UP KEY_UP_INDEXED(0)
+#define KEY_DOWN KEY_DOWN_INDEXED(0)
+#define KEY_0_PAD KEY_0_PAD_INDEXED(0)
+#define KEY_1_PAD KEY_1_PAD_INDEXED(0)
+#define KEY_2_PAD KEY_2_PAD_INDEXED(0)
+#define KEY_3_PAD KEY_3_PAD_INDEXED(0)
+#define KEY_4_PAD KEY_4_PAD_INDEXED(0)
+#define KEY_5_PAD KEY_5_PAD_INDEXED(0)
+#define KEY_6_PAD KEY_6_PAD_INDEXED(0)
+#define KEY_7_PAD KEY_7_PAD_INDEXED(0)
+#define KEY_8_PAD KEY_8_PAD_INDEXED(0)
+#define KEY_9_PAD KEY_9_PAD_INDEXED(0)
+#define KEY_SLASH_PAD KEY_SLASH_PAD_INDEXED(0)
+#define KEY_ASTERISK KEY_ASTERISK_INDEXED(0)
+#define KEY_MINUS_PAD KEY_MINUS_PAD_INDEXED(0)
+#define KEY_PLUS_PAD KEY_PLUS_PAD_INDEXED(0)
+#define KEY_DEL_PAD KEY_DEL_PAD_INDEXED(0)
+#define KEY_ENTER_PAD KEY_ENTER_PAD_INDEXED(0)
+#define KEY_BS_PAD KEY_BS_PAD_INDEXED(0)
+#define KEY_TAB_PAD KEY_TAB_PAD_INDEXED(0)
+#define KEY_00_PAD KEY_00_PAD_INDEXED(0)
+#define KEY_000_PAD KEY_000_PAD_INDEXED(0)
+#define KEY_COMMA_PAD KEY_COMMA_PAD_INDEXED(0)
+#define KEY_EQUALS_PAD KEY_EQUALS_PAD_INDEXED(0)
+#define KEY_PRTSCR KEY_PRTSCR_INDEXED(0)
+#define KEY_PAUSE KEY_PAUSE_INDEXED(0)
+#define KEY_LSHIFT KEY_LSHIFT_INDEXED(0)
+#define KEY_RSHIFT KEY_RSHIFT_INDEXED(0)
+#define KEY_LCONTROL KEY_LCONTROL_INDEXED(0)
+#define KEY_RCONTROL KEY_RCONTROL_INDEXED(0)
+#define KEY_LALT KEY_LALT_INDEXED(0)
+#define KEY_RALT KEY_RALT_INDEXED(0)
+#define KEY_SCRLOCK KEY_SCRLOCK_INDEXED(0)
+#define KEY_NUMLOCK KEY_NUMLOCK_INDEXED(0)
+#define KEY_CAPSLOCK KEY_CAPSLOCK_INDEXED(0)
+#define KEY_LWIN KEY_LWIN_INDEXED(0)
+#define KEY_RWIN KEY_RWIN_INDEXED(0)
+#define KEY_MENU KEY_MENU_INDEXED(0)
+#define KEY_CANCEL KEY_CANCEL_INDEXED(0)
 
 // mouse axes as relative devices
-constexpr input_code MOUSECODE_X_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, ITEM_ID_XAXIS); }
-constexpr input_code MOUSECODE_Y_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, ITEM_ID_YAXIS); }
-constexpr input_code MOUSECODE_Z_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, ITEM_ID_ZAXIS); }
+constexpr input_code MOUSE_X_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, ITEM_ID_XAXIS); }
+constexpr input_code MOUSE_Y_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, ITEM_ID_YAXIS); }
+constexpr input_code MOUSE_Z_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_RELATIVE, ITEM_MODIFIER_NONE, ITEM_ID_ZAXIS); }
 
-#define MOUSECODE_X MOUSECODE_X_INDEXED(0)
-#define MOUSECODE_Y MOUSECODE_Y_INDEXED(0)
-#define MOUSECODE_Z MOUSECODE_Z_INDEXED(0)
+#define MOUSE_X MOUSE_X_INDEXED(0)
+#define MOUSE_Y MOUSE_Y_INDEXED(0)
+#define MOUSE_Z MOUSE_Z_INDEXED(0)
 
 // mouse axes as switches in +/- direction
-constexpr input_code MOUSECODE_X_POS_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_XAXIS); }
-constexpr input_code MOUSECODE_X_NEG_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_XAXIS); }
-constexpr input_code MOUSECODE_Y_POS_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_YAXIS); }
-constexpr input_code MOUSECODE_Y_NEG_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_YAXIS); }
-constexpr input_code MOUSECODE_Z_POS_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_ZAXIS); }
-constexpr input_code MOUSECODE_Z_NEG_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_ZAXIS); }
+constexpr input_code MOUSE_X_POS_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_XAXIS); }
+constexpr input_code MOUSE_X_NEG_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_XAXIS); }
+constexpr input_code MOUSE_Y_POS_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_YAXIS); }
+constexpr input_code MOUSE_Y_NEG_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_YAXIS); }
+constexpr input_code MOUSE_Z_POS_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_ZAXIS); }
+constexpr input_code MOUSE_Z_NEG_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_ZAXIS); }
 
-#define MOUSECODE_X_POS_SWITCH MOUSECODE_X_POS_SWITCH_INDEXED(0)
-#define MOUSECODE_X_NEG_SWITCH MOUSECODE_X_NEG_SWITCH_INDEXED(0)
-#define MOUSECODE_Y_POS_SWITCH MOUSECODE_Y_POS_SWITCH_INDEXED(0)
-#define MOUSECODE_Y_NEG_SWITCH MOUSECODE_Y_NEG_SWITCH_INDEXED(0)
-#define MOUSECODE_Z_POS_SWITCH MOUSECODE_Z_POS_SWITCH_INDEXED(0)
-#define MOUSECODE_Z_NEG_SWITCH MOUSECODE_Z_NEG_SWITCH_INDEXED(0)
+#define MOUSE_X_POS_SWITCH MOUSE_X_POS_SWITCH_INDEXED(0)
+#define MOUSE_X_NEG_SWITCH MOUSE_X_NEG_SWITCH_INDEXED(0)
+#define MOUSE_Y_POS_SWITCH MOUSE_Y_POS_SWITCH_INDEXED(0)
+#define MOUSE_Y_NEG_SWITCH MOUSE_Y_NEG_SWITCH_INDEXED(0)
+#define MOUSE_Z_POS_SWITCH MOUSE_Z_POS_SWITCH_INDEXED(0)
+#define MOUSE_Z_NEG_SWITCH MOUSE_Z_NEG_SWITCH_INDEXED(0)
 
 // mouse buttons
-constexpr input_code MOUSECODE_BUTTON1_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON1); }
-constexpr input_code MOUSECODE_BUTTON2_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON2); }
-constexpr input_code MOUSECODE_BUTTON3_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON3); }
-constexpr input_code MOUSECODE_BUTTON4_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON4); }
-constexpr input_code MOUSECODE_BUTTON5_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON5); }
-constexpr input_code MOUSECODE_BUTTON6_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON6); }
-constexpr input_code MOUSECODE_BUTTON7_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON7); }
-constexpr input_code MOUSECODE_BUTTON8_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON8); }
+constexpr input_code MOUSE_BUTTON1_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON1); }
+constexpr input_code MOUSE_BUTTON2_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON2); }
+constexpr input_code MOUSE_BUTTON3_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON3); }
+constexpr input_code MOUSE_BUTTON4_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON4); }
+constexpr input_code MOUSE_BUTTON5_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON5); }
+constexpr input_code MOUSE_BUTTON6_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON6); }
+constexpr input_code MOUSE_BUTTON7_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON7); }
+constexpr input_code MOUSE_BUTTON8_INDEXED(int n) { return input_code(DEVICE_CLASS_MOUSE, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON8); }
 
-#define MOUSECODE_BUTTON1 MOUSECODE_BUTTON1_INDEXED(0)
-#define MOUSECODE_BUTTON2 MOUSECODE_BUTTON2_INDEXED(0)
-#define MOUSECODE_BUTTON3 MOUSECODE_BUTTON3_INDEXED(0)
-#define MOUSECODE_BUTTON4 MOUSECODE_BUTTON4_INDEXED(0)
-#define MOUSECODE_BUTTON5 MOUSECODE_BUTTON5_INDEXED(0)
-#define MOUSECODE_BUTTON6 MOUSECODE_BUTTON6_INDEXED(0)
-#define MOUSECODE_BUTTON7 MOUSECODE_BUTTON7_INDEXED(0)
-#define MOUSECODE_BUTTON8 MOUSECODE_BUTTON8_INDEXED(0)
+#define MOUSE_BUTTON1 MOUSE_BUTTON1_INDEXED(0)
+#define MOUSE_BUTTON2 MOUSE_BUTTON2_INDEXED(0)
+#define MOUSE_BUTTON3 MOUSE_BUTTON3_INDEXED(0)
+#define MOUSE_BUTTON4 MOUSE_BUTTON4_INDEXED(0)
+#define MOUSE_BUTTON5 MOUSE_BUTTON5_INDEXED(0)
+#define MOUSE_BUTTON6 MOUSE_BUTTON6_INDEXED(0)
+#define MOUSE_BUTTON7 MOUSE_BUTTON7_INDEXED(0)
+#define MOUSE_BUTTON8 MOUSE_BUTTON8_INDEXED(0)
 
 // gamepad axes as absolute devices
-constexpr input_code PADCODE_LEFTX_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_LEFTX); }
-constexpr input_code PADCODE_LEFTY_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_LEFTY); }
-constexpr input_code PADCODE_RIGHTX_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTX); }
-constexpr input_code PADCODE_RIGHTY_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTY); }
-constexpr input_code PADCODE_LEFTTRIGGER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_LEFTTRIGGER); }
-constexpr input_code PADCODE_RIGHTTRIGGER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTTRIGGER); }
+constexpr input_code PAD_LEFTX_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_LEFTX); }
+constexpr input_code PAD_LEFTY_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_LEFTY); }
+constexpr input_code PAD_RIGHTX_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTX); }
+constexpr input_code PAD_RIGHTY_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTY); }
+constexpr input_code PAD_LEFTTRIGGER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_LEFTTRIGGER); }
+constexpr input_code PAD_RIGHTTRIGGER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTTRIGGER); }
 
-#define PADCODE_LEFTX PADCODE_LEFTX_INDEXED(0)
-#define PADCODE_LEFTY PADCODE_LEFTY_INDEXED(0)
-#define PADCODE_RIGHTX PADCODE_RIGHTX_INDEXED(0)
-#define PADCODE_RIGHTY PADCODE_RIGHTY_INDEXED(0)
-#define PADCODE_LEFTTRIGGER PADCODE_LEFTTRIGGER_INDEXED(0)
-#define PADCODE_RIGHTTRIGGER PADCODE_RIGHTTRIGGER_INDEXED(0)
+#define PAD_LEFTX PAD_LEFTX_INDEXED(0)
+#define PAD_LEFTY PAD_LEFTY_INDEXED(0)
+#define PAD_RIGHTX PAD_RIGHTX_INDEXED(0)
+#define PAD_RIGHTY PAD_RIGHTY_INDEXED(0)
+#define PAD_LEFTTRIGGER PAD_LEFTTRIGGER_INDEXED(0)
+#define PAD_RIGHTTRIGGER PAD_RIGHTTRIGGER_INDEXED(0)
 
 // gamepad axes as absolute half-axes
-constexpr input_code PADCODE_LEFTX_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_LEFTX); }
-constexpr input_code PADCODE_LEFTX_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_LEFTX); }
-constexpr input_code PADCODE_LEFTY_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_LEFTY); }
-constexpr input_code PADCODE_LEFTY_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_LEFTY); }
-constexpr input_code PADCODE_RIGHTX_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RIGHTX); }
-constexpr input_code PADCODE_RIGHTX_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTX); }
-constexpr input_code PADCODE_RIGHTY_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RIGHTY); }
-constexpr input_code PADCODE_RIGHTY_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTY); }
-constexpr input_code PADCODE_LEFTTRIGGER_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_LEFTTRIGGER); }
-constexpr input_code PADCODE_LEFTTRIGGER_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_LEFTTRIGGER); }
-constexpr input_code PADCODE_RIGHTTRIGGER_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RIGHTTRIGGER); }
-constexpr input_code PADCODE_RIGHTTRIGGER_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTTRIGGER); }
+constexpr input_code PAD_LEFTX_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_LEFTX); }
+constexpr input_code PAD_LEFTX_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_LEFTX); }
+constexpr input_code PAD_LEFTY_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_LEFTY); }
+constexpr input_code PAD_LEFTY_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_LEFTY); }
+constexpr input_code PAD_RIGHTX_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RIGHTX); }
+constexpr input_code PAD_RIGHTX_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTX); }
+constexpr input_code PAD_RIGHTY_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RIGHTY); }
+constexpr input_code PAD_RIGHTY_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTY); }
+constexpr input_code PAD_LEFTTRIGGER_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_LEFTTRIGGER); }
+constexpr input_code PAD_LEFTTRIGGER_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_LEFTTRIGGER); }
+constexpr input_code PAD_RIGHTTRIGGER_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RIGHTTRIGGER); }
+constexpr input_code PAD_RIGHTTRIGGER_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTTRIGGER); }
 
-#define PADCODE_LEFTX_POS_ABSOLUTE PADCODE_LEFTX_POS_ABSOLUTE_INDEXED(0)
-#define PADCODE_LEFTX_NEG_ABSOLUTE PADCODE_LEFTX_NEG_ABSOLUTE_INDEXED(0)
-#define PADCODE_LEFTY_POS_ABSOLUTE PADCODE_LEFTY_POS_ABSOLUTE_INDEXED(0)
-#define PADCODE_LEFTY_NEG_ABSOLUTE PADCODE_LEFTY_NEG_ABSOLUTE_INDEXED(0)
-#define PADCODE_RIGHTX_POS_ABSOLUTE PADCODE_RIGHTX_POS_ABSOLUTE_INDEXED(0)
-#define PADCODE_RIGHTX_NEG_ABSOLUTE PADCODE_RIGHTX_NEG_ABSOLUTE_INDEXED(0)
-#define PADCODE_RIGHTY_POS_ABSOLUTE PADCODE_RIGHTY_POS_ABSOLUTE_INDEXED(0)
-#define PADCODE_RIGHTY_NEG_ABSOLUTE PADCODE_RIGHTY_NEG_ABSOLUTE_INDEXED(0)
-#define PADCODE_LEFTTRIGGER_POS_ABSOLUTE PADCODE_LEFTTRIGGER_POS_ABSOLUTE_INDEXED(0)
-#define PADCODE_LEFTTRIGGER_NEG_ABSOLUTE PADCODE_LEFTTRIGGER_NEG_ABSOLUTE_INDEXED(0)
-#define PADCODE_RIGHTTRIGGER_POS_ABSOLUTE PADCODE_RIGHTTRIGGER_POS_ABSOLUTE_INDEXED(0)
-#define PADCODE_RIGHTTRIGGER_NEG_ABSOLUTE PADCODE_RIGHTTRIGGER_NEG_ABSOLUTE_INDEXED(0)
+#define PAD_LEFTX_POS_ABSOLUTE PAD_LEFTX_POS_ABSOLUTE_INDEXED(0)
+#define PAD_LEFTX_NEG_ABSOLUTE PAD_LEFTX_NEG_ABSOLUTE_INDEXED(0)
+#define PAD_LEFTY_POS_ABSOLUTE PAD_LEFTY_POS_ABSOLUTE_INDEXED(0)
+#define PAD_LEFTY_NEG_ABSOLUTE PAD_LEFTY_NEG_ABSOLUTE_INDEXED(0)
+#define PAD_RIGHTX_POS_ABSOLUTE PAD_RIGHTX_POS_ABSOLUTE_INDEXED(0)
+#define PAD_RIGHTX_NEG_ABSOLUTE PAD_RIGHTX_NEG_ABSOLUTE_INDEXED(0)
+#define PAD_RIGHTY_POS_ABSOLUTE PAD_RIGHTY_POS_ABSOLUTE_INDEXED(0)
+#define PAD_RIGHTY_NEG_ABSOLUTE PAD_RIGHTY_NEG_ABSOLUTE_INDEXED(0)
+#define PAD_LEFTTRIGGER_POS_ABSOLUTE PAD_LEFTTRIGGER_POS_ABSOLUTE_INDEXED(0)
+#define PAD_LEFTTRIGGER_NEG_ABSOLUTE PAD_LEFTTRIGGER_NEG_ABSOLUTE_INDEXED(0)
+#define PAD_RIGHTTRIGGER_POS_ABSOLUTE PAD_RIGHTTRIGGER_POS_ABSOLUTE_INDEXED(0)
+#define PAD_RIGHTTRIGGER_NEG_ABSOLUTE PAD_RIGHTTRIGGER_NEG_ABSOLUTE_INDEXED(0)
 
 // gamepad axes as switches; X/Y are specially handled for left/right/up/down mapping
-constexpr input_code PADCODE_LEFTX_LEFT_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_LEFT, ITEM_ID_LEFTX); }
-constexpr input_code PADCODE_LEFTX_RIGHT_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_RIGHT, ITEM_ID_LEFTX); }
-constexpr input_code PADCODE_LEFTY_UP_SWITCH_INDEXED(int n)    { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_UP, ITEM_ID_LEFTY); }
-constexpr input_code PADCODE_LEFTY_DOWN_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_DOWN, ITEM_ID_LEFTY); }
-constexpr input_code PADCODE_RIGHTX_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RIGHTX); }
-constexpr input_code PADCODE_RIGHTX_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTX); }
-constexpr input_code PADCODE_RIGHTY_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RIGHTY); }
-constexpr input_code PADCODE_RIGHTY_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTY); }
-constexpr input_code PADCODE_LEFTTRIGGER_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_LEFTTRIGGER); }
-constexpr input_code PADCODE_LEFTTRIGGER_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_LEFTTRIGGER); }
-constexpr input_code PADCODE_RIGHTTRIGGER_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RIGHTTRIGGER); }
-constexpr input_code PADCODE_RIGHTTRIGGER_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTTRIGGER); }
+constexpr input_code PAD_LEFTX_LEFT_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_LEFT, ITEM_ID_LEFTX); }
+constexpr input_code PAD_LEFTX_RIGHT_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_RIGHT, ITEM_ID_LEFTX); }
+constexpr input_code PAD_LEFTY_UP_SWITCH_INDEXED(int n)    { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_UP, ITEM_ID_LEFTY); }
+constexpr input_code PAD_LEFTY_DOWN_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_DOWN, ITEM_ID_LEFTY); }
+constexpr input_code PAD_RIGHTX_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RIGHTX); }
+constexpr input_code PAD_RIGHTX_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTX); }
+constexpr input_code PAD_RIGHTY_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RIGHTY); }
+constexpr input_code PAD_RIGHTY_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTY); }
+constexpr input_code PAD_LEFTTRIGGER_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_LEFTTRIGGER); }
+constexpr input_code PAD_LEFTTRIGGER_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_LEFTTRIGGER); }
+constexpr input_code PAD_RIGHTTRIGGER_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RIGHTTRIGGER); }
+constexpr input_code PAD_RIGHTTRIGGER_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RIGHTTRIGGER); }
 
-#define PADCODE_LEFTX_LEFT_SWITCH PADCODE_LEFTX_LEFT_SWITCH_INDEXED(0)
-#define PADCODE_LEFTX_RIGHT_SWITCH PADCODE_LEFTX_RIGHT_SWITCH_INDEXED(0)
-#define PADCODE_LEFTY_UP_SWITCH PADCODE_LEFTY_UP_SWITCH_INDEXED(0)
-#define PADCODE_LEFTY_DOWN_SWITCH PADCODE_LEFTY_DOWN_SWITCH_INDEXED(0)
-#define PADCODE_RIGHTX_LEFT_SWITCH PADCODE_RIGHTX_LEFT_SWITCH_INDEXED(0)
-#define PADCODE_RIGHTX_RIGHT_SWITCH PADCODE_RIGHTX_RIGHT_SWITCH_INDEXED(0)
-#define PADCODE_RIGHTY_UP_SWITCH PADCODE_RIGHTY_UP_SWITCH_INDEXED(0)
-#define PADCODE_RIGHTY_DOWN_SWITCH PADCODE_RIGHTY_DOWN_SWITCH_INDEXED(0)
-#define PADCODE_LEFTTRIGGER_POS_SWITCH PADCODE_LEFTTRIGGER_POS_SWITCH_INDEXED(0)
-#define PADCODE_LEFTTRIGGER_NEG_SWITCH PADCODE_LEFTTRIGGER_NEG_SWITCH_INDEXED(0)
-#define PADCODE_RIGHTTRIGGER_POS_SWITCH PADCODE_RIGHTTRIGGER_POS_SWITCH_INDEXED(0)
-#define PADCODE_RIGHTTRIGGER_NEG_SWITCH PADCODE_RIGHTTRIGGER_NEG_SWITCH_INDEXED(0)
+#define PAD_LEFTX_LEFT_SWITCH PAD_LEFTX_LEFT_SWITCH_INDEXED(0)
+#define PAD_LEFTX_RIGHT_SWITCH PAD_LEFTX_RIGHT_SWITCH_INDEXED(0)
+#define PAD_LEFTY_UP_SWITCH PAD_LEFTY_UP_SWITCH_INDEXED(0)
+#define PAD_LEFTY_DOWN_SWITCH PAD_LEFTY_DOWN_SWITCH_INDEXED(0)
+#define PAD_RIGHTX_LEFT_SWITCH PAD_RIGHTX_LEFT_SWITCH_INDEXED(0)
+#define PAD_RIGHTX_RIGHT_SWITCH PAD_RIGHTX_RIGHT_SWITCH_INDEXED(0)
+#define PAD_RIGHTY_UP_SWITCH PAD_RIGHTY_UP_SWITCH_INDEXED(0)
+#define PAD_RIGHTY_DOWN_SWITCH PAD_RIGHTY_DOWN_SWITCH_INDEXED(0)
+#define PAD_LEFTTRIGGER_POS_SWITCH PAD_LEFTTRIGGER_POS_SWITCH_INDEXED(0)
+#define PAD_LEFTTRIGGER_NEG_SWITCH PAD_LEFTTRIGGER_NEG_SWITCH_INDEXED(0)
+#define PAD_RIGHTTRIGGER_POS_SWITCH PAD_RIGHTTRIGGER_POS_SWITCH_INDEXED(0)
+#define PAD_RIGHTTRIGGER_NEG_SWITCH PAD_RIGHTTRIGGER_NEG_SWITCH_INDEXED(0)
 
 // gamepad buttons
-constexpr input_code PADCODE_SOUTH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SOUTH); }
-constexpr input_code PADCODE_EAST_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_EAST); }
-constexpr input_code PADCODE_WEST_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_WEST); }
-constexpr input_code PADCODE_NORTH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_NORTH); }
-constexpr input_code PADCODE_GUIDE_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_GUIDE); }
-constexpr input_code PADCODE_LEFTSTICK_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTSTICK); }
-constexpr input_code PADCODE_RIGHTSTICK_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTSTICK); }
-constexpr input_code PADCODE_LEFTSHOULDER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTSHOULDER); }
-constexpr input_code PADCODE_RIGHTSHOULDER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTSHOULDER); }
-constexpr input_code PADCODE_MISC1_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC1); }
-constexpr input_code PADCODE_RIGHT_PADDLE1_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTPADDLE1); }
-constexpr input_code PADCODE_LEFT_PADDLE1_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTPADDLE1); }
-constexpr input_code PADCODE_RIGHT_PADDLE2_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTPADDLE2); }
-constexpr input_code PADCODE_LEFT_PADDLE2_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTPADDLE2); }
-constexpr input_code PADCODE_TOUCHPAD_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TOUCHPAD); }
-constexpr input_code PADCODE_MISC2_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC2); }
-constexpr input_code PADCODE_MISC3_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC3); }
-constexpr input_code PADCODE_MISC4_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC4); }
-constexpr input_code PADCODE_MISC5_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC5); }
-constexpr input_code PADCODE_MISC6_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC6); }
-constexpr input_code PADCODE_BACK_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACK); }
-constexpr input_code PADCODE_START_INDEXED(int n)    { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_START); }
+constexpr input_code PAD_SOUTH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SOUTH); }
+constexpr input_code PAD_EAST_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_EAST); }
+constexpr input_code PAD_WEST_INDEXED(int n)   { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_WEST); }
+constexpr input_code PAD_NORTH_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_NORTH); }
+constexpr input_code PAD_GUIDE_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_GUIDE); }
+constexpr input_code PAD_LEFTSTICK_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTSTICK); }
+constexpr input_code PAD_RIGHTSTICK_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTSTICK); }
+constexpr input_code PAD_LEFTSHOULDER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTSHOULDER); }
+constexpr input_code PAD_RIGHTSHOULDER_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTSHOULDER); }
+constexpr input_code PAD_MISC1_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC1); }
+constexpr input_code PAD_RIGHT_PADDLE1_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTPADDLE1); }
+constexpr input_code PAD_LEFT_PADDLE1_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTPADDLE1); }
+constexpr input_code PAD_RIGHT_PADDLE2_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_RIGHTPADDLE2); }
+constexpr input_code PAD_LEFT_PADDLE2_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_LEFTPADDLE2); }
+constexpr input_code PAD_TOUCHPAD_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_TOUCHPAD); }
+constexpr input_code PAD_MISC2_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC2); }
+constexpr input_code PAD_MISC3_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC3); }
+constexpr input_code PAD_MISC4_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC4); }
+constexpr input_code PAD_MISC5_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC5); }
+constexpr input_code PAD_MISC6_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_MISC6); }
+constexpr input_code PAD_BACK_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BACK); }
+constexpr input_code PAD_START_INDEXED(int n)    { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_START); }
 
-#define PADCODE_SOUTH PADCODE_SOUTH_INDEXED(0)
-#define PADCODE_EAST PADCODE_EAST_INDEXED(0)
-#define PADCODE_WEST PADCODE_WEST_INDEXED(0)
-#define PADCODE_NORTH PADCODE_NORTH_INDEXED(0)
-#define PADCODE_GUIDE PADCODE_GUIDE_INDEXED(0)
-#define PADCODE_LEFTSTICK PADCODE_LEFTSTICK_INDEXED(0)
-#define PADCODE_RIGHTSTICK PADCODE_RIGHTSTICK_INDEXED(0)
-#define PADCODE_LEFTSHOULDER PADCODE_LEFTSHOULDER_INDEXED(0)
-#define PADCODE_RIGHTSHOULDER PADCODE_RIGHTSHOULDER_INDEXED(0)
-#define PADCODE_MISC1 PADCODE_MISC1_INDEXED(0)
-#define PADCODE_RIGHTPADDLE1 PADCODE_RIGHTPADDLE1_INDEXED(0)
-#define PADCODE_LEFTPADDLE1 PADCODE_LEFTPADDLE1_INDEXED(0)
-#define PADCODE_RIGHTPADDLE2 PADCODE_RIGHTPADDLE2_INDEXED(0)
-#define PADCODE_LEFTPADDLE2 PADCODE_LEFTPADDLE2_INDEXED(0)
-#define PADCODE_TOUCHPAD PADCODE_TOUCHPAD_INDEXED(0)
-#define PADCODE_MISC2 PADCODE_MISC2_INDEXED(0)
-#define PADCODE_MISC3 PADCODE_MISC3_INDEXED(0)
-#define PADCODE_MISC4 PADCODE_MISC4_INDEXED(0)
-#define PADCODE_MISC5 PADCODE_MISC5_INDEXED(0)
-#define PADCODE_MISC6 PADCODE_MISC6_INDEXED(0)
-#define PADCODE_BACK PADCODE_BACK_INDEXED(0)
-#define PADCODE_START PADCODE_START_INDEXED(0)
+#define PAD_SOUTH PAD_SOUTH_INDEXED(0)
+#define PAD_EAST PAD_EAST_INDEXED(0)
+#define PAD_WEST PAD_WEST_INDEXED(0)
+#define PAD_NORTH PAD_NORTH_INDEXED(0)
+#define PAD_GUIDE PAD_GUIDE_INDEXED(0)
+#define PAD_LEFTSTICK PAD_LEFTSTICK_INDEXED(0)
+#define PAD_RIGHTSTICK PAD_RIGHTSTICK_INDEXED(0)
+#define PAD_LEFTSHOULDER PAD_LEFTSHOULDER_INDEXED(0)
+#define PAD_RIGHTSHOULDER PAD_RIGHTSHOULDER_INDEXED(0)
+#define PAD_MISC1 PAD_MISC1_INDEXED(0)
+#define PAD_RIGHTPADDLE1 PAD_RIGHTPADDLE1_INDEXED(0)
+#define PAD_LEFTPADDLE1 PAD_LEFTPADDLE1_INDEXED(0)
+#define PAD_RIGHTPADDLE2 PAD_RIGHTPADDLE2_INDEXED(0)
+#define PAD_LEFTPADDLE2 PAD_LEFTPADDLE2_INDEXED(0)
+#define PAD_TOUCHPAD PAD_TOUCHPAD_INDEXED(0)
+#define PAD_MISC2 PAD_MISC2_INDEXED(0)
+#define PAD_MISC3 PAD_MISC3_INDEXED(0)
+#define PAD_MISC4 PAD_MISC4_INDEXED(0)
+#define PAD_MISC5 PAD_MISC5_INDEXED(0)
+#define PAD_MISC6 PAD_MISC6_INDEXED(0)
+#define PAD_BACK PAD_BACK_INDEXED(0)
+#define PAD_START PAD_START_INDEXED(0)
 
 // gamepad hats
-constexpr input_code PADCODE_DPADUP_INDEXED(int n)    { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADUP); }
-constexpr input_code PADCODE_DPADDOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADDOWN); }
-constexpr input_code PADCODE_DPADLEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADLEFT); }
-constexpr input_code PADCODE_DPADRIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADRIGHT); }
+constexpr input_code PAD_DPADUP_INDEXED(int n)    { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADUP); }
+constexpr input_code PAD_DPADDOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADDOWN); }
+constexpr input_code PAD_DPADLEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADLEFT); }
+constexpr input_code PAD_DPADRIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_GAMEPAD, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_DPADRIGHT); }
 
-#define PADCODE_DPADUP    PADCODE_DPADUP_INDEXED(0)
-#define PADCODE_DPADDOWN  PADCODE_DPADDOWN_INDEXED(0)
-#define PADCODE_DPADLEFT  PADCODE_DPADLEFT_INDEXED(0)
-#define PADCODE_DPADRIGHT PADCODE_DPADRIGHT_INDEXED(0)
+#define PAD_DPADUP    PAD_DPADUP_INDEXED(0)
+#define PAD_DPADDOWN  PAD_DPADDOWN_INDEXED(0)
+#define PAD_DPADLEFT  PAD_DPADLEFT_INDEXED(0)
+#define PAD_DPADRIGHT PAD_DPADRIGHT_INDEXED(0)
 
 // joystick axes as absolute devices
-constexpr input_code JOYCODE_X_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_XAXIS); }
-constexpr input_code JOYCODE_Y_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_YAXIS); }
-constexpr input_code JOYCODE_Z_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_ZAXIS); }
-constexpr input_code JOYCODE_U_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RXAXIS); }
-constexpr input_code JOYCODE_V_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RYAXIS); }
-constexpr input_code JOYCODE_W_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RZAXIS); }
+constexpr input_code JOY_X_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_XAXIS); }
+constexpr input_code JOY_Y_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_YAXIS); }
+constexpr input_code JOY_Z_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_ZAXIS); }
+constexpr input_code JOY_U_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RXAXIS); }
+constexpr input_code JOY_V_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RYAXIS); }
+constexpr input_code JOY_W_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_RZAXIS); }
 
-#define JOYCODE_X JOYCODE_X_INDEXED(0)
-#define JOYCODE_Y JOYCODE_Y_INDEXED(0)
-#define JOYCODE_Z JOYCODE_Z_INDEXED(0)
-#define JOYCODE_U JOYCODE_U_INDEXED(0)
-#define JOYCODE_V JOYCODE_V_INDEXED(0)
-#define JOYCODE_W JOYCODE_W_INDEXED(0)
+#define JOY_X JOY_X_INDEXED(0)
+#define JOY_Y JOY_Y_INDEXED(0)
+#define JOY_Z JOY_Z_INDEXED(0)
+#define JOY_U JOY_U_INDEXED(0)
+#define JOY_V JOY_V_INDEXED(0)
+#define JOY_W JOY_W_INDEXED(0)
 
 // joystick axes as absolute half-axes
-constexpr input_code JOYCODE_X_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_XAXIS); }
-constexpr input_code JOYCODE_X_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_XAXIS); }
-constexpr input_code JOYCODE_Y_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_YAXIS); }
-constexpr input_code JOYCODE_Y_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_YAXIS); }
-constexpr input_code JOYCODE_Z_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_ZAXIS); }
-constexpr input_code JOYCODE_Z_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_ZAXIS); }
-constexpr input_code JOYCODE_U_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RXAXIS); }
-constexpr input_code JOYCODE_U_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RXAXIS); }
-constexpr input_code JOYCODE_V_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RYAXIS); }
-constexpr input_code JOYCODE_V_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RYAXIS); }
-constexpr input_code JOYCODE_W_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RZAXIS); }
-constexpr input_code JOYCODE_W_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RZAXIS); }
+constexpr input_code JOY_X_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_XAXIS); }
+constexpr input_code JOY_X_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_XAXIS); }
+constexpr input_code JOY_Y_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_YAXIS); }
+constexpr input_code JOY_Y_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_YAXIS); }
+constexpr input_code JOY_Z_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_ZAXIS); }
+constexpr input_code JOY_Z_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_ZAXIS); }
+constexpr input_code JOY_U_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RXAXIS); }
+constexpr input_code JOY_U_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RXAXIS); }
+constexpr input_code JOY_V_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RYAXIS); }
+constexpr input_code JOY_V_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RYAXIS); }
+constexpr input_code JOY_W_POS_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_POS, ITEM_ID_RZAXIS); }
+constexpr input_code JOY_W_NEG_ABSOLUTE_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NEG, ITEM_ID_RZAXIS); }
 
-#define JOYCODE_X_POS_ABSOLUTE JOYCODE_X_POS_ABSOLUTE_INDEXED(0)
-#define JOYCODE_X_NEG_ABSOLUTE JOYCODE_X_NEG_ABSOLUTE_INDEXED(0)
-#define JOYCODE_Y_POS_ABSOLUTE JOYCODE_Y_POS_ABSOLUTE_INDEXED(0)
-#define JOYCODE_Y_NEG_ABSOLUTE JOYCODE_Y_NEG_ABSOLUTE_INDEXED(0)
-#define JOYCODE_Z_POS_ABSOLUTE JOYCODE_Z_POS_ABSOLUTE_INDEXED(0)
-#define JOYCODE_Z_NEG_ABSOLUTE JOYCODE_Z_NEG_ABSOLUTE_INDEXED(0)
-#define JOYCODE_U_POS_ABSOLUTE JOYCODE_U_POS_ABSOLUTE_INDEXED(0)
-#define JOYCODE_U_NEG_ABSOLUTE JOYCODE_U_NEG_ABSOLUTE_INDEXED(0)
-#define JOYCODE_V_POS_ABSOLUTE JOYCODE_V_POS_ABSOLUTE_INDEXED(0)
-#define JOYCODE_V_NEG_ABSOLUTE JOYCODE_V_NEG_ABSOLUTE_INDEXED(0)
-#define JOYCODE_W_POS_ABSOLUTE JOYCODE_W_POS_ABSOLUTE_INDEXED(0)
-#define JOYCODE_W_NEG_ABSOLUTE JOYCODE_W_NEG_ABSOLUTE_INDEXED(0)
+#define JOY_X_POS_ABSOLUTE JOY_X_POS_ABSOLUTE_INDEXED(0)
+#define JOY_X_NEG_ABSOLUTE JOY_X_NEG_ABSOLUTE_INDEXED(0)
+#define JOY_Y_POS_ABSOLUTE JOY_Y_POS_ABSOLUTE_INDEXED(0)
+#define JOY_Y_NEG_ABSOLUTE JOY_Y_NEG_ABSOLUTE_INDEXED(0)
+#define JOY_Z_POS_ABSOLUTE JOY_Z_POS_ABSOLUTE_INDEXED(0)
+#define JOY_Z_NEG_ABSOLUTE JOY_Z_NEG_ABSOLUTE_INDEXED(0)
+#define JOY_U_POS_ABSOLUTE JOY_U_POS_ABSOLUTE_INDEXED(0)
+#define JOY_U_NEG_ABSOLUTE JOY_U_NEG_ABSOLUTE_INDEXED(0)
+#define JOY_V_POS_ABSOLUTE JOY_V_POS_ABSOLUTE_INDEXED(0)
+#define JOY_V_NEG_ABSOLUTE JOY_V_NEG_ABSOLUTE_INDEXED(0)
+#define JOY_W_POS_ABSOLUTE JOY_W_POS_ABSOLUTE_INDEXED(0)
+#define JOY_W_NEG_ABSOLUTE JOY_W_NEG_ABSOLUTE_INDEXED(0)
 
 // joystick axes as switches; X/Y are specially handled for left/right/up/down mapping
-constexpr input_code JOYCODE_X_LEFT_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_LEFT, ITEM_ID_XAXIS); }
-constexpr input_code JOYCODE_X_RIGHT_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_RIGHT, ITEM_ID_XAXIS); }
-constexpr input_code JOYCODE_Y_UP_SWITCH_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_UP, ITEM_ID_YAXIS); }
-constexpr input_code JOYCODE_Y_DOWN_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_DOWN, ITEM_ID_YAXIS); }
-constexpr input_code JOYCODE_Z_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_ZAXIS); }
-constexpr input_code JOYCODE_Z_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_ZAXIS); }
-constexpr input_code JOYCODE_U_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RXAXIS); }
-constexpr input_code JOYCODE_U_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RXAXIS); }
-constexpr input_code JOYCODE_V_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RYAXIS); }
-constexpr input_code JOYCODE_V_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RYAXIS); }
-constexpr input_code JOYCODE_W_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RZAXIS); }
-constexpr input_code JOYCODE_W_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RZAXIS); }
+constexpr input_code JOY_X_LEFT_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_LEFT, ITEM_ID_XAXIS); }
+constexpr input_code JOY_X_RIGHT_SWITCH_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_RIGHT, ITEM_ID_XAXIS); }
+constexpr input_code JOY_Y_UP_SWITCH_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_UP, ITEM_ID_YAXIS); }
+constexpr input_code JOY_Y_DOWN_SWITCH_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_DOWN, ITEM_ID_YAXIS); }
+constexpr input_code JOY_Z_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_ZAXIS); }
+constexpr input_code JOY_Z_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_ZAXIS); }
+constexpr input_code JOY_U_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RXAXIS); }
+constexpr input_code JOY_U_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RXAXIS); }
+constexpr input_code JOY_V_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RYAXIS); }
+constexpr input_code JOY_V_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RYAXIS); }
+constexpr input_code JOY_W_POS_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_POS, ITEM_ID_RZAXIS); }
+constexpr input_code JOY_W_NEG_SWITCH_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NEG, ITEM_ID_RZAXIS); }
 
-#define JOYCODE_X_LEFT_SWITCH JOYCODE_X_LEFT_SWITCH_INDEXED(0)
-#define JOYCODE_X_RIGHT_SWITCH JOYCODE_X_RIGHT_SWITCH_INDEXED(0)
-#define JOYCODE_Y_UP_SWITCH JOYCODE_Y_UP_SWITCH_INDEXED(0)
-#define JOYCODE_Y_DOWN_SWITCH JOYCODE_Y_DOWN_SWITCH_INDEXED(0)
-#define JOYCODE_Z_POS_SWITCH JOYCODE_Z_POS_SWITCH_INDEXED(0)
-#define JOYCODE_Z_NEG_SWITCH JOYCODE_Z_NEG_SWITCH_INDEXED(0)
-#define JOYCODE_U_POS_SWITCH JOYCODE_U_POS_SWITCH_INDEXED(0)
-#define JOYCODE_U_NEG_SWITCH JOYCODE_U_NEG_SWITCH_INDEXED(0)
-#define JOYCODE_V_POS_SWITCH JOYCODE_V_POS_SWITCH_INDEXED(0)
-#define JOYCODE_V_NEG_SWITCH JOYCODE_V_NEG_SWITCH_INDEXED(0)
-#define JOYCODE_W_POS_SWITCH JOYCODE_W_POS_SWITCH_INDEXED(0)
-#define JOYCODE_W_NEG_SWITCH JOYCODE_W_NEG_SWITCH_INDEXED(0)
+#define JOY_X_LEFT_SWITCH JOY_X_LEFT_SWITCH_INDEXED(0)
+#define JOY_X_RIGHT_SWITCH JOY_X_RIGHT_SWITCH_INDEXED(0)
+#define JOY_Y_UP_SWITCH JOY_Y_UP_SWITCH_INDEXED(0)
+#define JOY_Y_DOWN_SWITCH JOY_Y_DOWN_SWITCH_INDEXED(0)
+#define JOY_Z_POS_SWITCH JOY_Z_POS_SWITCH_INDEXED(0)
+#define JOY_Z_NEG_SWITCH JOY_Z_NEG_SWITCH_INDEXED(0)
+#define JOY_U_POS_SWITCH JOY_U_POS_SWITCH_INDEXED(0)
+#define JOY_U_NEG_SWITCH JOY_U_NEG_SWITCH_INDEXED(0)
+#define JOY_V_POS_SWITCH JOY_V_POS_SWITCH_INDEXED(0)
+#define JOY_V_NEG_SWITCH JOY_V_NEG_SWITCH_INDEXED(0)
+#define JOY_W_POS_SWITCH JOY_W_POS_SWITCH_INDEXED(0)
+#define JOY_W_NEG_SWITCH JOY_W_NEG_SWITCH_INDEXED(0)
 
 // joystick buttons
-constexpr input_code JOYCODE_BUTTON1_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON1); }
-constexpr input_code JOYCODE_BUTTON2_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON2); }
-constexpr input_code JOYCODE_BUTTON3_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON3); }
-constexpr input_code JOYCODE_BUTTON4_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON4); }
-constexpr input_code JOYCODE_BUTTON5_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON5); }
-constexpr input_code JOYCODE_BUTTON6_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON6); }
-constexpr input_code JOYCODE_BUTTON7_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON7); }
-constexpr input_code JOYCODE_BUTTON8_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON8); }
-constexpr input_code JOYCODE_BUTTON9_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON9); }
-constexpr input_code JOYCODE_BUTTON10_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON10); }
-constexpr input_code JOYCODE_BUTTON11_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON11); }
-constexpr input_code JOYCODE_BUTTON12_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON12); }
-constexpr input_code JOYCODE_BUTTON13_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON13); }
-constexpr input_code JOYCODE_BUTTON14_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON14); }
-constexpr input_code JOYCODE_BUTTON15_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON15); }
-constexpr input_code JOYCODE_BUTTON16_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON16); }
-constexpr input_code JOYCODE_BUTTON17_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON17); }
-constexpr input_code JOYCODE_BUTTON18_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON18); }
-constexpr input_code JOYCODE_BUTTON19_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON19); }
-constexpr input_code JOYCODE_BUTTON20_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON20); }
-constexpr input_code JOYCODE_BUTTON21_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON21); }
-constexpr input_code JOYCODE_BUTTON22_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON22); }
-constexpr input_code JOYCODE_BUTTON23_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON23); }
-constexpr input_code JOYCODE_BUTTON24_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON24); }
-constexpr input_code JOYCODE_BUTTON25_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON25); }
-constexpr input_code JOYCODE_BUTTON26_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON26); }
-constexpr input_code JOYCODE_BUTTON27_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON27); }
-constexpr input_code JOYCODE_BUTTON28_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON28); }
-constexpr input_code JOYCODE_BUTTON29_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON29); }
-constexpr input_code JOYCODE_BUTTON30_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON30); }
-constexpr input_code JOYCODE_BUTTON31_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON31); }
-constexpr input_code JOYCODE_BUTTON32_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON32); }
-constexpr input_code JOYCODE_SELECT_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SELECT); }
-constexpr input_code JOYCODE_START_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_START); }
+constexpr input_code JOY_BUTTON1_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON1); }
+constexpr input_code JOY_BUTTON2_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON2); }
+constexpr input_code JOY_BUTTON3_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON3); }
+constexpr input_code JOY_BUTTON4_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON4); }
+constexpr input_code JOY_BUTTON5_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON5); }
+constexpr input_code JOY_BUTTON6_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON6); }
+constexpr input_code JOY_BUTTON7_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON7); }
+constexpr input_code JOY_BUTTON8_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON8); }
+constexpr input_code JOY_BUTTON9_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON9); }
+constexpr input_code JOY_BUTTON10_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON10); }
+constexpr input_code JOY_BUTTON11_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON11); }
+constexpr input_code JOY_BUTTON12_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON12); }
+constexpr input_code JOY_BUTTON13_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON13); }
+constexpr input_code JOY_BUTTON14_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON14); }
+constexpr input_code JOY_BUTTON15_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON15); }
+constexpr input_code JOY_BUTTON16_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON16); }
+constexpr input_code JOY_BUTTON17_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON17); }
+constexpr input_code JOY_BUTTON18_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON18); }
+constexpr input_code JOY_BUTTON19_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON19); }
+constexpr input_code JOY_BUTTON20_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON20); }
+constexpr input_code JOY_BUTTON21_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON21); }
+constexpr input_code JOY_BUTTON22_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON22); }
+constexpr input_code JOY_BUTTON23_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON23); }
+constexpr input_code JOY_BUTTON24_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON24); }
+constexpr input_code JOY_BUTTON25_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON25); }
+constexpr input_code JOY_BUTTON26_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON26); }
+constexpr input_code JOY_BUTTON27_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON27); }
+constexpr input_code JOY_BUTTON28_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON28); }
+constexpr input_code JOY_BUTTON29_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON29); }
+constexpr input_code JOY_BUTTON30_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON30); }
+constexpr input_code JOY_BUTTON31_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON31); }
+constexpr input_code JOY_BUTTON32_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON32); }
+constexpr input_code JOY_SELECT_INDEXED(int n)   { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_SELECT); }
+constexpr input_code JOY_START_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_START); }
 
-#define JOYCODE_BUTTON1 JOYCODE_BUTTON1_INDEXED(0)
-#define JOYCODE_BUTTON2 JOYCODE_BUTTON2_INDEXED(0)
-#define JOYCODE_BUTTON3 JOYCODE_BUTTON3_INDEXED(0)
-#define JOYCODE_BUTTON4 JOYCODE_BUTTON4_INDEXED(0)
-#define JOYCODE_BUTTON5 JOYCODE_BUTTON5_INDEXED(0)
-#define JOYCODE_BUTTON6 JOYCODE_BUTTON6_INDEXED(0)
-#define JOYCODE_BUTTON7 JOYCODE_BUTTON7_INDEXED(0)
-#define JOYCODE_BUTTON8 JOYCODE_BUTTON8_INDEXED(0)
-#define JOYCODE_BUTTON9 JOYCODE_BUTTON9_INDEXED(0)
-#define JOYCODE_BUTTON10 JOYCODE_BUTTON10_INDEXED(0)
-#define JOYCODE_BUTTON11 JOYCODE_BUTTON11_INDEXED(0)
-#define JOYCODE_BUTTON12 JOYCODE_BUTTON12_INDEXED(0)
-#define JOYCODE_BUTTON13 JOYCODE_BUTTON13_INDEXED(0)
-#define JOYCODE_BUTTON14 JOYCODE_BUTTON14_INDEXED(0)
-#define JOYCODE_BUTTON15 JOYCODE_BUTTON15_INDEXED(0)
-#define JOYCODE_BUTTON16 JOYCODE_BUTTON16_INDEXED(0)
-#define JOYCODE_BUTTON17 JOYCODE_BUTTON17_INDEXED(0)
-#define JOYCODE_BUTTON18 JOYCODE_BUTTON18_INDEXED(0)
-#define JOYCODE_BUTTON19 JOYCODE_BUTTON19_INDEXED(0)
-#define JOYCODE_BUTTON20 JOYCODE_BUTTON20_INDEXED(0)
-#define JOYCODE_BUTTON21 JOYCODE_BUTTON21_INDEXED(0)
-#define JOYCODE_BUTTON22 JOYCODE_BUTTON22_INDEXED(0)
-#define JOYCODE_BUTTON23 JOYCODE_BUTTON23_INDEXED(0)
-#define JOYCODE_BUTTON24 JOYCODE_BUTTON24_INDEXED(0)
-#define JOYCODE_BUTTON25 JOYCODE_BUTTON25_INDEXED(0)
-#define JOYCODE_BUTTON26 JOYCODE_BUTTON26_INDEXED(0)
-#define JOYCODE_BUTTON27 JOYCODE_BUTTON27_INDEXED(0)
-#define JOYCODE_BUTTON28 JOYCODE_BUTTON28_INDEXED(0)
-#define JOYCODE_BUTTON29 JOYCODE_BUTTON29_INDEXED(0)
-#define JOYCODE_BUTTON30 JOYCODE_BUTTON30_INDEXED(0)
-#define JOYCODE_BUTTON31 JOYCODE_BUTTON31_INDEXED(0)
-#define JOYCODE_BUTTON32 JOYCODE_BUTTON32_INDEXED(0)
-#define JOYCODE_SELECT JOYCODE_SELECT_INDEXED(0)
-#define JOYCODE_START JOYCODE_START_INDEXED(0)
+#define JOY_BUTTON1 JOY_BUTTON1_INDEXED(0)
+#define JOY_BUTTON2 JOY_BUTTON2_INDEXED(0)
+#define JOY_BUTTON3 JOY_BUTTON3_INDEXED(0)
+#define JOY_BUTTON4 JOY_BUTTON4_INDEXED(0)
+#define JOY_BUTTON5 JOY_BUTTON5_INDEXED(0)
+#define JOY_BUTTON6 JOY_BUTTON6_INDEXED(0)
+#define JOY_BUTTON7 JOY_BUTTON7_INDEXED(0)
+#define JOY_BUTTON8 JOY_BUTTON8_INDEXED(0)
+#define JOY_BUTTON9 JOY_BUTTON9_INDEXED(0)
+#define JOY_BUTTON10 JOY_BUTTON10_INDEXED(0)
+#define JOY_BUTTON11 JOY_BUTTON11_INDEXED(0)
+#define JOY_BUTTON12 JOY_BUTTON12_INDEXED(0)
+#define JOY_BUTTON13 JOY_BUTTON13_INDEXED(0)
+#define JOY_BUTTON14 JOY_BUTTON14_INDEXED(0)
+#define JOY_BUTTON15 JOY_BUTTON15_INDEXED(0)
+#define JOY_BUTTON16 JOY_BUTTON16_INDEXED(0)
+#define JOY_BUTTON17 JOY_BUTTON17_INDEXED(0)
+#define JOY_BUTTON18 JOY_BUTTON18_INDEXED(0)
+#define JOY_BUTTON19 JOY_BUTTON19_INDEXED(0)
+#define JOY_BUTTON20 JOY_BUTTON20_INDEXED(0)
+#define JOY_BUTTON21 JOY_BUTTON21_INDEXED(0)
+#define JOY_BUTTON22 JOY_BUTTON22_INDEXED(0)
+#define JOY_BUTTON23 JOY_BUTTON23_INDEXED(0)
+#define JOY_BUTTON24 JOY_BUTTON24_INDEXED(0)
+#define JOY_BUTTON25 JOY_BUTTON25_INDEXED(0)
+#define JOY_BUTTON26 JOY_BUTTON26_INDEXED(0)
+#define JOY_BUTTON27 JOY_BUTTON27_INDEXED(0)
+#define JOY_BUTTON28 JOY_BUTTON28_INDEXED(0)
+#define JOY_BUTTON29 JOY_BUTTON29_INDEXED(0)
+#define JOY_BUTTON30 JOY_BUTTON30_INDEXED(0)
+#define JOY_BUTTON31 JOY_BUTTON31_INDEXED(0)
+#define JOY_BUTTON32 JOY_BUTTON32_INDEXED(0)
+#define JOY_SELECT JOY_SELECT_INDEXED(0)
+#define JOY_START JOY_START_INDEXED(0)
 
 // joystick hats
-constexpr input_code JOYCODE_HAT1UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1UP); }
-constexpr input_code JOYCODE_HAT1DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1DOWN); }
-constexpr input_code JOYCODE_HAT1LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1LEFT); }
-constexpr input_code JOYCODE_HAT1RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1RIGHT); }
-constexpr input_code JOYCODE_HAT2UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2UP); }
-constexpr input_code JOYCODE_HAT2DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2DOWN); }
-constexpr input_code JOYCODE_HAT2LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2LEFT); }
-constexpr input_code JOYCODE_HAT2RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2RIGHT); }
-constexpr input_code JOYCODE_HAT3UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3UP); }
-constexpr input_code JOYCODE_HAT3DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3DOWN); }
-constexpr input_code JOYCODE_HAT3LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3LEFT); }
-constexpr input_code JOYCODE_HAT3RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3RIGHT); }
-constexpr input_code JOYCODE_HAT4UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4UP); }
-constexpr input_code JOYCODE_HAT4DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4DOWN); }
-constexpr input_code JOYCODE_HAT4LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4LEFT); }
-constexpr input_code JOYCODE_HAT4RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4RIGHT); }
+constexpr input_code JOY_HAT1UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1UP); }
+constexpr input_code JOY_HAT1DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1DOWN); }
+constexpr input_code JOY_HAT1LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1LEFT); }
+constexpr input_code JOY_HAT1RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT1RIGHT); }
+constexpr input_code JOY_HAT2UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2UP); }
+constexpr input_code JOY_HAT2DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2DOWN); }
+constexpr input_code JOY_HAT2LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2LEFT); }
+constexpr input_code JOY_HAT2RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT2RIGHT); }
+constexpr input_code JOY_HAT3UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3UP); }
+constexpr input_code JOY_HAT3DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3DOWN); }
+constexpr input_code JOY_HAT3LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3LEFT); }
+constexpr input_code JOY_HAT3RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT3RIGHT); }
+constexpr input_code JOY_HAT4UP_INDEXED(int n)    { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4UP); }
+constexpr input_code JOY_HAT4DOWN_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4DOWN); }
+constexpr input_code JOY_HAT4LEFT_INDEXED(int n)  { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4LEFT); }
+constexpr input_code JOY_HAT4RIGHT_INDEXED(int n) { return input_code(DEVICE_CLASS_JOYSTICK, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_HAT4RIGHT); }
 
-#define JOYCODE_HAT1UP    JOYCODE_HAT1UP_INDEXED(0)
-#define JOYCODE_HAT1DOWN  JOYCODE_HAT1DOWN_INDEXED(0)
-#define JOYCODE_HAT1LEFT  JOYCODE_HAT1LEFT_INDEXED(0)
-#define JOYCODE_HAT1RIGHT JOYCODE_HAT1RIGHT_INDEXED(0)
-#define JOYCODE_HAT2UP    JOYCODE_HAT2UP_INDEXED(0)
-#define JOYCODE_HAT2DOWN  JOYCODE_HAT2DOWN_INDEXED(0)
-#define JOYCODE_HAT2LEFT  JOYCODE_HAT2LEFT_INDEXED(0)
-#define JOYCODE_HAT2RIGHT JOYCODE_HAT2RIGHT_INDEXED(0)
-#define JOYCODE_HAT3UP    JOYCODE_HAT3UP_INDEXED(0)
-#define JOYCODE_HAT3DOWN  JOYCODE_HAT3DOWN_INDEXED(0)
-#define JOYCODE_HAT3LEFT  JOYCODE_HAT3LEFT_INDEXED(0)
-#define JOYCODE_HAT3RIGHT JOYCODE_HAT3RIGHT_INDEXED(0)
-#define JOYCODE_HAT4UP    JOYCODE_HAT4UP_INDEXED(0)
-#define JOYCODE_HAT4DOWN  JOYCODE_HAT4DOWN_INDEXED(0)
-#define JOYCODE_HAT4LEFT  JOYCODE_HAT4LEFT_INDEXED(0)
-#define JOYCODE_HAT4RIGHT JOYCODE_HAT4RIGHT_INDEXED(0)
+#define JOY_HAT1UP    JOY_HAT1UP_INDEXED(0)
+#define JOY_HAT1DOWN  JOY_HAT1DOWN_INDEXED(0)
+#define JOY_HAT1LEFT  JOY_HAT1LEFT_INDEXED(0)
+#define JOY_HAT1RIGHT JOY_HAT1RIGHT_INDEXED(0)
+#define JOY_HAT2UP    JOY_HAT2UP_INDEXED(0)
+#define JOY_HAT2DOWN  JOY_HAT2DOWN_INDEXED(0)
+#define JOY_HAT2LEFT  JOY_HAT2LEFT_INDEXED(0)
+#define JOY_HAT2RIGHT JOY_HAT2RIGHT_INDEXED(0)
+#define JOY_HAT3UP    JOY_HAT3UP_INDEXED(0)
+#define JOY_HAT3DOWN  JOY_HAT3DOWN_INDEXED(0)
+#define JOY_HAT3LEFT  JOY_HAT3LEFT_INDEXED(0)
+#define JOY_HAT3RIGHT JOY_HAT3RIGHT_INDEXED(0)
+#define JOY_HAT4UP    JOY_HAT4UP_INDEXED(0)
+#define JOY_HAT4DOWN  JOY_HAT4DOWN_INDEXED(0)
+#define JOY_HAT4LEFT  JOY_HAT4LEFT_INDEXED(0)
+#define JOY_HAT4RIGHT JOY_HAT4RIGHT_INDEXED(0)
 
 // gun axes as absolute devices
-constexpr input_code GUNCODE_X_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_XAXIS); }
-constexpr input_code GUNCODE_Y_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_YAXIS); }
+constexpr input_code GUN_X_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_XAXIS); }
+constexpr input_code GUN_Y_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_ABSOLUTE, ITEM_MODIFIER_NONE, ITEM_ID_YAXIS); }
 
-#define GUNCODE_X GUNCODE_X_INDEXED(0)
-#define GUNCODE_Y GUNCODE_Y_INDEXED(0)
+#define GUN_X GUN_X_INDEXED(0)
+#define GUN_Y GUN_Y_INDEXED(0)
 
 // gun buttons
-constexpr input_code GUNCODE_BUTTON1_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON1); }
-constexpr input_code GUNCODE_BUTTON2_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON2); }
-constexpr input_code GUNCODE_BUTTON3_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON3); }
-constexpr input_code GUNCODE_BUTTON4_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON4); }
-constexpr input_code GUNCODE_BUTTON5_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON5); }
-constexpr input_code GUNCODE_BUTTON6_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON6); }
-constexpr input_code GUNCODE_BUTTON7_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON7); }
-constexpr input_code GUNCODE_BUTTON8_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON8); }
+constexpr input_code GUN_BUTTON1_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON1); }
+constexpr input_code GUN_BUTTON2_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON2); }
+constexpr input_code GUN_BUTTON3_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON3); }
+constexpr input_code GUN_BUTTON4_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON4); }
+constexpr input_code GUN_BUTTON5_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON5); }
+constexpr input_code GUN_BUTTON6_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON6); }
+constexpr input_code GUN_BUTTON7_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON7); }
+constexpr input_code GUN_BUTTON8_INDEXED(int n) { return input_code(DEVICE_CLASS_LIGHTGUN, n, ITEM_CLASS_SWITCH, ITEM_MODIFIER_NONE, ITEM_ID_BUTTON8); }
 
-#define GUNCODE_BUTTON1 GUNCODE_BUTTON1_INDEXED(0)
-#define GUNCODE_BUTTON2 GUNCODE_BUTTON2_INDEXED(0)
-#define GUNCODE_BUTTON3 GUNCODE_BUTTON3_INDEXED(0)
-#define GUNCODE_BUTTON4 GUNCODE_BUTTON4_INDEXED(0)
-#define GUNCODE_BUTTON5 GUNCODE_BUTTON5_INDEXED(0)
-#define GUNCODE_BUTTON6 GUNCODE_BUTTON6_INDEXED(0)
-#define GUNCODE_BUTTON7 GUNCODE_BUTTON7_INDEXED(0)
-#define GUNCODE_BUTTON8 GUNCODE_BUTTON8_INDEXED(0)
+#define GUN_BUTTON1 GUN_BUTTON1_INDEXED(0)
+#define GUN_BUTTON2 GUN_BUTTON2_INDEXED(0)
+#define GUN_BUTTON3 GUN_BUTTON3_INDEXED(0)
+#define GUN_BUTTON4 GUN_BUTTON4_INDEXED(0)
+#define GUN_BUTTON5 GUN_BUTTON5_INDEXED(0)
+#define GUN_BUTTON6 GUN_BUTTON6_INDEXED(0)
+#define GUN_BUTTON7 GUN_BUTTON7_INDEXED(0)
+#define GUN_BUTTON8 GUN_BUTTON8_INDEXED(0)
 
 
 #endif // MAME_OSD_INTERFACE_INPUTCODE_H

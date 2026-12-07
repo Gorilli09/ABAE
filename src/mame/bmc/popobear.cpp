@@ -839,7 +839,7 @@ static INPUT_PORTS_START( qiwang )
 	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_CUSTOM ) // TODO: hopper line_r
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_COIN2 )                                      // 投弊Ｂ
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_GAMBLE_KEYIN )  PORT_NAME("Key In A")        // 開分Ａ
-	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_OTHER )         PORT_NAME("Key In B") PORT_CODE(KEYCODE_3) // 開分Ｂ
+	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_OTHER )         PORT_NAME("Key In B") PORT_CODE(KEY_3) // 開分Ｂ
 	PORT_SERVICE_NO_TOGGLE( 0x20, IP_ACTIVE_LOW )// only works with no coin inserted
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_START2 )                                     // 雙打開始
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_START1 )                                     // 單打開始

@@ -24,7 +24,7 @@ xavix_stadium_bat_device::xavix_stadium_bat_device(const machine_config &mconfig
 
 static INPUT_PORTS_START( xavix_stadium_bat )
 	PORT_START("SWING")
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON3 ) PORT_NAME("Bat Swing") PORT_CODE(KEYCODE_SPACE) PORT_IMPULSE(1)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON3 ) PORT_NAME("Bat Swing") PORT_CODE(KEY_SPACE) PORT_IMPULSE(1)
 	PORT_BIT( 0xfe, IP_ACTIVE_HIGH, IPT_UNUSED )
 INPUT_PORTS_END
 

@@ -110,12 +110,12 @@
 #define KEY(pos,name,key)                   \
 	PORT_BIT  ( 1<<(pos), IP_ACTIVE_LOW, IPT_KEYBOARD ) \
 	PORT_NAME ( name )                  \
-	PORT_CODE ( KEYCODE_##key )
+	PORT_CODE ( KEY_##key )
 
 #define PAD(mask,player,name,port,dir,key)              \
 	PORT_BIT    ( mask, IP_ACTIVE_LOW, IPT_##port )         \
 	PORT_NAME   ( "P" #player " " name )                \
-	PORT_CODE( KEYCODE_##key )                  \
+	PORT_CODE( KEY_##key )                  \
 	PORT_PLAYER ( player )
 
 
@@ -190,7 +190,7 @@ static INPUT_PORTS_START( thom_game_port )
 	PORT_START ( "mouse_button" )
 	PORT_BIT ( 0x01, IP_ACTIVE_LOW, IPT_BUTTON1 )
 	PORT_NAME ( "Left Mouse Button" )
-	PORT_CODE( MOUSECODE_BUTTON1 )
+	PORT_CODE( MOUSE_BUTTON1 )
 	PORT_BIT ( 0x02, IP_ACTIVE_LOW, IPT_BUTTON2 )
 	PORT_NAME ( "Right Mouse Button" )
 
@@ -218,7 +218,7 @@ static INPUT_PORTS_START( thom_lightpen )
 	PORT_START ( "lightpen_button" )
 	PORT_BIT ( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON1 )
 	PORT_NAME ( "Lightpen Button" )
-	PORT_CODE( MOUSECODE_BUTTON1 )
+	PORT_CODE( MOUSE_BUTTON1 )
 
 INPUT_PORTS_END
 
@@ -392,7 +392,7 @@ INPUT_PORTS_END
 
 static INPUT_PORTS_START ( to7_keyboard )
 	PORT_START ( "keyboard.0" )
-		KEY ( 0, "Shift", LSHIFT ) PORT_CODE ( KEYCODE_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
+		KEY ( 0, "Shift", LSHIFT ) PORT_CODE ( KEY_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
 	PORT_BIT  ( 0xfe, IP_ACTIVE_LOW, IPT_UNUSED )
 	PORT_START ( "keyboard.1" )
 		KEY ( 0, "W", W )                PORT_CHAR('W')
@@ -1686,7 +1686,7 @@ static INPUT_PORTS_START ( mo6_keyboard )
 		KEY ( 4, "Space", SPACE )           PORT_CHAR(' ')
 		KEY ( 5, "X", X )                   PORT_CHAR('X')
 		KEY ( 6, "W", W )                   PORT_CHAR('W')
-		KEY ( 7, "Shift", LSHIFT ) PORT_CODE ( KEYCODE_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
+		KEY ( 7, "Shift", LSHIFT ) PORT_CODE ( KEY_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
 	PORT_START ( "keyboard.1" )
 		KEY ( 0, "Delete Backspace", DEL )  PORT_CHAR(8) PORT_CHAR(UCHAR_MAMEKEY(BACKSPACE))
 		KEY ( 1, "Insert", INSERT )         PORT_CHAR(UCHAR_MAMEKEY(INSERT))
@@ -1769,7 +1769,7 @@ static INPUT_PORTS_START ( pro128_keyboard )
 		KEY ( 2, ", ;", COMMA )               PORT_CHAR(',') PORT_CHAR(';')
 		KEY ( 3, "[ {", QUOTE  )              PORT_CHAR('[') PORT_CHAR('{')
 		KEY ( 6, "Z", Z )                     PORT_CHAR('Z')
-		KEY ( 7, "Shift", LSHIFT ) PORT_CODE ( KEYCODE_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
+		KEY ( 7, "Shift", LSHIFT ) PORT_CODE ( KEY_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
 	PORT_MODIFY ( "keyboard.1" )
 		KEY ( 2, "- _", MINUS )               PORT_CHAR('-') PORT_CHAR('_')
 	PORT_MODIFY ( "keyboard.2" )
@@ -1993,7 +1993,7 @@ static INPUT_PORTS_START ( mo5nr_keyboard )
 		KEY ( 4, "Space Caps-Lock", SPACE ) PORT_CHAR(' ') PORT_CHAR(UCHAR_MAMEKEY(CAPSLOCK))
 		KEY ( 5, "X", X )                   PORT_CHAR('X')
 		KEY ( 6, "W", W )                   PORT_CHAR('W')
-		KEY ( 7, "Shift", LSHIFT ) PORT_CODE ( KEYCODE_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
+		KEY ( 7, "Shift", LSHIFT ) PORT_CODE ( KEY_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
 	PORT_START ( "keyboard.1" )
 		KEY ( 0, "Delete Backspace", DEL )  PORT_CHAR(8) PORT_CHAR(UCHAR_MAMEKEY(BACKSPACE))
 		KEY ( 1, "Insert", INSERT )         PORT_CHAR(UCHAR_MAMEKEY(INSERT))

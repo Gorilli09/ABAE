@@ -105,7 +105,7 @@ const tiny_rom_entry *to9p_keyboard_device::device_rom_region() const
 #define KEY(pos,name,key)                   \
 	PORT_BIT  ( 1<<(pos), IP_ACTIVE_LOW, IPT_KEYBOARD ) \
 	PORT_NAME ( name )                  \
-	PORT_CODE ( KEYCODE_##key )
+	PORT_CODE ( KEY_##key )
 
 static INPUT_PORTS_START ( to8_keyboard )
 	PORT_START ( "keyboard.0" )
@@ -190,7 +190,7 @@ static INPUT_PORTS_START ( to8_keyboard )
 		KEY ( 6, "Enter", ENTER )        PORT_CHAR(13)
 		KEY ( 7, ": /", SLASH )          PORT_CHAR(':') PORT_CHAR('/')
 	PORT_START ( "keyboard.9" )
-		KEY ( 0, "Shift", LSHIFT )  PORT_CODE ( KEYCODE_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
+		KEY ( 0, "Shift", LSHIFT )  PORT_CODE ( KEY_RSHIFT ) PORT_CHAR(UCHAR_SHIFT_1)
 		KEY ( 1, u8"à 0", 0 )            PORT_CHAR( 0xe0 ) PORT_CHAR('0')
 		KEY ( 2, "P", P )                PORT_CHAR('P')
 		KEY ( 3, "M", M )                PORT_CHAR('M')
@@ -218,7 +218,7 @@ static INPUT_PORTS_START ( to9_keyboard )
 	PORT_START ( "mouse_button" )
 	PORT_BIT ( 0x01, IP_ACTIVE_LOW, IPT_BUTTON1 )
 	PORT_NAME ( "Left Mouse Button" )
-	PORT_CODE( MOUSECODE_BUTTON1 )
+	PORT_CODE( MOUSE_BUTTON1 )
 	PORT_BIT ( 0x02, IP_ACTIVE_LOW, IPT_BUTTON2 )
 	PORT_NAME ( "Right Mouse Button" )
 INPUT_PORTS_END

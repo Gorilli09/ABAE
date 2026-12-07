@@ -681,16 +681,16 @@ uint32_t macrossp_state::screen_update(screen_device &screen, bitmap_rgb32 &bitm
 	bitmap.fill(m_palette->black_pen(), cliprect);
 
 #ifdef DEBUG_KEYS
-	const input_code lay_keys[8] = {KEYCODE_Q, KEYCODE_W, KEYCODE_E, KEYCODE_R, KEYCODE_T};
+	const input_code lay_keys[8] = {KEY_Q, KEY_W, KEY_E, KEY_R, KEY_T};
 	bool lay_debug = false;
 	for (int pri = 0; pri <= 4; pri++)
 	{
 		if (machine().input().code_pressed(lay_keys[pri]))
 			lay_debug = true;
 	}
-	if (machine().input().code_pressed(KEYCODE_G))
+	if (machine().input().code_pressed(KEY_G))
 		sprites = false;
-	if (machine().input().code_pressed(KEYCODE_H))
+	if (machine().input().code_pressed(KEY_H))
 		backgrounds = false;
 #endif
 

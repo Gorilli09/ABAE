@@ -607,9 +607,9 @@ void xavix2_state::mem(address_map &map)
 
 uint32_t xavix2_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, const rectangle &cliprect)
 {
-	if(machine().input().code_pressed_once(KEYCODE_8))
+	if(machine().input().code_pressed_once(KEY_8))
 		irq_raise(8);
-	if(machine().input().code_pressed_once(KEYCODE_0))
+	if(machine().input().code_pressed_once(KEY_0))
 		irq_raise(10);
 
 	constexpr int dx = 0x400 - 320;

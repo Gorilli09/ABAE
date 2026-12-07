@@ -32,11 +32,11 @@ static INPUT_PORTS_START( xavix_beyblade_peer )
 
 	PORT_START("DIAL")
 	// Match Player 1 host deltas; the physical detent scale and polarity are unmeasured.
-	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_NAME("P2 Select / Dial Controller") PORT_SENSITIVITY(100) PORT_KEYDELTA(4) PORT_CODE_DEC(KEYCODE_D) PORT_CODE_INC(KEYCODE_G) PORT_PLAYER(2)
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_X ) PORT_NAME("P2 Select / Dial Controller") PORT_SENSITIVITY(100) PORT_KEYDELTA(4) PORT_CODE_DEC(KEY_D) PORT_CODE_INC(KEY_G) PORT_PLAYER(2)
 
 	PORT_START("RIPCORD")
 	// Match Player 1 host scaling; the physical encoder count is unmeasured.
-	PORT_BIT( 0xff, 0x00, IPT_ROTARY_Y ) PORT_NAME("P2 Ripcord") PORT_SENSITIVITY(100) PORT_KEYDELTA(12) PORT_CODE_DEC(INPUT_CODE_INVALID) PORT_CODE_INC(KEYCODE_Q) PORT_PLAYER(2)
+	PORT_BIT( 0xff, 0x00, IPT_ROTARY_Y ) PORT_NAME("P2 Ripcord") PORT_SENSITIVITY(100) PORT_KEYDELTA(12) PORT_CODE_DEC(INPUT_CODE_INVALID) PORT_CODE_INC(KEY_Q) PORT_PLAYER(2)
 INPUT_PORTS_END
 
 xavix_beyblade_link_port_device::xavix_beyblade_link_port_device(const machine_config &mconfig, const char *tag, device_t *owner, u32 clock)

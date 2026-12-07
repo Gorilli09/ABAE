@@ -737,7 +737,7 @@ INPUT_PORTS_START(fatman)
 	PORT_START("VCA_release")  // POT_R96
 	PORT_ADJUSTER(3, "VCA EG Release") PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(fatman_state::vca_eg_knob_adjusted), 0)
 	PORT_START("VCA_punch")  // S1
-	PORT_BIT(0x01, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("VCA Punch") PORT_CODE(KEYCODE_P) PORT_TOGGLE
+	PORT_BIT(0x01, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("VCA Punch") PORT_CODE(KEY_P) PORT_TOGGLE
 		PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(fatman_state::vca_eg_knob_adjusted), 0)
 
 	// VCF EG Controls.
@@ -746,7 +746,7 @@ INPUT_PORTS_START(fatman)
 	PORT_START("VCF_release")  // POT_R84
 	PORT_ADJUSTER(30, "VCF EG Release") PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(fatman_state::vcf_eg_knob_adjusted), 0)
 	PORT_START("VCF_sustain")  // S3
-	PORT_BIT(0x01, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("VCF EG Sustain") PORT_CODE(KEYCODE_S) PORT_TOGGLE
+	PORT_BIT(0x01, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("VCF EG Sustain") PORT_CODE(KEY_S) PORT_TOGGLE
 
 	// Early devices had an 8V positive supply. This was changed to 9V at some
 	// point. The negative supply is -12V. Interestingly, using a 9V positive

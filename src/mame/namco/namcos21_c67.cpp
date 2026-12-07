@@ -735,13 +735,13 @@ static INPUT_PORTS_START( cybsled )
 	PORT_INCLUDE(starblad)
 
 	PORT_MODIFY("AN0")
-	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_Y ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEYCODE_I) PORT_CODE_INC(KEYCODE_K) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(2) /* right joystick: vertical */
+	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_Y ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEY_I) PORT_CODE_INC(KEY_K) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(2) /* right joystick: vertical */
 	PORT_MODIFY("AN1")
-	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_Y ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEYCODE_E) PORT_CODE_INC(KEYCODE_D) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(1) /* left joystick: vertical */
+	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_Y ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEY_E) PORT_CODE_INC(KEY_D) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(1) /* left joystick: vertical */
 	PORT_MODIFY("AN2")
-	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_X ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEYCODE_J) PORT_CODE_INC(KEYCODE_L) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(2) /* right joystick: horizontal */
+	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_X ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEY_J) PORT_CODE_INC(KEY_L) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(2) /* right joystick: horizontal */
 	PORT_MODIFY("AN3")
-	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_X ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEYCODE_S) PORT_CODE_INC(KEYCODE_F) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(1) /* left joystick: horizontal */
+	PORT_BIT( 0xff, 0x7f, IPT_ANALOG_JOYSTICK_X ) PORT_MINMAX(0x3f,0xbf) /* using 0x00 / 0xff causes controls to malfunction */ PORT_CODE_DEC(KEY_S) PORT_CODE_INC(KEY_F) PORT_SENSITIVITY(25) PORT_KEYDELTA(16) PORT_PLAYER(1) /* left joystick: horizontal */
 
 	PORT_MODIFY("MCUH")
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_UNUSED )

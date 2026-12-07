@@ -943,7 +943,7 @@ void butasan_state::log_vram()
 #ifdef MAME_DEBUG
 	int offs;
 
-	if (machine().input().code_pressed(KEYCODE_M))
+	if (machine().input().code_pressed(KEY_M))
 	{
 		u8 *spriteram = &m_spriteram[0];
 		int i;

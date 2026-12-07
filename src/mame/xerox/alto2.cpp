@@ -54,101 +54,101 @@ private:
 
 static INPUT_PORTS_START( alto2 )
 	PORT_START("ROW0")
-	PORT_KEY(A2_KEY_5,          KEYCODE_5,          '5',            '%',          "5" SPACING "%")  //!< normal: 5    shifted: %
-	PORT_KEY(A2_KEY_4,          KEYCODE_4,          '4',            '$',          "4" SPACING "$")  //!< normal: 4    shifted: $
-	PORT_KEY(A2_KEY_6,          KEYCODE_6,          '6',            '~',          "6" SPACING "~")  //!< normal: 6    shifted: ~
-	PORT_KEY(A2_KEY_E,          KEYCODE_E,          'e',            'E',          "e" SPACING "E")  //!< normal: e    shifted: E
-	PORT_KEY(A2_KEY_7,          KEYCODE_7,          '7',            '&',          "7" SPACING "&")  //!< normal: 7    shifted: &
-	PORT_KEY(A2_KEY_D,          KEYCODE_D,          'd',            'D',          "d" SPACING "D")  //!< normal: d    shifted: D
-	PORT_KEY(A2_KEY_U,          KEYCODE_U,          'u',            'U',          "u" SPACING "U")  //!< normal: u    shifted: U
-	PORT_KEY(A2_KEY_V,          KEYCODE_V,          'v',            'V',          "v" SPACING "V")  //!< normal: v    shifted: V
-	PORT_KEY(A2_KEY_0,          KEYCODE_0,          '0',            ')',          "0" SPACING ")")  //!< normal: 0    shifted: )
-	PORT_KEY(A2_KEY_K,          KEYCODE_K,          'k',            'K',          "k" SPACING "K")  //!< normal: k    shifted: K
-	PORT_KEY(A2_KEY_MINUS,      KEYCODE_MINUS,      '-',            '_',          "-" SPACING "_")  //!< normal: -    shifted: _
-	PORT_KEY(A2_KEY_P,          KEYCODE_P,          'p',            'P',          "p" SPACING "P")  //!< normal: p    shifted: P
-	PORT_KEY(A2_KEY_SLASH,      KEYCODE_SLASH,      '/',            '?',          "/" SPACING "?")  //!< normal: /    shifted: ?
-	PORT_KEY(A2_KEY_BACKSLASH,  KEYCODE_BACKSLASH,  '\\',           '|',         "\\" SPACING "|")  //!< normal: \    shifted: |
-	PORT_KEY(A2_KEY_LF,         KEYCODE_DOWN,       10,             10,           "LF"           )  //!< normal: LF   shifted: ?
-	PORT_KEY(A2_KEY_BS,         KEYCODE_BACKSPACE,  8,              8,            "BS"           )  //!< normal: BS   shifted: ?
+	PORT_KEY(A2_KEY_5,          KEY_5,          '5',            '%',          "5" SPACING "%")  //!< normal: 5    shifted: %
+	PORT_KEY(A2_KEY_4,          KEY_4,          '4',            '$',          "4" SPACING "$")  //!< normal: 4    shifted: $
+	PORT_KEY(A2_KEY_6,          KEY_6,          '6',            '~',          "6" SPACING "~")  //!< normal: 6    shifted: ~
+	PORT_KEY(A2_KEY_E,          KEY_E,          'e',            'E',          "e" SPACING "E")  //!< normal: e    shifted: E
+	PORT_KEY(A2_KEY_7,          KEY_7,          '7',            '&',          "7" SPACING "&")  //!< normal: 7    shifted: &
+	PORT_KEY(A2_KEY_D,          KEY_D,          'd',            'D',          "d" SPACING "D")  //!< normal: d    shifted: D
+	PORT_KEY(A2_KEY_U,          KEY_U,          'u',            'U',          "u" SPACING "U")  //!< normal: u    shifted: U
+	PORT_KEY(A2_KEY_V,          KEY_V,          'v',            'V',          "v" SPACING "V")  //!< normal: v    shifted: V
+	PORT_KEY(A2_KEY_0,          KEY_0,          '0',            ')',          "0" SPACING ")")  //!< normal: 0    shifted: )
+	PORT_KEY(A2_KEY_K,          KEY_K,          'k',            'K',          "k" SPACING "K")  //!< normal: k    shifted: K
+	PORT_KEY(A2_KEY_MINUS,      KEY_MINUS,      '-',            '_',          "-" SPACING "_")  //!< normal: -    shifted: _
+	PORT_KEY(A2_KEY_P,          KEY_P,          'p',            'P',          "p" SPACING "P")  //!< normal: p    shifted: P
+	PORT_KEY(A2_KEY_SLASH,      KEY_SLASH,      '/',            '?',          "/" SPACING "?")  //!< normal: /    shifted: ?
+	PORT_KEY(A2_KEY_BACKSLASH,  KEY_BACKSLASH,  '\\',           '|',         "\\" SPACING "|")  //!< normal: \    shifted: |
+	PORT_KEY(A2_KEY_LF,         KEY_DOWN,       10,             10,           "LF"           )  //!< normal: LF   shifted: ?
+	PORT_KEY(A2_KEY_BS,         KEY_BACKSPACE,  8,              8,            "BS"           )  //!< normal: BS   shifted: ?
 
 	PORT_START("ROW1")
-	PORT_KEY(A2_KEY_3,          KEYCODE_3,          '3',            '#',          "3" SPACING "#")  //!< normal: 3    shifted: #
-	PORT_KEY(A2_KEY_2,          KEYCODE_2,          '2',            '@',          "2" SPACING "@")  //!< normal: 2    shifted: @
-	PORT_KEY(A2_KEY_W,          KEYCODE_W,          'w',            'W',          "w" SPACING "W")  //!< normal: w    shifted: W
-	PORT_KEY(A2_KEY_Q,          KEYCODE_Q,          'q',            'Q',          "q" SPACING "Q")  //!< normal: q    shifted: Q
-	PORT_KEY(A2_KEY_S,          KEYCODE_S,          's',            'S',          "s" SPACING "S")  //!< normal: s    shifted: S
-	PORT_KEY(A2_KEY_A,          KEYCODE_A,          'a',            'A',          "a" SPACING "A")  //!< normal: a    shifted: A
-	PORT_KEY(A2_KEY_9,          KEYCODE_9,          '9',            '(',          "9" SPACING "(")  //!< normal: 9    shifted: (
-	PORT_KEY(A2_KEY_I,          KEYCODE_I,          'i',            'I',          "i" SPACING "I")  //!< normal: i    shifted: I
-	PORT_KEY(A2_KEY_X,          KEYCODE_X,          'x',            'X',          "x" SPACING "X")  //!< normal: x    shifted: X
-	PORT_KEY(A2_KEY_O,          KEYCODE_O,          'o',            'O',          "o" SPACING "O")  //!< normal: o    shifted: O
-	PORT_KEY(A2_KEY_L,          KEYCODE_L,          'l',            'L',          "l" SPACING "L")  //!< normal: l    shifted: L
-	PORT_KEY(A2_KEY_COMMA,      KEYCODE_COMMA,      ',',            '<',          "," SPACING "<")  //!< normal: ,    shifted: <
-	PORT_KEY(A2_KEY_QUOTE,      KEYCODE_QUOTE,      39,             34,           "'" SPACING "\"") //!< normal: '    shifted: "
-	PORT_KEY(A2_KEY_RBRACKET,   KEYCODE_CLOSEBRACE, ']',            '}',          "]" SPACING "}")  //!< normal: ]    shifted: }
-	PORT_KEY(A2_KEY_BLANK_MID,  KEYCODE_END,        0,              0,            "MID"          )  //!< middle blank key
-	PORT_KEY(A2_KEY_BLANK_TOP,  KEYCODE_PGUP,       0,              0,            "TOP"          )  //!< top blank key
+	PORT_KEY(A2_KEY_3,          KEY_3,          '3',            '#',          "3" SPACING "#")  //!< normal: 3    shifted: #
+	PORT_KEY(A2_KEY_2,          KEY_2,          '2',            '@',          "2" SPACING "@")  //!< normal: 2    shifted: @
+	PORT_KEY(A2_KEY_W,          KEY_W,          'w',            'W',          "w" SPACING "W")  //!< normal: w    shifted: W
+	PORT_KEY(A2_KEY_Q,          KEY_Q,          'q',            'Q',          "q" SPACING "Q")  //!< normal: q    shifted: Q
+	PORT_KEY(A2_KEY_S,          KEY_S,          's',            'S',          "s" SPACING "S")  //!< normal: s    shifted: S
+	PORT_KEY(A2_KEY_A,          KEY_A,          'a',            'A',          "a" SPACING "A")  //!< normal: a    shifted: A
+	PORT_KEY(A2_KEY_9,          KEY_9,          '9',            '(',          "9" SPACING "(")  //!< normal: 9    shifted: (
+	PORT_KEY(A2_KEY_I,          KEY_I,          'i',            'I',          "i" SPACING "I")  //!< normal: i    shifted: I
+	PORT_KEY(A2_KEY_X,          KEY_X,          'x',            'X',          "x" SPACING "X")  //!< normal: x    shifted: X
+	PORT_KEY(A2_KEY_O,          KEY_O,          'o',            'O',          "o" SPACING "O")  //!< normal: o    shifted: O
+	PORT_KEY(A2_KEY_L,          KEY_L,          'l',            'L',          "l" SPACING "L")  //!< normal: l    shifted: L
+	PORT_KEY(A2_KEY_COMMA,      KEY_COMMA,      ',',            '<',          "," SPACING "<")  //!< normal: ,    shifted: <
+	PORT_KEY(A2_KEY_QUOTE,      KEY_QUOTE,      39,             34,           "'" SPACING "\"") //!< normal: '    shifted: "
+	PORT_KEY(A2_KEY_RBRACKET,   KEY_CLOSEBRACE, ']',            '}',          "]" SPACING "}")  //!< normal: ]    shifted: }
+	PORT_KEY(A2_KEY_BLANK_MID,  KEY_END,        0,              0,            "MID"          )  //!< middle blank key
+	PORT_KEY(A2_KEY_BLANK_TOP,  KEY_PGUP,       0,              0,            "TOP"          )  //!< top blank key
 
 	PORT_START("ROW2")
-	PORT_KEY(A2_KEY_1,          KEYCODE_1,          '1',            '!',          "1" SPACING "!")  //!< normal: 1    shifted: !
-	PORT_KEY(A2_KEY_ESCAPE,     KEYCODE_ESC,        27,             0,            "ESC"          )  //!< normal: ESC  shifted: ?
-	PORT_KEY(A2_KEY_TAB,        KEYCODE_TAB,        9,              0,            "TAB"          )  //!< normal: TAB  shifted: ?
-	PORT_KEY(A2_KEY_F,          KEYCODE_F,          'f',            'F',          "f" SPACING "F")  //!< normal: f    shifted: F
-	PORT_KEY(A2_KEY_CTRL,       KEYCODE_LCONTROL,   0,              0,            "CTRL"         )  //!< CTRL
-	PORT_KEY(A2_KEY_C,          KEYCODE_C,          'c',            'C',          "c" SPACING "C")  //!< normal: c    shifted: C
-	PORT_KEY(A2_KEY_J,          KEYCODE_J,          'j',            'J',          "j" SPACING "J")  //!< normal: j    shifted: J
-	PORT_KEY(A2_KEY_B,          KEYCODE_B,          'b',            'B',          "b" SPACING "B")  //!< normal: b    shifted: B
-	PORT_KEY(A2_KEY_Z,          KEYCODE_Z,          'z',            'Z',          "z" SPACING "Z")  //!< normal: z    shifted: Z
-	PORT_KEY(A2_KEY_LSHIFT,     KEYCODE_LSHIFT,     UCHAR_SHIFT_1,  0,            "LSHIFT"       )  //!< LSHIFT
-	PORT_KEY(A2_KEY_PERIOD,     KEYCODE_STOP,       '.',            '>',          "." SPACING ">")  //!< normal: .    shifted: >
-	PORT_KEY(A2_KEY_SEMICOLON,  KEYCODE_COLON,      ';',            ':',          ";" SPACING ":")  //!< normal: ;    shifted: :
-	PORT_KEY(A2_KEY_RETURN,     KEYCODE_ENTER,      13,             0,            "RETURN"       )  //!< RETURN
-	PORT_KEY(A2_KEY_LEFTARROW,  KEYCODE_LEFT,       0,              0,            "???" SPACING "???")  //!< normal: left arrow   shifted: up arrow (caret)
-	PORT_KEY(A2_KEY_DEL,        KEYCODE_DEL,        UCHAR_MAMEKEY(DEL), 0,        "DEL"          )  //!< normal: DEL  shifted: ?
-	PORT_KEY(A2_KEY_MSW_2_17,   KEYCODE_MENU,       0,              0,            "MSW2/17"      )  //!< unused on Microswitch KDB
+	PORT_KEY(A2_KEY_1,          KEY_1,          '1',            '!',          "1" SPACING "!")  //!< normal: 1    shifted: !
+	PORT_KEY(A2_KEY_ESCAPE,     KEY_ESC,        27,             0,            "ESC"          )  //!< normal: ESC  shifted: ?
+	PORT_KEY(A2_KEY_TAB,        KEY_TAB,        9,              0,            "TAB"          )  //!< normal: TAB  shifted: ?
+	PORT_KEY(A2_KEY_F,          KEY_F,          'f',            'F',          "f" SPACING "F")  //!< normal: f    shifted: F
+	PORT_KEY(A2_KEY_CTRL,       KEY_LCONTROL,   0,              0,            "CTRL"         )  //!< CTRL
+	PORT_KEY(A2_KEY_C,          KEY_C,          'c',            'C',          "c" SPACING "C")  //!< normal: c    shifted: C
+	PORT_KEY(A2_KEY_J,          KEY_J,          'j',            'J',          "j" SPACING "J")  //!< normal: j    shifted: J
+	PORT_KEY(A2_KEY_B,          KEY_B,          'b',            'B',          "b" SPACING "B")  //!< normal: b    shifted: B
+	PORT_KEY(A2_KEY_Z,          KEY_Z,          'z',            'Z',          "z" SPACING "Z")  //!< normal: z    shifted: Z
+	PORT_KEY(A2_KEY_LSHIFT,     KEY_LSHIFT,     UCHAR_SHIFT_1,  0,            "LSHIFT"       )  //!< LSHIFT
+	PORT_KEY(A2_KEY_PERIOD,     KEY_STOP,       '.',            '>',          "." SPACING ">")  //!< normal: .    shifted: >
+	PORT_KEY(A2_KEY_SEMICOLON,  KEY_COLON,      ';',            ':',          ";" SPACING ":")  //!< normal: ;    shifted: :
+	PORT_KEY(A2_KEY_RETURN,     KEY_ENTER,      13,             0,            "RETURN"       )  //!< RETURN
+	PORT_KEY(A2_KEY_LEFTARROW,  KEY_LEFT,       0,              0,            "???" SPACING "???")  //!< normal: left arrow   shifted: up arrow (caret)
+	PORT_KEY(A2_KEY_DEL,        KEY_DEL,        UCHAR_MAMEKEY(DEL), 0,        "DEL"          )  //!< normal: DEL  shifted: ?
+	PORT_KEY(A2_KEY_MSW_2_17,   KEY_MENU,       0,              0,            "MSW2/17"      )  //!< unused on Microswitch KDB
 
 	PORT_START("ROW3")
-	PORT_KEY(A2_KEY_R,          KEYCODE_R,          'r',            'R',          "r" SPACING "R")  //!< normal: r    shifted: R
-	PORT_KEY(A2_KEY_T,          KEYCODE_T,          't',            'T',          "t" SPACING "T")  //!< normal: t    shifted: T
-	PORT_KEY(A2_KEY_G,          KEYCODE_G,          'g',            'G',          "g" SPACING "G")  //!< normal: g    shifted: G
-	PORT_KEY(A2_KEY_Y,          KEYCODE_Y,          'y',            'Y',          "y" SPACING "Y")  //!< normal: y    shifted: Y
-	PORT_KEY(A2_KEY_H,          KEYCODE_H,          'h',            'H',          "h" SPACING "H")  //!< normal: h    shifted: H
-	PORT_KEY(A2_KEY_8,          KEYCODE_8,          '8',            '*',          "8" SPACING "*")  //!< normal: 8    shifted: *
-	PORT_KEY(A2_KEY_N,          KEYCODE_N,          'n',            'N',          "n" SPACING "N")  //!< normal: n    shifted: N
-	PORT_KEY(A2_KEY_M,          KEYCODE_M,          'm',            'M',          "m" SPACING "M")  //!< normal: m    shifted: M
-	PORT_KEY(A2_KEY_LOCK,       KEYCODE_SCRLOCK,    0,              0,            "LOCK"         )  //!< LOCK
-	PORT_KEY(A2_KEY_SPACE,      KEYCODE_SPACE,      32,             0,            "SPACE"        )  //!< SPACE
-	PORT_KEY(A2_KEY_LBRACKET,   KEYCODE_OPENBRACE,  '[',            '{',          "[" SPACING "{")  //!< normal: [    shifted: {
-	PORT_KEY(A2_KEY_EQUALS,     KEYCODE_EQUALS,     '=',            '+',          "=" SPACING "+")  //!< normal: =    shifted: +
-	PORT_KEY(A2_KEY_RSHIFT,     KEYCODE_RSHIFT,     UCHAR_SHIFT_2,  0,            "RSHIFT"       )  //!< RSHIFT
-	PORT_KEY(A2_KEY_BLANK_BOT,  KEYCODE_PGDN,       0,              0,            "BOT"          )  //!< bottom blank key
-	PORT_KEY(A2_KEY_MSW_3_16,   KEYCODE_HOME,       0,              0,            "MSW3/16"      )  //!< unused on Microswitch KDB
-	PORT_KEY(A2_KEY_MSW_3_17,   KEYCODE_INSERT,     0,              0,            "MSW3/17"      )  //!< unused on Microswitch KDB
+	PORT_KEY(A2_KEY_R,          KEY_R,          'r',            'R',          "r" SPACING "R")  //!< normal: r    shifted: R
+	PORT_KEY(A2_KEY_T,          KEY_T,          't',            'T',          "t" SPACING "T")  //!< normal: t    shifted: T
+	PORT_KEY(A2_KEY_G,          KEY_G,          'g',            'G',          "g" SPACING "G")  //!< normal: g    shifted: G
+	PORT_KEY(A2_KEY_Y,          KEY_Y,          'y',            'Y',          "y" SPACING "Y")  //!< normal: y    shifted: Y
+	PORT_KEY(A2_KEY_H,          KEY_H,          'h',            'H',          "h" SPACING "H")  //!< normal: h    shifted: H
+	PORT_KEY(A2_KEY_8,          KEY_8,          '8',            '*',          "8" SPACING "*")  //!< normal: 8    shifted: *
+	PORT_KEY(A2_KEY_N,          KEY_N,          'n',            'N',          "n" SPACING "N")  //!< normal: n    shifted: N
+	PORT_KEY(A2_KEY_M,          KEY_M,          'm',            'M',          "m" SPACING "M")  //!< normal: m    shifted: M
+	PORT_KEY(A2_KEY_LOCK,       KEY_SCRLOCK,    0,              0,            "LOCK"         )  //!< LOCK
+	PORT_KEY(A2_KEY_SPACE,      KEY_SPACE,      32,             0,            "SPACE"        )  //!< SPACE
+	PORT_KEY(A2_KEY_LBRACKET,   KEY_OPENBRACE,  '[',            '{',          "[" SPACING "{")  //!< normal: [    shifted: {
+	PORT_KEY(A2_KEY_EQUALS,     KEY_EQUALS,     '=',            '+',          "=" SPACING "+")  //!< normal: =    shifted: +
+	PORT_KEY(A2_KEY_RSHIFT,     KEY_RSHIFT,     UCHAR_SHIFT_2,  0,            "RSHIFT"       )  //!< RSHIFT
+	PORT_KEY(A2_KEY_BLANK_BOT,  KEY_PGDN,       0,              0,            "BOT"          )  //!< bottom blank key
+	PORT_KEY(A2_KEY_MSW_3_16,   KEY_HOME,       0,              0,            "MSW3/16"      )  //!< unused on Microswitch KDB
+	PORT_KEY(A2_KEY_MSW_3_17,   KEY_INSERT,     0,              0,            "MSW3/17"      )  //!< unused on Microswitch KDB
 
 	PORT_START("ROW4")
-	PORT_KEY(A2_KEY_FR2,        KEYCODE_F6,         0,              0,            "FR2"          )  //!< ADL right function key 2
-	PORT_KEY(A2_KEY_FL2,        KEYCODE_F2,         0,              0,            "FL2"          )  //!< ADL left function key 2
+	PORT_KEY(A2_KEY_FR2,        KEY_F6,         0,              0,            "FR2"          )  //!< ADL right function key 2
+	PORT_KEY(A2_KEY_FL2,        KEY_F2,         0,              0,            "FL2"          )  //!< ADL left function key 2
 
 	PORT_START("ROW5")
-	PORT_KEY(A2_KEY_FR4,        KEYCODE_F8,         0,              0,            "FR4"          )  //!< ADL right function key 4
-	PORT_KEY(A2_KEY_BW,         KEYCODE_F10,        0,              0,            "BW"           )  //!< ADL BW (?)
+	PORT_KEY(A2_KEY_FR4,        KEY_F8,         0,              0,            "FR4"          )  //!< ADL right function key 4
+	PORT_KEY(A2_KEY_BW,         KEY_F10,        0,              0,            "BW"           )  //!< ADL BW (?)
 
 	PORT_START("ROW6")
-	PORT_KEY(A2_KEY_FR3,        KEYCODE_F7,         0,              0,            "FR3"          )  //!< ADL right function key 3
-	PORT_KEY(A2_KEY_FL1,        KEYCODE_F1,         0,              0,            "FL1"          )  //!< ADL left function key 1
-	PORT_KEY(A2_KEY_FL3,        KEYCODE_F3,         0,              0,            "FL3"          )  //!< ADL left function key 3
+	PORT_KEY(A2_KEY_FR3,        KEY_F7,         0,              0,            "FR3"          )  //!< ADL right function key 3
+	PORT_KEY(A2_KEY_FL1,        KEY_F1,         0,              0,            "FL1"          )  //!< ADL left function key 1
+	PORT_KEY(A2_KEY_FL3,        KEY_F3,         0,              0,            "FL3"          )  //!< ADL left function key 3
 
 	PORT_START("ROW7")
-	PORT_KEY(A2_KEY_FR1,        KEYCODE_F5,         0,              0,            "FR1"          )  //!< ADL right function key 1
-	PORT_KEY(A2_KEY_FL4,        KEYCODE_F4,         0,              0,            "FL4"          )  //!< ADL left function key 4
-	PORT_KEY(A2_KEY_FR5,        KEYCODE_F9,         0,              0,            "FR5"          )  //!< ADL right function key 5
+	PORT_KEY(A2_KEY_FR1,        KEY_F5,         0,              0,            "FR1"          )  //!< ADL right function key 1
+	PORT_KEY(A2_KEY_FL4,        KEY_F4,         0,              0,            "FL4"          )  //!< ADL left function key 4
+	PORT_KEY(A2_KEY_FR5,        KEY_F9,         0,              0,            "FR5"          )  //!< ADL right function key 5
 
 	PORT_START("mouseb0")   // Mouse button 0
-	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_BUTTON1) PORT_NAME("Mouse RED (left)")      PORT_PLAYER(1) PORT_CODE(MOUSECODE_BUTTON1) PORT_CHANGED_MEMBER(":maincpu", FUNC(alto2_cpu_device::mouse_button_0), 0)
+	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_BUTTON1) PORT_NAME("Mouse RED (left)")      PORT_PLAYER(1) PORT_CODE(MOUSE_BUTTON1) PORT_CHANGED_MEMBER(":maincpu", FUNC(alto2_cpu_device::mouse_button_0), 0)
 	PORT_START("mouseb1")   // Mouse button 1
-	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_BUTTON2) PORT_NAME("Mouse BLUE (right)")    PORT_PLAYER(1) PORT_CODE(MOUSECODE_BUTTON2) PORT_CHANGED_MEMBER(":maincpu", FUNC(alto2_cpu_device::mouse_button_1), 0)
+	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_BUTTON2) PORT_NAME("Mouse BLUE (right)")    PORT_PLAYER(1) PORT_CODE(MOUSE_BUTTON2) PORT_CHANGED_MEMBER(":maincpu", FUNC(alto2_cpu_device::mouse_button_1), 0)
 	PORT_START("mouseb2")   // Mouse button 2
-	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_BUTTON3) PORT_NAME("Mouse YELLOW (middle)") PORT_PLAYER(1) PORT_CODE(MOUSECODE_BUTTON3) PORT_CHANGED_MEMBER(":maincpu", FUNC(alto2_cpu_device::mouse_button_2), 0)
+	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_BUTTON3) PORT_NAME("Mouse YELLOW (middle)") PORT_PLAYER(1) PORT_CODE(MOUSE_BUTTON3) PORT_CHANGED_MEMBER(":maincpu", FUNC(alto2_cpu_device::mouse_button_2), 0)
 
 	PORT_START("mousex")    // Mouse - X AXIS
 	PORT_BIT( 0xffff, 0, IPT_MOUSE_X) PORT_SENSITIVITY(100) PORT_KEYDELTA(1) PORT_CHANGED_MEMBER(":maincpu", FUNC(alto2_cpu_device::mouse_motion_x), 0)

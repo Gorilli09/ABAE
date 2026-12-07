@@ -510,17 +510,17 @@ uint32_t spg290_ppu_device::screen_update(screen_device &screen, bitmap_rgb32 &b
 
 	for (int depth=0; depth<4; depth++)
 	{
-		//if (machine().input().code_pressed(KEYCODE_1_PAD) && depth == 0)  continue;
-		//if (machine().input().code_pressed(KEYCODE_2_PAD) && depth == 1)  continue;
-		//if (machine().input().code_pressed(KEYCODE_3_PAD) && depth == 2)  continue;
-		//if (machine().input().code_pressed(KEYCODE_4_PAD) && depth == 3)  continue;
+		//if (machine().input().code_pressed(KEY_1_PAD) && depth == 0)  continue;
+		//if (machine().input().code_pressed(KEY_2_PAD) && depth == 1)  continue;
+		//if (machine().input().code_pressed(KEY_3_PAD) && depth == 2)  continue;
+		//if (machine().input().code_pressed(KEY_4_PAD) && depth == 3)  continue;
 
 		// draw the bitmap/text layers
 		for (int l=0; l<3; l++)
 		{
-			//if (machine().input().code_pressed(KEYCODE_7_PAD) && l == 0)      continue;
-			//if (machine().input().code_pressed(KEYCODE_8_PAD) && l == 1)      continue;
-			//if (machine().input().code_pressed(KEYCODE_9_PAD) && l == 2)      continue;
+			//if (machine().input().code_pressed(KEY_7_PAD) && l == 0)      continue;
+			//if (machine().input().code_pressed(KEY_8_PAD) && l == 1)      continue;
+			//if (machine().input().code_pressed(KEY_9_PAD) && l == 2)      continue;
 
 			if ((m_txs[l].control & 0x08) && ((m_txs[l].attribute >> 13) & 3) == depth)
 			{
@@ -543,7 +543,7 @@ uint32_t spg290_ppu_device::screen_update(screen_device &screen, bitmap_rgb32 &b
 			}
 		}
 
-		//if (machine().input().code_pressed(KEYCODE_0_PAD))    continue;
+		//if (machine().input().code_pressed(KEY_0_PAD))    continue;
 
 		// draw the sprites
 		if (m_sprite_control & 1)

@@ -151,7 +151,7 @@ void taitoair_state::fill_slope(bitmap_ind16 &bitmap, const rectangle &cliprect,
 				if (xx2 > cliprect.right())
 					xx2 = cliprect.right();
 
-				if (header & 0x4000 && machine().input().code_pressed(KEYCODE_Q))
+				if (header & 0x4000 && machine().input().code_pressed(KEY_Q))
 				{
 					base_color = machine().rand() & 0x3fff;
 					grad_col = 0;

@@ -312,7 +312,7 @@ u32 xsedae_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, con
 
 	if (DUMP_COP)
 	{
-		if (m_raiden2cop && machine().input().code_pressed_once(KEYCODE_Z))
+		if (m_raiden2cop && machine().input().code_pressed_once(KEY_Z))
 			m_raiden2cop->dump_table();
 	}
 
@@ -355,7 +355,7 @@ u32 raiden2_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, co
 
 	if (DUMP_COP)
 	{
-		if (m_raiden2cop && machine().input().code_pressed_once(KEYCODE_Z))
+		if (m_raiden2cop && machine().input().code_pressed_once(KEY_Z))
 			m_raiden2cop->dump_table();
 	}
 

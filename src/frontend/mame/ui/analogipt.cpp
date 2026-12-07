@@ -488,8 +488,8 @@ bool menu_analog::handle(event const *ev)
 	{
 		item_data &data(*reinterpret_cast<item_data *>(ev->itemref));
 		int newval(data.cur);
-		bool const alt_pressed = machine().input().code_pressed(KEYCODE_LALT) || machine().input().code_pressed(KEYCODE_RALT);
-		bool const ctrl_pressed = machine().input().code_pressed(KEYCODE_LCONTROL) || machine().input().code_pressed(KEYCODE_RCONTROL);
+		bool const alt_pressed = machine().input().code_pressed(KEY_LALT) || machine().input().code_pressed(KEY_RALT);
+		bool const ctrl_pressed = machine().input().code_pressed(KEY_LCONTROL) || machine().input().code_pressed(KEY_RCONTROL);
 
 		switch (ev->iptkey)
 		{

@@ -250,8 +250,8 @@ u32 gal3_state::screen_update_left(screen_device &screen, bitmap_ind16 &bitmap, 
 	static int pivot = 15;
 	int pri;
 
-	if (machine().input().code_pressed_once(KEYCODE_H) && (pivot < 15)) pivot += 1;
-	if (machine().input().code_pressed_once(KEYCODE_J) && (pivot > 0)) pivot -= 1;
+	if (machine().input().code_pressed_once(KEY_H) && (pivot < 15)) pivot += 1;
+	if (machine().input().code_pressed_once(KEY_J) && (pivot > 0)) pivot -= 1;
 
 	for (pri = 0; pri < pivot; pri++)
 	{
@@ -302,8 +302,8 @@ u32 gal3_state::screen_update_right(screen_device &screen, bitmap_ind16 &bitmap,
 	static int pivot = 15;
 	int pri;
 
-	if (machine().input().code_pressed_once(KEYCODE_H) && (pivot < 15)) pivot += 1;
-	if (machine().input().code_pressed_once(KEYCODE_J) && (pivot > 0)) pivot -= 1;
+	if (machine().input().code_pressed_once(KEY_H) && (pivot < 15)) pivot += 1;
+	if (machine().input().code_pressed_once(KEY_J) && (pivot > 0)) pivot -= 1;
 
 	for (pri = 0; pri < pivot; pri++)
 	{

@@ -75,7 +75,7 @@ void midtunit_video_device::do_dma_debug_inputs()
 	};
 
 	bool do_blit = false;
-	if (machine().input().code_pressed_once(KEYCODE_M))
+	if (machine().input().code_pressed_once(KEY_M))
 	{
 		m_dma_debug = !m_dma_debug;
 		if (m_dma_debug)
@@ -87,13 +87,13 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		}
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_O))
+	else if (machine().input().code_pressed_once(KEY_O))
 	{
 		m_debug_dma_state.rowbits++;
 		do_blit = true;
 		popmessage("DMA RowBits: %d", m_debug_dma_state.rowbits);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_U))
+	else if (machine().input().code_pressed_once(KEY_U))
 	{
 		m_debug_dma_state.rowbits--;
 		if (m_debug_dma_state.rowbits < 0)
@@ -102,13 +102,13 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA RowBits: %d", m_debug_dma_state.rowbits);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_PGDN))
+	else if (machine().input().code_pressed_once(KEY_PGDN))
 	{
 		m_debug_dma_state.offset += 0x10000;
 		do_blit = true;
 		popmessage("DMA Offset: %08x", m_debug_dma_state.offset);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_PGUP))
+	else if (machine().input().code_pressed_once(KEY_PGUP))
 	{
 		uint32_t old_offset = m_debug_dma_state.offset;
 		m_debug_dma_state.offset -= 0x10000;
@@ -118,13 +118,13 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA Offset: %08x", m_debug_dma_state.offset);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_END))
+	else if (machine().input().code_pressed_once(KEY_END))
 	{
 		m_debug_dma_state.offset += 0x100;
 		do_blit = true;
 		popmessage("DMA Offset: %08x", m_debug_dma_state.offset);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_HOME))
+	else if (machine().input().code_pressed_once(KEY_HOME))
 	{
 		uint32_t old_offset = m_debug_dma_state.offset;
 		m_debug_dma_state.offset -= 0x100;
@@ -134,13 +134,13 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA Offset: %08x", m_debug_dma_state.offset);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_DEL))
+	else if (machine().input().code_pressed_once(KEY_DEL))
 	{
 		m_debug_dma_state.offset++;
 		do_blit = true;
 		popmessage("DMA Offset: %08x", m_debug_dma_state.offset);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_INSERT))
+	else if (machine().input().code_pressed_once(KEY_INSERT))
 	{
 		uint32_t old_offset = m_debug_dma_state.offset;
 		m_debug_dma_state.offset--;
@@ -150,55 +150,55 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA Offset: %08x", m_debug_dma_state.offset);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_RIGHT))
+	else if (machine().input().code_pressed_once(KEY_RIGHT))
 	{
-		m_debug_dma_state.width += machine().input().code_pressed(KEYCODE_LCONTROL) ? 16 : 1;
+		m_debug_dma_state.width += machine().input().code_pressed(KEY_LCONTROL) ? 16 : 1;
 		if (m_debug_dma_state.width > 512)
 			m_debug_dma_state.width = 512;
 		else
 			do_blit = true;
 		popmessage("DMA Width: %d", m_debug_dma_state.width);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_LEFT))
+	else if (machine().input().code_pressed_once(KEY_LEFT))
 	{
-		m_debug_dma_state.width -= machine().input().code_pressed(KEYCODE_LCONTROL) ? 16 : 1;
+		m_debug_dma_state.width -= machine().input().code_pressed(KEY_LCONTROL) ? 16 : 1;
 		if (m_debug_dma_state.width < 0)
 			m_debug_dma_state.width = 0;
 		else
 			do_blit = true;
 		popmessage("DMA Width: %d", m_debug_dma_state.width);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_UP))
+	else if (machine().input().code_pressed_once(KEY_UP))
 	{
-		m_debug_dma_state.height += machine().input().code_pressed(KEYCODE_LCONTROL) ? 16 : 1;
+		m_debug_dma_state.height += machine().input().code_pressed(KEY_LCONTROL) ? 16 : 1;
 		if (m_debug_dma_state.height > 512)
 			m_debug_dma_state.height = 512;
 		else
 			do_blit = true;
 		popmessage("DMA Height: %d", m_debug_dma_state.height);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_DOWN))
+	else if (machine().input().code_pressed_once(KEY_DOWN))
 	{
-		m_debug_dma_state.height -= machine().input().code_pressed(KEYCODE_LCONTROL) ? 16 : 1;
+		m_debug_dma_state.height -= machine().input().code_pressed(KEY_LCONTROL) ? 16 : 1;
 		if (m_debug_dma_state.height < 0)
 			m_debug_dma_state.height = 0;
 		else
 			do_blit = true;
 		popmessage("DMA Height: %d", m_debug_dma_state.height);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_I))
+	else if (machine().input().code_pressed_once(KEY_I))
 	{
 		m_debug_dma_state.palette += 0x0100;
 		do_blit = true;
 		popmessage("DMA Palette: %04x", m_debug_dma_state.palette);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_K))
+	else if (machine().input().code_pressed_once(KEY_K))
 	{
 		m_debug_dma_state.palette -= 0x0100;
 		do_blit = true;
 		popmessage("DMA Palette: %04x", m_debug_dma_state.palette);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_L))
+	else if (machine().input().code_pressed_once(KEY_L))
 	{
 		m_debug_dma_state.color++;
 		if (m_debug_dma_state.color == 0x0100)
@@ -206,7 +206,7 @@ void midtunit_video_device::do_dma_debug_inputs()
 		do_blit = true;
 		popmessage("DMA Color: %02x", m_debug_dma_state.color);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_J))
+	else if (machine().input().code_pressed_once(KEY_J))
 	{
 		m_debug_dma_state.color--;
 		if (m_debug_dma_state.color == 0xffff)
@@ -214,7 +214,7 @@ void midtunit_video_device::do_dma_debug_inputs()
 		do_blit = true;
 		popmessage("DMA Color: %02x", m_debug_dma_state.color);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_H))
+	else if (machine().input().code_pressed_once(KEY_H))
 	{
 		m_debug_dma_bpp++;
 		if (m_debug_dma_bpp > 7)
@@ -223,7 +223,7 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA BitsPerPixel: %d", m_debug_dma_bpp ? m_debug_dma_bpp : 8);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_G))
+	else if (machine().input().code_pressed_once(KEY_G))
 	{
 		m_debug_dma_bpp--;
 		if (m_debug_dma_bpp < 0)
@@ -232,7 +232,7 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA BitsPerPixel: %d", m_debug_dma_bpp ? m_debug_dma_bpp : 8);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_Y))
+	else if (machine().input().code_pressed_once(KEY_Y))
 	{
 		m_debug_dma_mode++;
 		if (m_debug_dma_mode > 0x1f)
@@ -241,7 +241,7 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA Mode: %s (%02x)", mode_strs[m_debug_dma_mode], m_debug_dma_mode);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_T))
+	else if (machine().input().code_pressed_once(KEY_T))
 	{
 		m_debug_dma_mode--;
 		if (m_debug_dma_mode < 0)
@@ -250,7 +250,7 @@ void midtunit_video_device::do_dma_debug_inputs()
 			do_blit = true;
 		popmessage("DMA Mode: %s (%02x)", mode_strs[m_debug_dma_mode], m_debug_dma_mode);
 	}
-	else if (machine().input().code_pressed_once(KEYCODE_F))
+	else if (machine().input().code_pressed_once(KEY_F))
 	{
 		m_debug_dma_state.yflip = 1 - m_debug_dma_state.yflip;
 		do_blit = true;

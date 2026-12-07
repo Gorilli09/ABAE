@@ -403,13 +403,13 @@ u32 realbrk_state::screen_update(screen_device &screen, bitmap_ind16 &bitmap, co
 
 	int layers_ctrl(-1);
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed(KEYCODE_Z))
+	if (machine().input().code_pressed(KEY_Z))
 	{
 		int msk(0);
-		if (machine().input().code_pressed(KEYCODE_Q)) msk |= 1;
-		if (machine().input().code_pressed(KEYCODE_W)) msk |= 2;
-		if (machine().input().code_pressed(KEYCODE_E)) msk |= 4;
-		if (machine().input().code_pressed(KEYCODE_A)) msk |= 8;
+		if (machine().input().code_pressed(KEY_Q)) msk |= 1;
+		if (machine().input().code_pressed(KEY_W)) msk |= 2;
+		if (machine().input().code_pressed(KEY_E)) msk |= 4;
+		if (machine().input().code_pressed(KEY_A)) msk |= 8;
 		if (msk) layers_ctrl &= msk;
 	}
 #endif
@@ -472,13 +472,13 @@ u32 realbrk_state::screen_update_dai2kaku(screen_device &screen, bitmap_ind16 &b
 
 	int layers_ctrl(-1);
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed(KEYCODE_Z))
+	if (machine().input().code_pressed(KEY_Z))
 	{
 		int msk(0);
-		if (machine().input().code_pressed(KEYCODE_Q)) msk |= 1;
-		if (machine().input().code_pressed(KEYCODE_W)) msk |= 2;
-		if (machine().input().code_pressed(KEYCODE_E)) msk |= 4;
-		if (machine().input().code_pressed(KEYCODE_A)) msk |= 8;
+		if (machine().input().code_pressed(KEY_Q)) msk |= 1;
+		if (machine().input().code_pressed(KEY_W)) msk |= 2;
+		if (machine().input().code_pressed(KEY_E)) msk |= 4;
+		if (machine().input().code_pressed(KEY_A)) msk |= 8;
 		if (msk) layers_ctrl &= msk;
 	}
 #endif

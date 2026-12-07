@@ -1529,9 +1529,9 @@ uint32_t towns_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap,
 
 	if(LAYER_DISABLE)
 	{
-		if(machine().input().code_pressed(KEYCODE_Q))
+		if(machine().input().code_pressed(KEY_Q))
 			layer1_en = false;
-		if(machine().input().code_pressed(KEYCODE_W))
+		if(machine().input().code_pressed(KEY_W))
 			layer2_en = false;
 	}
 
@@ -1557,9 +1557,9 @@ uint32_t towns_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap,
 
 #if 0
 #ifdef SPR_DEBUG
-	if(machine().input().code_pressed(KEYCODE_O))
+	if(machine().input().code_pressed(KEY_O))
 		pshift+=0x80;
-	if(machine().input().code_pressed(KEYCODE_I))
+	if(machine().input().code_pressed(KEY_I))
 		pshift-=0x80;
 	popmessage("Pixel shift = %08x",pshift);
 #endif

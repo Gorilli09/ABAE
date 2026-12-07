@@ -68,9 +68,9 @@ bool menu_sliders::handle(event const *ev)
 		const slider_state *slider = (const slider_state *)ev->itemref;
 		int32_t curvalue = slider->update(nullptr, SLIDER_NOCHANGE);
 		int32_t increment = 0;
-		bool const alt_pressed = machine().input().code_pressed(KEYCODE_LALT) || machine().input().code_pressed(KEYCODE_RALT);
-		bool const ctrl_pressed = machine().input().code_pressed(KEYCODE_LCONTROL) || machine().input().code_pressed(KEYCODE_RCONTROL);
-		bool const shift_pressed = machine().input().code_pressed(KEYCODE_LSHIFT) || machine().input().code_pressed(KEYCODE_RSHIFT);
+		bool const alt_pressed = machine().input().code_pressed(KEY_LALT) || machine().input().code_pressed(KEY_RALT);
+		bool const ctrl_pressed = machine().input().code_pressed(KEY_LCONTROL) || machine().input().code_pressed(KEY_RCONTROL);
+		bool const shift_pressed = machine().input().code_pressed(KEY_LSHIFT) || machine().input().code_pressed(KEY_RSHIFT);
 
 		switch (ev->iptkey)
 		{

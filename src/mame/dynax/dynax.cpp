@@ -1549,7 +1549,7 @@ INPUT_PORTS_END
 		PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_TEST ) PORT_TOGGLE                                                    /* Test         */ \
 		PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK )                                                            /* Analyzer     */ \
 		PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_MEMORY_RESET )                                                           /* Memory Reset */ \
-		PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_BILL )         PORT_CODE(KEYCODE_6)                                     /* Note         */ \
+		PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_BILL )         PORT_CODE(KEY_6)                                     /* Note         */ \
 		PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_COIN1 )                                                                  /* Coin         */ \
 		PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_SERVICE1 )                                                               /* Service      */
 
@@ -3066,7 +3066,7 @@ static INPUT_PORTS_START( mjelctrn )
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_TEST ) PORT_TOGGLE                // Test
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK )                        // Analyzer
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_MEMORY_RESET )                       // Memory Reset
-	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_BILL )         PORT_CODE(KEYCODE_6) // Note
+	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_BILL )         PORT_CODE(KEY_6) // Note
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_COIN1 )                              // Coin
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_SERVICE1 )                           // Service
 
@@ -3162,7 +3162,7 @@ static INPUT_PORTS_START( majxtal7 )
 	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_TEST )                                                                       // Test
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_GAMBLE_BOOK )                                                                   // Analyzer
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_MEMORY_RESET )                                                                  // Memory Reset
-	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_BILL )         PORT_CODE(KEYCODE_6)                                            // Note
+	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_BILL )         PORT_CODE(KEY_6)                                            // Note
 	PORT_BIT( 0x40, IP_ACTIVE_LOW, IPT_COIN1 )                                                                         // Coin
 	PORT_BIT( 0x80, IP_ACTIVE_LOW, IPT_SERVICE1 )                                                                      // Service
 

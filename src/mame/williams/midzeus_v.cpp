@@ -300,14 +300,14 @@ uint32_t midzeus_state::screen_update(screen_device &screen, bitmap_ind16 &bitma
 {
 	m_poly->wait("VIDEO_UPDATE");
 
-	if (DEBUG_KEYS && machine().input().code_pressed(KEYCODE_V)) // waveram drawing case
+	if (DEBUG_KEYS && machine().input().code_pressed(KEY_V)) // waveram drawing case
 	{
 		const void *base;
 
-		if (machine().input().code_pressed(KEYCODE_DOWN)) m_yoffs += machine().input().code_pressed(KEYCODE_LSHIFT) ? 0x40 : 1;
-		if (machine().input().code_pressed(KEYCODE_UP)) m_yoffs -= machine().input().code_pressed(KEYCODE_LSHIFT) ? 0x40 : 1;
-		if (machine().input().code_pressed(KEYCODE_LEFT) && m_texel_width > 4) { m_texel_width >>= 1; while (machine().input().code_pressed(KEYCODE_LEFT)) ; }
-		if (machine().input().code_pressed(KEYCODE_RIGHT) && m_texel_width < 512) { m_texel_width <<= 1; while (machine().input().code_pressed(KEYCODE_RIGHT)) ; }
+		if (machine().input().code_pressed(KEY_DOWN)) m_yoffs += machine().input().code_pressed(KEY_LSHIFT) ? 0x40 : 1;
+		if (machine().input().code_pressed(KEY_UP)) m_yoffs -= machine().input().code_pressed(KEY_LSHIFT) ? 0x40 : 1;
+		if (machine().input().code_pressed(KEY_LEFT) && m_texel_width > 4) { m_texel_width >>= 1; while (machine().input().code_pressed(KEY_LEFT)) ; }
+		if (machine().input().code_pressed(KEY_RIGHT) && m_texel_width < 512) { m_texel_width <<= 1; while (machine().input().code_pressed(KEY_RIGHT)) ; }
 
 		if (m_yoffs < 0) m_yoffs = 0;
 		base = waveram0_ptr_from_block_addr(m_yoffs << 12);
@@ -724,7 +724,7 @@ void midzeus_state::zeus_register_update(offs_t offset)
 			m_screen->update_partial(m_screen->vpos());
 
 			if (DEBUG_KEYS)
-				m_log_fifo = machine().input().code_pressed(KEYCODE_L);
+				m_log_fifo = machine().input().code_pressed(KEY_L);
 			else
 				m_log_fifo = 0;
 

@@ -768,7 +768,7 @@ void midtunit_video_device::dma_w(offs_t offset, uint16_t data, uint16_t mem_mas
 
 	if (LOG_DMA || DEBUG_MIDTUNIT_BLITTER)
 	{
-		if (machine().input().code_pressed(KEYCODE_COLON))
+		if (machine().input().code_pressed(KEY_COLON))
 		{
 			logerror("DMA command %04X: (bpp=%d skip=%d xflip=%d yflip=%d preskip=%d postskip=%d)\n",
 					command, (command >> 12) & 7, (command >> 7) & 1, (command >> 4) & 1, (command >> 5) & 1, (command >> 8) & 3, (command >> 10) & 3);

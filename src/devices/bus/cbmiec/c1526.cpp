@@ -187,7 +187,7 @@ void c4023_device::device_add_mconfig(machine_config &config)
 
 static INPUT_PORTS_START( c1526 )
 	PORT_START("PAPERADV")
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON1 ) PORT_NAME("Paper Advance") PORT_CODE(KEYCODE_INSERT)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON1 ) PORT_NAME("Paper Advance") PORT_CODE(KEY_INSERT)
 
 	PORT_START("ADDRESS")
 	PORT_DIPNAME( 0x07, 0x00, "Device Address" )

@@ -119,10 +119,10 @@ numeric keypad for the cursor direction keys:
 .. code-block:: XML
 
     <input>
-        <remap origcode="KEYCODE_UP" newcode="KEYCODE_8PAD" />
-        <remap origcode="KEYCODE_DOWN" newcode="KEYCODE_2PAD" />
-        <remap origcode="KEYCODE_LEFT" newcode="KEYCODE_4PAD" />
-        <remap origcode="KEYCODE_RIGHT" newcode="KEYCODE_6PAD" />
+        <remap origcode="KEY_UP" newcode="KEY_8PAD" />
+        <remap origcode="KEY_DOWN" newcode="KEY_2PAD" />
+        <remap origcode="KEY_LEFT" newcode="KEY_4PAD" />
+        <remap origcode="KEY_RIGHT" newcode="KEY_6PAD" />
     </input>
 
 The ``origcode`` attribute specifies the token for the host input to be
@@ -152,23 +152,23 @@ override the default control assignments for emulated inputs by type:
 
     <input>
         <port type="UI_MENU">
-            <newseq type="standard">KEYCODE_TAB OR KEYCODE_1 KEYCODE_5</newseq>
+            <newseq type="standard">KEY_TAB OR KEY_1 KEY_5</newseq>
         </port>
         <port type="UI_CANCEL">
-            <newseq type="standard">KEYCODE_ESC OR KEYCODE_2 KEYCODE_6</newseq>
+            <newseq type="standard">KEY_ESC OR KEY_2 KEY_6</newseq>
         </port>
 
         <port type="P1_BUTTON1">
-            <newseq type="standard">KEYCODE_C OR JOYCODE_1_BUTTON1</newseq>
+            <newseq type="standard">KEY_C OR JOY_1_BUTTON1</newseq>
         </port>
         <port type="P1_BUTTON2">
-            <newseq type="standard">KEYCODE_LSHIFT OR JOYCODE_1_BUTTON2</newseq>
+            <newseq type="standard">KEY_LSHIFT OR JOY_1_BUTTON2</newseq>
         </port>
         <port type="P1_BUTTON3">
-            <newseq type="standard">KEYCODE_Z OR JOYCODE_1_BUTTON3</newseq>
+            <newseq type="standard">KEY_Z OR JOY_1_BUTTON3</newseq>
         </port>
         <port type="P1_BUTTON4">
-            <newseq type="standard">KEYCODE_X OR JOYCODE_1_BUTTON4</newseq>
+            <newseq type="standard">KEY_X OR JOY_1_BUTTON4</newseq>
         </port>
     </input>
 
@@ -224,8 +224,8 @@ Here’s an example that overrides defaults for 280-ZZZAP:
         <input>
             <port tag=":IN0" type="P1_BUTTON2" mask="16" defvalue="0" toggle="no" />
             <port tag=":IN1" type="P1_PADDLE" mask="255" defvalue="127">
-                <newseq type="increment">KEYCODE_K</newseq>
-                <newseq type="decrement">KEYCODE_J</newseq>
+                <newseq type="increment">KEY_K</newseq>
+                <newseq type="decrement">KEY_J</newseq>
             </port>
         </input>
     </system>
@@ -254,10 +254,10 @@ Here’s an example numbering two light guns and two XInput game controllers:
 
     <system name="default">
         <input>
-            <mapdevice device="VID_D209&amp;PID_1601" controller="GUNCODE_1" />
-            <mapdevice device="VID_D209&amp;PID_1602" controller="GUNCODE_2" />
-            <mapdevice device="XInput Player 1" controller="JOYCODE_1" />
-            <mapdevice device="XInput Player 2" controller="JOYCODE_2" />
+            <mapdevice device="VID_D209&amp;PID_1601" controller="GUN_1" />
+            <mapdevice device="VID_D209&amp;PID_1602" controller="GUN_2" />
+            <mapdevice device="XInput Player 1" controller="JOY_1" />
+            <mapdevice device="XInput Player 2" controller="JOY_2" />
         </input>
     </system>
 

@@ -273,13 +273,13 @@ uint32_t galpani2_state::screen_update_galpani2(screen_device &screen, bitmap_rg
 	int layers_ctrl = -1;
 
 #if 1 // MAME_DEBUG
-if (machine().input().code_pressed(KEYCODE_Z))
+if (machine().input().code_pressed(KEY_Z))
 {
 	int msk = 0;
-	if (machine().input().code_pressed(KEYCODE_Q))  msk |= 1;
-	if (machine().input().code_pressed(KEYCODE_W))  msk |= 2;
-	if (machine().input().code_pressed(KEYCODE_E))  msk |= 4;
-	if (machine().input().code_pressed(KEYCODE_A))  msk |= 8;
+	if (machine().input().code_pressed(KEY_Q))  msk |= 1;
+	if (machine().input().code_pressed(KEY_W))  msk |= 2;
+	if (machine().input().code_pressed(KEY_E))  msk |= 4;
+	if (machine().input().code_pressed(KEY_A))  msk |= 8;
 	if (msk != 0) layers_ctrl &= msk;
 }
 #endif

@@ -334,36 +334,36 @@ u32 undrfire_state::screen_update_undrfire(screen_device &screen, bitmap_ind16 &
 	u8 scclayer[3];
 
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed_once (KEYCODE_X))
+	if (machine().input().code_pressed_once (KEY_X))
 	{
 		m_dislayer[5] ^= 1;
 		popmessage("scc text: %01x",m_dislayer[5]);
 	}
-	if (machine().input().code_pressed_once (KEYCODE_C))
+	if (machine().input().code_pressed_once (KEY_C))
 	{
 		m_dislayer[0] ^= 1;
 		popmessage("bg0: %01x",m_dislayer[0]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_V))
+	if (machine().input().code_pressed_once (KEY_V))
 	{
 		m_dislayer[1] ^= 1;
 		popmessage("bg1: %01x",m_dislayer[1]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_B))
+	if (machine().input().code_pressed_once (KEY_B))
 	{
 		m_dislayer[2] ^= 1;
 		popmessage("bg2: %01x",m_dislayer[2]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_N))
+	if (machine().input().code_pressed_once (KEY_N))
 	{
 		m_dislayer[3] ^= 1;
 		popmessage("bg3: %01x",m_dislayer[3]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_M))
+	if (machine().input().code_pressed_once (KEY_M))
 	{
 		m_dislayer[4] ^= 1;
 		popmessage("sprites: %01x",m_dislayer[4]);
@@ -486,37 +486,37 @@ u32 undrfire_state::screen_update_cbombers(screen_device &screen, bitmap_ind16 &
 	u8 scclayer[3];
 
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed_once (KEYCODE_C))
+	if (machine().input().code_pressed_once (KEY_C))
 	{
 		m_dislayer[0] ^= 1;
 		popmessage("bg0: %01x",m_dislayer[0]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_V))
+	if (machine().input().code_pressed_once (KEY_V))
 	{
 		m_dislayer[1] ^= 1;
 		popmessage("bg1: %01x",m_dislayer[1]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_B))
+	if (machine().input().code_pressed_once (KEY_B))
 	{
 		m_dislayer[2] ^= 1;
 		popmessage("bg2: %01x",m_dislayer[2]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_N))
+	if (machine().input().code_pressed_once (KEY_N))
 	{
 		m_dislayer[3] ^= 1;
 		popmessage("bg3: %01x",m_dislayer[3]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_X))
+	if (machine().input().code_pressed_once (KEY_X))
 	{
 		m_dislayer[4] ^= 1;
 		popmessage("text: %01x",m_dislayer[4]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_M))
+	if (machine().input().code_pressed_once (KEY_M))
 	{
 		m_dislayer[5] ^= 1;
 		popmessage("sprites: %01x",m_dislayer[5]);

@@ -233,7 +233,7 @@ static INPUT_PORTS_START( n64_lodgenet )
 	PORT_START("RESET")
 	PORT_BIT( 0xffff, IP_ACTIVE_HIGH, IPT_UNUSED )
 	// no reset button available
-//  PORT_BIT( 0x0001, IP_ACTIVE_HIGH, IPT_OTHER )        PORT_NAME("Warm Reset") PORT_CODE(KEYCODE_3)
+//  PORT_BIT( 0x0001, IP_ACTIVE_HIGH, IPT_OTHER )        PORT_NAME("Warm Reset") PORT_CODE(KEY_3)
 
 INPUT_PORTS_END
 

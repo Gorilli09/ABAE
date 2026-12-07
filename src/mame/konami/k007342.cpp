@@ -229,7 +229,7 @@ void k007342_device::tilemap_update()
 	{
 		static int current_layer = 0;
 
-		if (machine.input().code_pressed_once(KEYCODE_Z)) current_layer = !current_layer;
+		if (machine.input().code_pressed_once(KEY_Z)) current_layer = !current_layer;
 		m_tilemap[current_layer]->enable(1);
 		m_tilemap[!current_layer]->enable(0);
 

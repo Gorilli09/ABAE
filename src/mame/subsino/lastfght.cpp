@@ -184,11 +184,11 @@ uint32_t lastfght_state::screen_update(screen_device &screen, bitmap_ind16 &bitm
 	// gfx roms viewer (toggle with enter, use pgup/down to browse)
 	uint8_t const *const gfxdata = memregion("gfx1")->base();
 
-	if (machine().input().code_pressed_once(KEYCODE_ENTER)) m_view_roms ^= 1;
+	if (machine().input().code_pressed_once(KEY_ENTER)) m_view_roms ^= 1;
 	if (m_view_roms)
 	{
-		if (machine().input().code_pressed_once(KEYCODE_PGDN))  m_base += 512 * 256;
-		if (machine().input().code_pressed_once(KEYCODE_PGUP))  m_base -= 512 * 256;
+		if (machine().input().code_pressed_once(KEY_PGDN))  m_base += 512 * 256;
+		if (machine().input().code_pressed_once(KEY_PGUP))  m_base -= 512 * 256;
 		m_base %= memregion("gfx1")->bytes();
 
 		int count = m_base;
@@ -444,7 +444,7 @@ static INPUT_PORTS_START( lastfght )
 	PORT_START("IN0")
 	PORT_BIT( 0x01, IP_ACTIVE_LOW, IPT_SERVICE1       )
 	PORT_BIT( 0x02, IP_ACTIVE_LOW, IPT_UNKNOWN        )
-	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_OTHER          ) PORT_NAME("Reset") PORT_CODE(KEYCODE_F1)
+	PORT_BIT( 0x04, IP_ACTIVE_LOW, IPT_OTHER          ) PORT_NAME("Reset") PORT_CODE(KEY_F1)
 	PORT_BIT( 0x08, IP_ACTIVE_LOW, IPT_UNKNOWN        )
 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_UNKNOWN        )
 	PORT_BIT( 0x20, IP_ACTIVE_LOW, IPT_UNKNOWN        )

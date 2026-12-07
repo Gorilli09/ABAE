@@ -371,7 +371,7 @@ void midvunit_renderer::process_dma_queue()
 
 void midvunit_base_state::dma_queue_w(uint32_t data)
 {
-	if (machine().input().code_pressed(KEYCODE_L))
+	if (machine().input().code_pressed(KEY_L))
 		LOGMASKED(LOG_DMA, "%06X:queue(%X) = %08X\n", m_maincpu->pc(), m_dma_data_index, data);
 	if (m_dma_data_index < 16)
 		m_dma_data[m_dma_data_index++] = data;
@@ -391,7 +391,7 @@ uint32_t midvunit_base_state::dma_trigger_r(offs_t offset)
 	{
 		if (!machine().side_effects_disabled())
 		{
-			if (machine().input().code_pressed(KEYCODE_L))
+			if (machine().input().code_pressed(KEY_L))
 				LOGMASKED(LOG_DMA, "%06X:trigger\n", m_maincpu->pc());
 			m_poly->process_dma_queue();
 			m_dma_data_index = 0;
@@ -414,7 +414,7 @@ void midvunit_base_state::page_control_w(uint32_t data)
 	if ((m_page_control ^ data) & 1)
 	{
 		m_video_changed = true;
-		if (machine().input().code_pressed(KEYCODE_L))
+		if (machine().input().code_pressed(KEY_L))
 			LOGMASKED(LOG_DMA, "##########################################################\n");
 		m_screen->update_partial(m_screen->vpos() - 1);
 	}

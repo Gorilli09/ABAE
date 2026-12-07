@@ -537,7 +537,7 @@ static INPUT_PORTS_START( drw80pkr )
 	PORT_BIT( 0x0002, IP_ACTIVE_HIGH, IPT_POKER_HOLD3 ) PORT_IMPULSE(2)
 	PORT_BIT( 0x0004, IP_ACTIVE_HIGH, IPT_POKER_HOLD2 ) PORT_IMPULSE(2)
 	PORT_BIT( 0x0008, IP_ACTIVE_HIGH, IPT_POKER_HOLD1 ) PORT_IMPULSE(2) // Double -> YES / HIGH
-	PORT_BIT( 0x0010, IP_ACTIVE_HIGH, IPT_GAMBLE_DEAL ) PORT_IMPULSE(2) PORT_CODE(KEYCODE_1)
+	PORT_BIT( 0x0010, IP_ACTIVE_HIGH, IPT_GAMBLE_DEAL ) PORT_IMPULSE(2) PORT_CODE(KEY_1)
 	PORT_BIT( 0x0020, IP_ACTIVE_HIGH, IPT_GAMBLE_BET )  PORT_IMPULSE(2) PORT_NAME("Bet")  // switch the control for cocktail mode.
 	PORT_BIT( 0x0040, IP_ACTIVE_HIGH, IPT_POKER_HOLD5 ) PORT_IMPULSE(2) // Double -> NO / LOW
 
@@ -582,21 +582,21 @@ static INPUT_PORTS_START( drw80wld )
 
 	PORT_MODIFY("IN1")  //$EF
 	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_GAMBLE_KEYOUT )
-	PORT_BIT( 0x02, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("KeyIn x01") PORT_CODE(KEYCODE_A) // KeyIn A (Coinage x 1 )  No timeout
+	PORT_BIT( 0x02, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("KeyIn x01") PORT_CODE(KEY_A) // KeyIn A (Coinage x 1 )  No timeout
 	PORT_BIT( 0x04, IP_ACTIVE_HIGH, IPT_COIN1 )  // coin sequencer A  Or Coin Switch (DSW_1 Selector)
 	PORT_BIT( 0x08, IP_ACTIVE_HIGH, IPT_COIN2 )  // coin sequencer B
 	PORT_BIT( 0x10, IP_ACTIVE_HIGH, IPT_COIN3 )  // coin sequencer C
-	PORT_BIT( 0x20, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("KeyIn x04") PORT_CODE(KEYCODE_S) // Key In B (Coinage x 4)  No Timeout
-	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("KeyIn x20") PORT_CODE(KEYCODE_D) // Key In C (Coinage x 20) No Timeout
+	PORT_BIT( 0x20, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("KeyIn x04") PORT_CODE(KEY_S) // Key In B (Coinage x 4)  No Timeout
+	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("KeyIn x20") PORT_CODE(KEY_D) // Key In C (Coinage x 20) No Timeout
 
 	PORT_MODIFY("IN2")
-	PORT_BIT( 0x0080, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEYCODE_R) PORT_NAME("Hold 4 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 4
-	PORT_BIT( 0x0100, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEYCODE_E) PORT_NAME("Hold 3 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 3
-	PORT_BIT( 0x0200, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEYCODE_W) PORT_NAME("Hold 2 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 2
-	PORT_BIT( 0x0400, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEYCODE_Q) PORT_NAME("Hold 1 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 1
-	PORT_BIT( 0x0800, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEYCODE_2) PORT_NAME("Deal (cocktail mode)")   PORT_IMPULSE(2)  // cocktail mode deal/draw
-	PORT_BIT( 0x1000, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEYCODE_Y) PORT_NAME("Bet")                    PORT_IMPULSE(2)  // cocktail mode bet (switch the control for cocktail mode)
-	PORT_BIT( 0x2000, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEYCODE_T) PORT_NAME("Hold 5 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 5
+	PORT_BIT( 0x0080, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEY_R) PORT_NAME("Hold 4 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 4
+	PORT_BIT( 0x0100, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEY_E) PORT_NAME("Hold 3 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 3
+	PORT_BIT( 0x0200, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEY_W) PORT_NAME("Hold 2 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 2
+	PORT_BIT( 0x0400, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEY_Q) PORT_NAME("Hold 1 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 1
+	PORT_BIT( 0x0800, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEY_2) PORT_NAME("Deal (cocktail mode)")   PORT_IMPULSE(2)  // cocktail mode deal/draw
+	PORT_BIT( 0x1000, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEY_Y) PORT_NAME("Bet")                    PORT_IMPULSE(2)  // cocktail mode bet (switch the control for cocktail mode)
+	PORT_BIT( 0x2000, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_CODE(KEY_T) PORT_NAME("Hold 5 (cocktail mode)") PORT_IMPULSE(2)  // cocktail mode hold 5
 INPUT_PORTS_END
 
 

@@ -839,8 +839,8 @@ void segas32_state::update_tilemap_zoom(screen_device &screen, segas32_state::la
 	/* configure the layer */
 	int opaque = 0;
 //opaque = (m_videoram[0x1ff8e/2] >> (8 + bgnum)) & 1;
-//if (screen.machine().input().code_pressed(KEYCODE_Z) && bgnum == 0) opaque = 1;
-//if (screen.machine().input().code_pressed(KEYCODE_X) && bgnum == 1) opaque = 1;
+//if (screen.machine().input().code_pressed(KEY_Z) && bgnum == 0) opaque = 1;
+//if (screen.machine().input().code_pressed(KEY_X) && bgnum == 1) opaque = 1;
 	bool flipx, flipy;
 
 	// determine flipping
@@ -996,8 +996,8 @@ void segas32_state::update_tilemap_rowscroll(screen_device &screen, segas32_stat
 	/* configure the layer */
 	int opaque = 0;
 //opaque = (m_videoram[0x1ff8e/2] >> (8 + bgnum)) & 1;
-//if (screen.machine().input().code_pressed(KEYCODE_C) && bgnum == 2) opaque = 1;
-//if (screen.machine().input().code_pressed(KEYCODE_V) && bgnum == 3) opaque = 1;
+//if (screen.machine().input().code_pressed(KEY_C) && bgnum == 2) opaque = 1;
+//if (screen.machine().input().code_pressed(KEY_V) && bgnum == 3) opaque = 1;
 
 	bool flipx, flipy;
 
@@ -2214,12 +2214,12 @@ uint32_t segas32_state::screen_update_system32(screen_device &screen, bitmap_rgb
 
 	/* debugging */
 #if QWERTY_LAYER_ENABLE
-	if (machine().input().code_pressed(KEYCODE_Q)) enablemask = 0x01;
-	if (machine().input().code_pressed(KEYCODE_W)) enablemask = 0x02;
-	if (machine().input().code_pressed(KEYCODE_E)) enablemask = 0x04;
-	if (machine().input().code_pressed(KEYCODE_R)) enablemask = 0x08;
-	if (machine().input().code_pressed(KEYCODE_T)) enablemask = 0x10;
-	if (machine().input().code_pressed(KEYCODE_Y)) enablemask = 0x20;
+	if (machine().input().code_pressed(KEY_Q)) enablemask = 0x01;
+	if (machine().input().code_pressed(KEY_W)) enablemask = 0x02;
+	if (machine().input().code_pressed(KEY_E)) enablemask = 0x04;
+	if (machine().input().code_pressed(KEY_R)) enablemask = 0x08;
+	if (machine().input().code_pressed(KEY_T)) enablemask = 0x10;
+	if (machine().input().code_pressed(KEY_Y)) enablemask = 0x20;
 #endif
 
 	/* do the mixing */
@@ -2228,7 +2228,7 @@ uint32_t segas32_state::screen_update_system32(screen_device &screen, bitmap_rgb
 		mix_all_layers(0, 0, bitmap, cliprect, enablemask);
 	}
 
-	if (LOG_SPRITES && machine().input().code_pressed(KEYCODE_L))
+	if (LOG_SPRITES && machine().input().code_pressed(KEY_L))
 	{
 		const rectangle &visarea = screen.visible_area();
 		FILE *f = fopen("sprite.txt", "w");
@@ -2306,13 +2306,13 @@ uint32_t segas32_state::screen_update_system32(screen_device &screen, bitmap_rgb
 {
 	int showclip = -1;
 
-//  if (screen.machine().input().code_pressed(KEYCODE_V))
+//  if (screen.machine().input().code_pressed(KEY_V))
 //      showclip = 0;
-//  if (screen.machine().input().code_pressed(KEYCODE_B))
+//  if (screen.machine().input().code_pressed(KEY_B))
 //      showclip = 1;
-//  if (screen.machine().input().code_pressed(KEYCODE_N))
+//  if (screen.machine().input().code_pressed(KEY_N))
 //      showclip = 2;
-//  if (screen.machine().input().code_pressed(KEYCODE_M))
+//  if (screen.machine().input().code_pressed(KEY_M))
 //      showclip = 3;
 //  if (showclip != -1)
 for (showclip = 0; showclip < 4; showclip++)
@@ -2393,12 +2393,12 @@ uint32_t segas32_state::multi32_update(screen_device &screen, bitmap_rgb32 &bitm
 
 	/* debugging */
 #if QWERTY_LAYER_ENABLE
-	if (screen.machine().input().code_pressed(KEYCODE_Q)) enablemask = 0x01;
-	if (screen.machine().input().code_pressed(KEYCODE_W)) enablemask = 0x02;
-	if (screen.machine().input().code_pressed(KEYCODE_E)) enablemask = 0x04;
-	if (screen.machine().input().code_pressed(KEYCODE_R)) enablemask = 0x08;
-	if (screen.machine().input().code_pressed(KEYCODE_T)) enablemask = 0x10;
-	if (screen.machine().input().code_pressed(KEYCODE_Y)) enablemask = 0x20;
+	if (screen.machine().input().code_pressed(KEY_Q)) enablemask = 0x01;
+	if (screen.machine().input().code_pressed(KEY_W)) enablemask = 0x02;
+	if (screen.machine().input().code_pressed(KEY_E)) enablemask = 0x04;
+	if (screen.machine().input().code_pressed(KEY_R)) enablemask = 0x08;
+	if (screen.machine().input().code_pressed(KEY_T)) enablemask = 0x10;
+	if (screen.machine().input().code_pressed(KEY_Y)) enablemask = 0x20;
 #endif
 
 	/* do the mixing */
@@ -2409,10 +2409,10 @@ uint32_t segas32_state::multi32_update(screen_device &screen, bitmap_rgb32 &bitm
 
 	if (PRINTF_MIXER_DATA)
 	{
-		if (!screen.machine().input().code_pressed(KEYCODE_M)) print_mixer_data(0);
+		if (!screen.machine().input().code_pressed(KEY_M)) print_mixer_data(0);
 		else print_mixer_data(1);
 	}
-	if (LOG_SPRITES && screen.machine().input().code_pressed(KEYCODE_L))
+	if (LOG_SPRITES && screen.machine().input().code_pressed(KEY_L))
 	{
 		const rectangle &visarea = screen.visible_area();
 		FILE *f = fopen("sprite.txt", "w");

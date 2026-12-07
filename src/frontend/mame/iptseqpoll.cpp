@@ -368,7 +368,7 @@ void axis_sequence_poller::do_start()
 {
 	// wait for any inputs that are already active to be released
 	m_code_poller.reset();
-	for (input_code dummycode = KEYCODE_ENTER; INPUT_CODE_INVALID != dummycode; )
+	for (input_code dummycode = KEY_ENTER; INPUT_CODE_INVALID != dummycode; )
 		dummycode = m_code_poller.poll();
 }
 
@@ -485,7 +485,7 @@ void switch_sequence_poller::do_start()
 {
 	// wait for any inputs that are already active to be released
 	m_code_poller.reset();
-	for (input_code dummycode = KEYCODE_ENTER; INPUT_CODE_INVALID != dummycode; )
+	for (input_code dummycode = KEY_ENTER; INPUT_CODE_INVALID != dummycode; )
 		dummycode = m_code_poller.poll();
 }
 

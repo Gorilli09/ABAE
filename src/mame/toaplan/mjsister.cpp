@@ -326,7 +326,7 @@ static INPUT_PORTS_START( mjsister )
 	PORT_BIT( 0x10, IP_ACTIVE_HIGH, IPT_SERVICE4 ) PORT_NAME("Memory Reset 2") // only tested in service mode?
 	PORT_BIT( 0x20, IP_ACTIVE_HIGH, IPT_GAMBLE_PAYOUT ) // only tested in service mode?
 	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_COIN1 )
-	PORT_BIT( 0x80, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Hopper") PORT_CODE(KEYCODE_8) // only tested in service mode?
+	PORT_BIT( 0x80, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Hopper") PORT_CODE(KEY_8) // only tested in service mode?
 
 	PORT_INCLUDE(mahjong_matrix_1p_bet_wup);
 INPUT_PORTS_END

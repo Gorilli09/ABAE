@@ -74,19 +74,19 @@ static INPUT_PORTS_START( domyos_step_mat )
 	PORT_START("STEP_SENSOR")
 	// Six independent floor contacts, numbered across the upper row and then the lower row.
 	// Upper-zone left/right is inferred from the mat artwork and ROM direction mapping.
-	PORT_BIT( 0x80, IP_ACTIVE_HIGH, IPT_BUTTON1 ) PORT_NAME("Upper Left / Up") PORT_CODE(single ? KEYCODE_W : second ? KEYCODE_U : KEYCODE_E)
-	PORT_BIT( 0x20, IP_ACTIVE_HIGH, IPT_BUTTON2 ) PORT_NAME("Upper Right / Down") PORT_CODE(single ? KEYCODE_E : second ? KEYCODE_I : KEYCODE_R)
-	PORT_BIT( 0x08, IP_ACTIVE_HIGH, IPT_BUTTON3 ) PORT_NAME("Far Left / Back / Cancel") PORT_CODE(second ? KEYCODE_H : KEYCODE_A)
+	PORT_BIT( 0x80, IP_ACTIVE_HIGH, IPT_BUTTON1 ) PORT_NAME("Upper Left / Up") PORT_CODE(single ? KEY_W : second ? KEY_U : KEY_E)
+	PORT_BIT( 0x20, IP_ACTIVE_HIGH, IPT_BUTTON2 ) PORT_NAME("Upper Right / Down") PORT_CODE(single ? KEY_E : second ? KEY_I : KEY_R)
+	PORT_BIT( 0x08, IP_ACTIVE_HIGH, IPT_BUTTON3 ) PORT_NAME("Far Left / Back / Cancel") PORT_CODE(second ? KEY_H : KEY_A)
 	if (second)
 	{
-		PORT_CODE(MOUSECODE_BUTTON3_INDEXED(1)) PORT_CODE(GUNCODE_BUTTON2_INDEXED(1))
+		PORT_CODE(MOUSE_BUTTON3_INDEXED(1)) PORT_CODE(GUN_BUTTON2_INDEXED(1))
 	}
-	PORT_BIT( 0x04, IP_ACTIVE_HIGH, IPT_BUTTON4 ) PORT_NAME("Lower Left / Select / Previous") PORT_CODE(second ? KEYCODE_J : KEYCODE_S)
-	PORT_BIT( 0x02, IP_ACTIVE_HIGH, IPT_BUTTON5 ) PORT_NAME("Lower Right / Select / Next") PORT_CODE(second ? KEYCODE_K : KEYCODE_D)
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON6 ) PORT_NAME("Far Right / Enter") PORT_CODE(second ? KEYCODE_L : KEYCODE_F)
+	PORT_BIT( 0x04, IP_ACTIVE_HIGH, IPT_BUTTON4 ) PORT_NAME("Lower Left / Select / Previous") PORT_CODE(second ? KEY_J : KEY_S)
+	PORT_BIT( 0x02, IP_ACTIVE_HIGH, IPT_BUTTON5 ) PORT_NAME("Lower Right / Select / Next") PORT_CODE(second ? KEY_K : KEY_D)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON6 ) PORT_NAME("Far Right / Enter") PORT_CODE(second ? KEY_L : KEY_F)
 	if (second)
 	{
-		PORT_CODE(MOUSECODE_BUTTON1_INDEXED(1)) PORT_CODE(GUNCODE_BUTTON1_INDEXED(1))
+		PORT_CODE(MOUSE_BUTTON1_INDEXED(1)) PORT_CODE(GUN_BUTTON1_INDEXED(1))
 	}
 	// The factory test checks these report states separately; their physical source is unidentified.
 	// PORT_BIT( 0x10, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Factory Test Input 1") PORT_CODE(INPUT_CODE_INVALID)

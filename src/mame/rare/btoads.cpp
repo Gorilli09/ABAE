@@ -577,12 +577,12 @@ TMS340X0_SCANLINE_RGB32_CB_MEMBER(btoads_state::scanline_update)
 #if BT_DEBUG
 	popmessage("screen_control = %02X", m_screen_control & 0x7f);
 
-	if (machine().input().code_pressed(KEYCODE_X))
+	if (machine().input().code_pressed(KEY_X))
 	{
 		char name[10];
 		FILE *f;
 
-		while (machine().input().code_pressed(KEYCODE_X)) { }
+		while (machine().input().code_pressed(KEY_X)) { }
 
 		sprintf(name, "disp%d.log", m_xcount++);
 		f = fopen(name, "w");

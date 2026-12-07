@@ -1627,7 +1627,7 @@ void model1_state::tgp_render(bitmap_rgb32 &bitmap, const rectangle &cliprect, r
 void model1_state::tgp_scan()
 {
 #if 0
-	if (machine().input().code_pressed_once(KEYCODE_F)) {
+	if (machine().input().code_pressed_once(KEY_F)) {
 		FILE *fp;
 		fp = fopen("tgp-ram.bin", "w+b");
 		if (fp) {
@@ -1810,42 +1810,42 @@ uint32_t model1_state::screen_update_model1(screen_device &screen, bitmap_rgb32 
 		bool mod = false;
 		double delta = 1.0;
 
-		if(machine().input().code_pressed(KEYCODE_F))
+		if(machine().input().code_pressed(KEY_F))
 		{
 			mod = true;
 			view->vxx -= delta;
 		}
-		if(machine().input().code_pressed(KEYCODE_G))
+		if(machine().input().code_pressed(KEY_G))
 		{
 			mod = true;
 			view->vxx += delta;
 		}
-		if(machine().input().code_pressed(KEYCODE_H))
+		if(machine().input().code_pressed(KEY_H))
 		{
 			mod = true;
 			view->vyy -= delta;
 		}
-		if(machine().input().code_pressed(KEYCODE_J))
+		if(machine().input().code_pressed(KEY_J))
 		{
 			mod = true;
 			view->vyy += delta;
 		}
-		if(machine().input().code_pressed(KEYCODE_K))
+		if(machine().input().code_pressed(KEY_K))
 		{
 			mod = true;
 			view->vzz -= delta;
 		}
-		if(machine().input().code_pressed(KEYCODE_L))
+		if(machine().input().code_pressed(KEY_L))
 		{
 			mod = true;
 			view->vzz += delta;
 		}
-		if(machine().input().code_pressed(KEYCODE_U))
+		if(machine().input().code_pressed(KEY_U))
 		{
 			mod = true;
 			view->ayy -= 0.05;
 		}
-		if(machine().input().code_pressed(KEYCODE_I))
+		if(machine().input().code_pressed(KEY_I))
 		{
 			mod = true;
 			view->ayy += 0.05;

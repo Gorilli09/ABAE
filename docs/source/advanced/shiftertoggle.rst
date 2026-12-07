@@ -24,7 +24,7 @@ Inside the ``spyhunt.cfg`` file, you will find the following for the input. The 
 
 |             **<port tag=":ssio:IP0" type="P1_BUTTON2" mask="16" defvalue="16">**
 |                 <newseq type="standard">
-|                     JOYCODE_1_RYAXIS_NEG_SWITCH OR JOYCODE_1_RYAXIS_POS_SWITCH
+|                     JOY_1_RYAXIS_NEG_SWITCH OR JOY_1_RYAXIS_POS_SWITCH
 |                 </newseq>
 |             </port>
 |
@@ -33,7 +33,7 @@ The line you need to edit will be the port line defining the actual input. For S
 
 |             **<port tag=":ssio:IP0" type="P1_BUTTON2" mask="16" defvalue="16" toggle="no">**
 |                 <newseq type="standard">
-|                     JOYCODE_1_RYAXIS_NEG_SWITCH OR JOYCODE_1_RYAXIS_POS_SWITCH
+|                     JOY_1_RYAXIS_NEG_SWITCH OR JOY_1_RYAXIS_POS_SWITCH
 |                 </newseq>
 |             </port>
 |

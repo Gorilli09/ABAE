@@ -198,7 +198,7 @@ uint32_t funybubl_state::screen_update(screen_device &screen, bitmap_ind16 &bitm
 	draw_sprites(bitmap, cliprect);
 
 #if 0
-	if (machine().input().code_pressed_once(KEYCODE_W))
+	if (machine().input().code_pressed_once(KEY_W))
 	{
 		FILE *fp;
 

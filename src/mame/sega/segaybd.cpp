@@ -627,10 +627,10 @@ TIMER_CALLBACK_MEMBER(segaybd_state::irq2_gen_tick)
 		int old = m_irq2_scanline;
 
 		// Q = -10 scanlines, W = -1 scanline, E = +1 scanline, R = +10 scanlines
-		if (machine().input().code_pressed(KEYCODE_Q)) { while (machine().input().code_pressed(KEYCODE_Q)) ; m_irq2_scanline -= 10; }
-		if (machine().input().code_pressed(KEYCODE_W)) { while (machine().input().code_pressed(KEYCODE_W)) ; m_irq2_scanline -= 1; }
-		if (machine().input().code_pressed(KEYCODE_E)) { while (machine().input().code_pressed(KEYCODE_E)) ; m_irq2_scanline += 1; }
-		if (machine().input().code_pressed(KEYCODE_R)) { while (machine().input().code_pressed(KEYCODE_R)) ; m_irq2_scanline += 10; }
+		if (machine().input().code_pressed(KEY_Q)) { while (machine().input().code_pressed(KEY_Q)) ; m_irq2_scanline -= 10; }
+		if (machine().input().code_pressed(KEY_W)) { while (machine().input().code_pressed(KEY_W)) ; m_irq2_scanline -= 1; }
+		if (machine().input().code_pressed(KEY_E)) { while (machine().input().code_pressed(KEY_E)) ; m_irq2_scanline += 1; }
+		if (machine().input().code_pressed(KEY_R)) { while (machine().input().code_pressed(KEY_R)) ; m_irq2_scanline += 10; }
 		if (old != m_irq2_scanline)
 			popmessage("scanline = %d", m_irq2_scanline);
 	}

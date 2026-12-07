@@ -510,7 +510,7 @@ void x68k_state::draw_sprites(bitmap_ind16 &bitmap, screen_device &screen, recta
 		pri = m_spritereg[ptr+3] & 0x03;
 		if(!pri) continue;
 #ifdef MAME_DEBUG
-		if(machine().input().code_pressed(KEYCODE_I)) continue;
+		if(machine().input().code_pressed(KEY_I)) continue;
 #endif
 		int code = m_spritereg[ptr+2] & 0x00ff;
 		int colour = (m_spritereg[ptr+2] & 0x0f00) >> 8;
@@ -850,12 +850,12 @@ uint32_t x68k_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, 
 	}
 
 #ifdef MAME_DEBUG
-	if(machine().input().code_pressed(KEYCODE_9))
+	if(machine().input().code_pressed(KEY_9))
 	{
 		m_sprite_shift--;
 		popmessage("Sprite shift = %i",m_sprite_shift);
 	}
-	if(machine().input().code_pressed(KEYCODE_0))
+	if(machine().input().code_pressed(KEY_0))
 	{
 		m_sprite_shift++;
 		popmessage("Sprite shift = %i",m_sprite_shift);

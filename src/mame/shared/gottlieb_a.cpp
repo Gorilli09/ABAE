@@ -110,7 +110,7 @@ INPUT_PORTS_START( gottlieb_sound_p2 )
 
 	// The sound test will only work if the 2 above dips are in opposing directions (one off and one on)
 	PORT_START("TEST")
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_KEYPAD) PORT_NAME("Sound Test") PORT_CODE(KEYCODE_7_PAD) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(gottlieb_sound_p2_device::audio_nmi), 0)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_KEYPAD) PORT_NAME("Sound Test") PORT_CODE(KEY_7_PAD) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(gottlieb_sound_p2_device::audio_nmi), 0)
 INPUT_PORTS_END
 
 ioport_constructor gottlieb_sound_p2_device::device_input_ports() const

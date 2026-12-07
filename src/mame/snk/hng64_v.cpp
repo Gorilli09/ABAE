@@ -756,7 +756,7 @@ u32 hng64_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, cons
 	// press in sams64_2 attract mode for a nice debug screen from the game
 	// not sure how functional it is, and it doesn't appear to test everything (rowscroll modes etc.)
 	// but it could be useful
-	if (machine().input().code_pressed_once(KEYCODE_L))
+	if (machine().input().code_pressed_once(KEY_L))
 	{
 		address_space &space = m_maincpu->space(AS_PROGRAM);
 

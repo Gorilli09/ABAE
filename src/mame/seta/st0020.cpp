@@ -694,14 +694,14 @@ void st0020_device::update_screen(screen_device &screen, bitmap_ind16 &bitmap, c
 	int layers_ctrl = -1;
 
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed(KEYCODE_Z))
+	if (machine().input().code_pressed(KEY_Z))
 	{
 		int mask = 0;
-		if (machine().input().code_pressed(KEYCODE_Q))  mask |= 0x01;
-		if (machine().input().code_pressed(KEYCODE_W))  mask |= 0x02;
-		if (machine().input().code_pressed(KEYCODE_E))  mask |= 0x04;
-		if (machine().input().code_pressed(KEYCODE_R))  mask |= 0x08;
-		if (machine().input().code_pressed(KEYCODE_A))  mask |= 0x10;
+		if (machine().input().code_pressed(KEY_Q))  mask |= 0x01;
+		if (machine().input().code_pressed(KEY_W))  mask |= 0x02;
+		if (machine().input().code_pressed(KEY_E))  mask |= 0x04;
+		if (machine().input().code_pressed(KEY_R))  mask |= 0x08;
+		if (machine().input().code_pressed(KEY_A))  mask |= 0x10;
 		if (mask != 0) layers_ctrl &= mask;
 	}
 #endif

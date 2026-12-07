@@ -765,7 +765,7 @@ void deco16ic_device::print_debug_info(bitmap_ind16 &bitmap)
 {
 /*  char buf[64*5];
 
-    if (machine().input().code_pressed(KEYCODE_O))
+    if (machine().input().code_pressed(KEY_O))
         return;
 
     if (m_control)

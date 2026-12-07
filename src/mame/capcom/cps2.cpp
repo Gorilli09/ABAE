@@ -1025,7 +1025,7 @@ void cps2_state::render_layers(screen_device &screen, bitmap_ind16 &bitmap, cons
 				m_output[CPS2_OBJ_UNK2]);
 	}
 
-	if (0 && machine().input().code_pressed(KEYCODE_Z))
+	if (0 && machine().input().code_pressed(KEY_Z))
 		popmessage("order: %d (%d) %d (%d) %d (%d) %d (%d)",l0,l0pri,l1,l1pri,l2,l2pri,l3,l3pri);
 #endif
 
@@ -1585,10 +1585,10 @@ static INPUT_PORTS_START( ecofghtr )
 	PORT_CONFSETTING(    0x10, DEF_STR( No ) )
 
 	PORT_START("DIAL0")
-	PORT_BIT( 0x0fff, 0x0000, IPT_ROTARY_X ) PORT_SENSITIVITY(100) PORT_KEYDELTA(20) PORT_CODE_DEC(KEYCODE_Z) PORT_CODE_INC(KEYCODE_X) PORT_PLAYER(1)
+	PORT_BIT( 0x0fff, 0x0000, IPT_ROTARY_X ) PORT_SENSITIVITY(100) PORT_KEYDELTA(20) PORT_CODE_DEC(KEY_Z) PORT_CODE_INC(KEY_X) PORT_PLAYER(1)
 
 	PORT_START("DIAL1")
-	PORT_BIT( 0x0fff, 0x0000, IPT_ROTARY_X ) PORT_SENSITIVITY(100) PORT_KEYDELTA(20) PORT_CODE_DEC(KEYCODE_N) PORT_CODE_INC(KEYCODE_M) PORT_PLAYER(2)
+	PORT_BIT( 0x0fff, 0x0000, IPT_ROTARY_X ) PORT_SENSITIVITY(100) PORT_KEYDELTA(20) PORT_CODE_DEC(KEY_N) PORT_CODE_INC(KEY_M) PORT_PLAYER(2)
 INPUT_PORTS_END
 
 

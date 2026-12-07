@@ -290,9 +290,9 @@ void debug_imgui::handle_events()
 		if(view_main_disasm->has_focus)
 			focus_view = view_main_disasm;
 
-	io.KeyCtrl = m_machine->input().code_pressed(KEYCODE_LCONTROL);
-	io.KeyShift = m_machine->input().code_pressed(KEYCODE_LSHIFT);
-	io.KeyAlt = m_machine->input().code_pressed(KEYCODE_LALT);
+	io.KeyCtrl = m_machine->input().code_pressed(KEY_LCONTROL);
+	io.KeyShift = m_machine->input().code_pressed(KEY_LSHIFT);
+	io.KeyAlt = m_machine->input().code_pressed(KEY_LALT);
 
 	for(input_item_id id = ITEM_ID_A; id <= ITEM_ID_CANCEL; ++id)
 	{

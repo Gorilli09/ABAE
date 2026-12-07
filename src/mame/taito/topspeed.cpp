@@ -482,31 +482,31 @@ u32 topspeed_state::screen_update(screen_device &screen, bitmap_ind16 &bitmap, c
 	u8 layer[4];
 
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed_once (KEYCODE_V))
+	if (machine().input().code_pressed_once (KEY_V))
 	{
 		m_dislayer[0] ^= 1;
 		popmessage("bg: %01x", m_dislayer[0]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_B))
+	if (machine().input().code_pressed_once (KEY_B))
 	{
 		m_dislayer[1] ^= 1;
 		popmessage("fg: %01x", m_dislayer[1]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_N))
+	if (machine().input().code_pressed_once (KEY_N))
 	{
 		m_dislayer[2] ^= 1;
 		popmessage("bg2: %01x", m_dislayer[2]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_M))
+	if (machine().input().code_pressed_once (KEY_M))
 	{
 		m_dislayer[3] ^= 1;
 		popmessage("fg2: %01x", m_dislayer[3]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_C))
+	if (machine().input().code_pressed_once (KEY_C))
 	{
 		m_dislayer[4] ^= 1;
 		popmessage("sprites: %01x", m_dislayer[4]);

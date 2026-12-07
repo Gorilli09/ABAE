@@ -41,7 +41,7 @@ function timecode.startplugin()
 
 
 	local function set_default_hotkey()
-		hotkey_seq = manager.machine.input:seq_from_tokens('KEYCODE_F12 NOT KEYCODE_LSHIFT NOT KEYCODE_RSHIFT NOT KEYCODE_LALT NOT KEYCODE_RALT')
+		hotkey_seq = manager.machine.input:seq_from_tokens('KEY_F12 NOT KEY_LSHIFT NOT KEY_RSHIFT NOT KEY_LALT NOT KEY_RALT')
 		hotkey_cfg = nil
 	end
 

@@ -28,13 +28,13 @@ xavix_granblade_device::xavix_granblade_device(const machine_config &mconfig, co
 
 static INPUT_PORTS_START( xavix_granblade )
 	PORT_START("GRANBLADE_ACTION")
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON8 ) PORT_NAME("Granblade Swing / Confirm") PORT_CODE(KEYCODE_Z) PORT_IMPULSE(1) PORT_PLAYER(1)
-	PORT_BIT( 0x02, IP_ACTIVE_HIGH, IPT_BUTTON9 ) PORT_NAME("Gran Magnum Trigger / Fire") PORT_CODE(KEYCODE_X) PORT_IMPULSE(1) PORT_PLAYER(1)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON8 ) PORT_NAME("Granblade Swing / Confirm") PORT_CODE(KEY_Z) PORT_IMPULSE(1) PORT_PLAYER(1)
+	PORT_BIT( 0x02, IP_ACTIVE_HIGH, IPT_BUTTON9 ) PORT_NAME("Gran Magnum Trigger / Fire") PORT_CODE(KEY_X) PORT_IMPULSE(1) PORT_PLAYER(1)
 	PORT_BIT( 0xfc, IP_ACTIVE_HIGH, IPT_UNUSED )
 
 	PORT_START("GRANBLADE_MODE")
 	// The physical weapon retains its Blade or Gran Magnum form after transformation.
-	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON10 ) PORT_NAME("Transform Granblade (Blade / Gran Magnum)") PORT_CODE(KEYCODE_C) PORT_TOGGLE PORT_PLAYER(1)
+	PORT_BIT( 0x01, IP_ACTIVE_HIGH, IPT_BUTTON10 ) PORT_NAME("Transform Granblade (Blade / Gran Magnum)") PORT_CODE(KEY_C) PORT_TOGGLE PORT_PLAYER(1)
 	PORT_BIT( 0xfe, IP_ACTIVE_HIGH, IPT_UNUSED )
 
 	PORT_START("GRANBLADE_POWER")

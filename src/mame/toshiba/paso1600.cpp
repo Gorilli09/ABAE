@@ -97,10 +97,10 @@ uint32_t paso1600_state::screen_update_paso1600(screen_device &screen, bitmap_in
 #if 0
 	static int test_x;
 
-	if(machine().input().code_pressed(KEYCODE_Z))
+	if(machine().input().code_pressed(KEY_Z))
 		test_x++;
 
-	if(machine().input().code_pressed(KEYCODE_X))
+	if(machine().input().code_pressed(KEY_X))
 		test_x--;
 
 	popmessage("%d",test_x);

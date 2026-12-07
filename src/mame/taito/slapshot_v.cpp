@@ -423,31 +423,31 @@ u32 slapshot_state::screen_update(screen_device &screen, bitmap_ind16 &bitmap, c
 	u8 spritepri[4];
 
 #ifdef MAME_DEBUG
-	if (machine().input().code_pressed_once (KEYCODE_Z))
+	if (machine().input().code_pressed_once (KEY_Z))
 	{
 		m_dislayer[0] ^= 1;
 		popmessage("bg0: %01x",m_dislayer[0]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_X))
+	if (machine().input().code_pressed_once (KEY_X))
 	{
 		m_dislayer[1] ^= 1;
 		popmessage("bg1: %01x",m_dislayer[1]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_C))
+	if (machine().input().code_pressed_once (KEY_C))
 	{
 		m_dislayer[2] ^= 1;
 		popmessage("bg2: %01x",m_dislayer[2]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_V))
+	if (machine().input().code_pressed_once (KEY_V))
 	{
 		m_dislayer[3] ^= 1;
 		popmessage("bg3: %01x",m_dislayer[3]);
 	}
 
-	if (machine().input().code_pressed_once (KEYCODE_B))
+	if (machine().input().code_pressed_once (KEY_B))
 	{
 		m_dislayer[4] ^= 1;
 		popmessage("text: %01x",m_dislayer[4]);

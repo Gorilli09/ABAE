@@ -369,7 +369,7 @@ static INPUT_PORTS_START( wardner )
 	PORT_INCLUDE( wardner_generic )
 
 	PORT_MODIFY("P1")
-	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Skip Video RAM Tests") PORT_CODE(KEYCODE_0)
+	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Skip Video RAM Tests") PORT_CODE(KEY_0)
 	// actually player 1 button 3 - not used in gameplay
 	// code at 0x6d25 ('wardner'), 0x6d2f ('wardnerj') or 0x6d2c ('pyros')
 INPUT_PORTS_END

@@ -228,10 +228,10 @@ uint32_t zeus2_device::screen_update(screen_device &screen, bitmap_rgb32 &bitmap
 
 	int x, y;
 
-	//if (machine().input().code_pressed(KEYCODE_DOWN)) { zbase += machine().input().code_pressed(KEYCODE_LSHIFT) ? 0x10 : 1; popmessage("Zbase = %f", (double)zbase); }
-	//if (machine().input().code_pressed(KEYCODE_UP)) { zbase -= machine().input().code_pressed(KEYCODE_LSHIFT) ? 0x10 : 1; popmessage("Zbase = %f", (double)zbase); }
+	//if (machine().input().code_pressed(KEY_DOWN)) { zbase += machine().input().code_pressed(KEY_LSHIFT) ? 0x10 : 1; popmessage("Zbase = %f", (double)zbase); }
+	//if (machine().input().code_pressed(KEY_UP)) { zbase -= machine().input().code_pressed(KEY_LSHIFT) ? 0x10 : 1; popmessage("Zbase = %f", (double)zbase); }
 
-	//if (!machine().input().code_pressed(KEYCODE_W))
+	//if (!machine().input().code_pressed(KEY_W))
 	if (1)
 	{
 		/* normal update case */
@@ -246,10 +246,10 @@ uint32_t zeus2_device::screen_update(screen_device &screen, bitmap_rgb32 &bitmap
 		/* waveram drawing case */
 		const uint32_t *base;
 
-		if (machine().input().code_pressed(KEYCODE_DOWN)) yoffs += machine().input().code_pressed(KEYCODE_LSHIFT) ? 0x1000 : 40;
-		if (machine().input().code_pressed(KEYCODE_UP)) yoffs -= machine().input().code_pressed(KEYCODE_LSHIFT) ? 0x1000 : 40;
-		if (machine().input().code_pressed(KEYCODE_LEFT) && texel_width > 4) { texel_width >>= 1; while (machine().input().code_pressed(KEYCODE_LEFT)) ; }
-		if (machine().input().code_pressed(KEYCODE_RIGHT) && texel_width < 512) { texel_width <<= 1; while (machine().input().code_pressed(KEYCODE_RIGHT)) ; }
+		if (machine().input().code_pressed(KEY_DOWN)) yoffs += machine().input().code_pressed(KEY_LSHIFT) ? 0x1000 : 40;
+		if (machine().input().code_pressed(KEY_UP)) yoffs -= machine().input().code_pressed(KEY_LSHIFT) ? 0x1000 : 40;
+		if (machine().input().code_pressed(KEY_LEFT) && texel_width > 4) { texel_width >>= 1; while (machine().input().code_pressed(KEY_LEFT)) ; }
+		if (machine().input().code_pressed(KEY_RIGHT) && texel_width < 512) { texel_width <<= 1; while (machine().input().code_pressed(KEY_RIGHT)) ; }
 
 		if (yoffs < 0) yoffs = 0;
 		if (1) {
@@ -552,7 +552,7 @@ void zeus2_device::zeus2_register_update(offs_t offset, uint32_t oldval, int log
 		uint32_t temp = m_zeusbase[0x38];
 		m_zeusbase[0x38] = oldval;
 		screen().update_partial(screen().vpos());
-		log_fifo = machine().input().code_pressed(KEYCODE_L) | ALWAYS_LOG_FIFO;
+		log_fifo = machine().input().code_pressed(KEY_L) | ALWAYS_LOG_FIFO;
 		m_zeusbase[0x38] = temp;
 	}
 	break;
@@ -1592,20 +1592,20 @@ void zeus2_renderer::zeus2_draw_quad(const uint32_t *databuffer, uint32_t texdat
 		m_state->logerror("\n");
 #endif
 	}
-	//if (machine().input().code_pressed(KEYCODE_Q) && (m_state->m_renderRegs[0x5] != 0x1fdf00)) return;
-	//if (machine().input().code_pressed(KEYCODE_E) && (m_state->m_renderRegs[0x5] != 0x07f540)) return;
-	//if (machine().input().code_pressed(KEYCODE_R) && (m_state->m_renderRegs[0x5] != 0x081580)) return;
-	//if (machine().input().code_pressed(KEYCODE_T) && (m_state->m_renderRegs[0x5] != 0x14db00)) return;
-	//if (machine().input().code_pressed(KEYCODE_Y) && (m_state->m_renderRegs[0x5] != 0x14d880)) return;
-	//if (machine().input().code_pressed(KEYCODE_Q) && (texdata & 0xffff) == 0x119) return;
-	//if (machine().input().code_pressed(KEYCODE_E) && (texdata & 0xffff) == 0x01d) return;
-	//if (machine().input().code_pressed(KEYCODE_R) && (texdata & 0xffff) == 0x11d) return;
-	//if (machine().input().code_pressed(KEYCODE_T) && (texdata & 0xffff) == 0x05d) return;
-	//if (machine().input().code_pressed(KEYCODE_Y) && (texdata & 0xffff) == 0x0dd) return;
-	//if (machine().input().code_pressed(KEYCODE_U) && (texdata & 0xffff) == 0x119) return;
-	//if (machine().input().code_pressed(KEYCODE_I) && (texdata & 0xffff) == 0x119) return;
-	//if (machine().input().code_pressed(KEYCODE_O) && (texdata & 0xffff) == 0x119) return;
-	//if (machine().input().code_pressed(KEYCODE_L) && (texdata & 0x100)) return;
+	//if (machine().input().code_pressed(KEY_Q) && (m_state->m_renderRegs[0x5] != 0x1fdf00)) return;
+	//if (machine().input().code_pressed(KEY_E) && (m_state->m_renderRegs[0x5] != 0x07f540)) return;
+	//if (machine().input().code_pressed(KEY_R) && (m_state->m_renderRegs[0x5] != 0x081580)) return;
+	//if (machine().input().code_pressed(KEY_T) && (m_state->m_renderRegs[0x5] != 0x14db00)) return;
+	//if (machine().input().code_pressed(KEY_Y) && (m_state->m_renderRegs[0x5] != 0x14d880)) return;
+	//if (machine().input().code_pressed(KEY_Q) && (texdata & 0xffff) == 0x119) return;
+	//if (machine().input().code_pressed(KEY_E) && (texdata & 0xffff) == 0x01d) return;
+	//if (machine().input().code_pressed(KEY_R) && (texdata & 0xffff) == 0x11d) return;
+	//if (machine().input().code_pressed(KEY_T) && (texdata & 0xffff) == 0x05d) return;
+	//if (machine().input().code_pressed(KEY_Y) && (texdata & 0xffff) == 0x0dd) return;
+	//if (machine().input().code_pressed(KEY_U) && (texdata & 0xffff) == 0x119) return;
+	//if (machine().input().code_pressed(KEY_I) && (texdata & 0xffff) == 0x119) return;
+	//if (machine().input().code_pressed(KEY_O) && (texdata & 0xffff) == 0x119) return;
+	//if (machine().input().code_pressed(KEY_L) && (texdata & 0x100)) return;
 	//if (m_state->m_texmodeReg != 0x9b) return;
 
 	// PZr = (PZ * M22) + (PY * M21) + (PX * M20) + 0

@@ -18,7 +18,7 @@ DEFINE_DEVICE_TYPE(XAVIX_OMT_DRIVE, xavix_omt_drive_device, "xavix_omt_drive", "
 
 static INPUT_PORTS_START(omt_drive)
 	PORT_START("SEND")
-	PORT_BIT(0x01, IP_ACTIVE_HIGH, IPT_OTHER) PORT_NAME("Send Docked Drive Data") PORT_CODE(KEYCODE_B)
+	PORT_BIT(0x01, IP_ACTIVE_HIGH, IPT_OTHER) PORT_NAME("Send Docked Drive Data") PORT_CODE(KEY_B)
 		PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(xavix_omt_drive_device::send_changed), 0)
 INPUT_PORTS_END
 

@@ -400,19 +400,19 @@ u32 mcatadv_state::screen_update(screen_device &screen, bitmap_ind16 &bitmap, co
 	for (int i = 0; i <= 3; i++)
 	{
 	#ifdef MAME_DEBUG
-		if (!machine().input().code_pressed(KEYCODE_Q))
+		if (!machine().input().code_pressed(KEY_Q))
 	#endif
 			draw_tilemap_part(screen, 0, i | 0x8, bitmap, cliprect);
 
 	#ifdef MAME_DEBUG
-		if (!machine().input().code_pressed(KEYCODE_W))
+		if (!machine().input().code_pressed(KEY_W))
 	#endif
 			draw_tilemap_part(screen, 1, i | 0x8, bitmap, cliprect);
 	}
 
 	auto profile = g_profiler.start(PROFILER_USER1);
 #ifdef MAME_DEBUG
-	if (!machine().input().code_pressed(KEYCODE_E))
+	if (!machine().input().code_pressed(KEY_E))
 #endif
 		draw_sprites(screen, bitmap, cliprect);
 	return 0;

@@ -509,22 +509,22 @@ void nycaptor_state::draw_sprites(bitmap_ind16 &bitmap, const rectangle &cliprec
 
 void nycaptor_state::setmask()
 {
-	mKEY_MASK(KEYCODE_Q, 1); // bg
-	mKEY_MASK(KEYCODE_W, 2);
-	mKEY_MASK(KEYCODE_E, 4);
-	mKEY_MASK(KEYCODE_R, 8);
+	mKEY_MASK(KEY_Q, 1); // bg
+	mKEY_MASK(KEY_W, 2);
+	mKEY_MASK(KEY_E, 4);
+	mKEY_MASK(KEY_R, 8);
 
-	mKEY_MASK(KEYCODE_A, 0x10); // sprites
-	mKEY_MASK(KEYCODE_S, 0x20);
-	mKEY_MASK(KEYCODE_D, 0x40);
-	mKEY_MASK(KEYCODE_F, 0x80);
-	mKEY_MASK(KEYCODE_G, 0x100);
-	mKEY_MASK(KEYCODE_H, 0x200);
-	mKEY_MASK(KEYCODE_J, 0x400);
-	mKEY_MASK(KEYCODE_K, 0x800);
+	mKEY_MASK(KEY_A, 0x10); // sprites
+	mKEY_MASK(KEY_S, 0x20);
+	mKEY_MASK(KEY_D, 0x40);
+	mKEY_MASK(KEY_F, 0x80);
+	mKEY_MASK(KEY_G, 0x100);
+	mKEY_MASK(KEY_H, 0x200);
+	mKEY_MASK(KEY_J, 0x400);
+	mKEY_MASK(KEY_K, 0x800);
 
-	if (machine().input().code_pressed_once(KEYCODE_Z)) {m_mask = 0; m_bg_tilemap->mark_all_dirty();} // disable
-	if (machine().input().code_pressed_once(KEYCODE_X)) {m_mask |= 0x1000; m_bg_tilemap->mark_all_dirty();} // no layers
+	if (machine().input().code_pressed_once(KEY_Z)) {m_mask = 0; m_bg_tilemap->mark_all_dirty();} // disable
+	if (machine().input().code_pressed_once(KEY_X)) {m_mask |= 0x1000; m_bg_tilemap->mark_all_dirty();} // no layers
 }
 #endif
 

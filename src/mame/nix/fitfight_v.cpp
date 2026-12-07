@@ -117,13 +117,13 @@ uint32_t fitfight_state::screen_update_fitfight(screen_device &screen, bitmap_in
 	if (vblank > 0)
 		bitmap.fill(m_palette->black_pen(), cliprect);
 	else {
-//      if (machine().input().code_pressed(KEYCODE_Q))
+//      if (machine().input().code_pressed(KEY_Q))
 //          scrollbak = ((m_fof_a00000[0] & 0xff00) >> 5) - ((m_fof_700000[0] & 0x0038) >> 3);
-//      else if (machine().input().code_pressed(KEYCODE_W))
+//      else if (machine().input().code_pressed(KEY_W))
 //          scrollbak = ((m_fof_a00000[0] & 0xff00) >> 5) + ((m_fof_700000[0] & 0x01c0) >> 6);
-//      else if (machine().input().code_pressed(KEYCODE_E))
+//      else if (machine().input().code_pressed(KEY_E))
 //          scrollbak = ((m_fof_a00000[0] & 0xff00) >> 5) - ((m_fof_700000[0] & 0x01c0) >> 6);
-//      else if (machine().input().code_pressed(KEYCODE_R))
+//      else if (machine().input().code_pressed(KEY_R))
 //          scrollbak = ((m_fof_a00000[0] & 0xff00) >> 5) + ((m_fof_700000[0] & 0x0038) >> 3);
 //      else
 		scrollbak = ((m_fof_a00000[0] & 0xffe0) >> 5);
@@ -133,19 +133,19 @@ uint32_t fitfight_state::screen_update_fitfight(screen_device &screen, bitmap_in
 
 		draw_sprites(bitmap, cliprect, 0);
 
-//      if (machine().input().code_pressed(KEYCODE_A))
+//      if (machine().input().code_pressed(KEY_A))
 //          scrollmid = ((m_fof_900000[0] & 0xff00) >> 5) - ((m_fof_700000[0] & 0x01c0) >> 6);
-//      else if (machine().input().code_pressed(KEYCODE_S))
+//      else if (machine().input().code_pressed(KEY_S))
 //          scrollmid = ((m_fof_900000[0] & 0xff00) >> 5) + ((m_fof_700000[0] & 0x0038) >> 3);
-//      else if (machine().input().code_pressed(KEYCODE_D))
+//      else if (machine().input().code_pressed(KEY_D))
 //          scrollmid = ((m_fof_900000[0] & 0xff00) >> 5) - ((m_fof_700000[0] & 0x0038) >> 3);
-//      else if (machine().input().code_pressed(KEYCODE_F))
+//      else if (machine().input().code_pressed(KEY_F))
 //          scrollmid = ((m_fof_900000[0] & 0xff00) >> 5) + ((m_fof_700000[0] & 0x01c0) >> 6);
 //      else
 		scrollmid = ((m_fof_900000[0] & 0xffe0) >> 5);
 		m_fof_mid_tilemap->set_scrollx(0, scrollmid );
 		m_fof_mid_tilemap->set_scrolly(0, m_fof_900000[0] & 0xff);
-//      if (!machine().input().code_pressed(KEYCODE_F))
+//      if (!machine().input().code_pressed(KEY_F))
 		m_fof_mid_tilemap->draw(screen, bitmap, cliprect, 0, 0);
 
 		draw_sprites(bitmap, cliprect, 1);

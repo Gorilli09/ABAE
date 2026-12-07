@@ -302,7 +302,7 @@ void psikyosh_state::draw_single_tilemap(u8 const layer, bitmap_rgb32 &bitmap, c
 void psikyosh_state::draw_background(bitmap_rgb32 &bitmap, const rectangle &cliprect, u8 const req_pri)
 {
 #ifdef DEBUG_KEYS
-	int const lay_keys[8] = {KEYCODE_Q, KEYCODE_W, KEYCODE_E, KEYCODE_R};
+	int const lay_keys[8] = {KEY_Q, KEY_W, KEY_E, KEY_R};
 	bool lay_debug = false;
 	for (int i = 0; i <= 3; i++)
 	{
@@ -859,7 +859,7 @@ void psikyosh_state::get_sprites()
 
 void psikyosh_state::draw_sprites(bitmap_rgb32 &bitmap, const rectangle &cliprect, u8 const req_pri)
 {
-	input_code const spr_keys[8] = {KEYCODE_Y, KEYCODE_U, KEYCODE_I, KEYCODE_O};
+	input_code const spr_keys[8] = {KEY_Y, KEY_U, KEY_I, KEY_O};
 	bool spr_debug = false;
 #ifdef DEBUG_KEYS
 	for (int i = 0; i <= 3; i++)
@@ -1043,7 +1043,7 @@ u32 psikyosh_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, c
 	bool pri_debug = false;
 	bool sprites = true;
 	bool backgrounds = true;
-	input_code const pri_keys[8] = {KEYCODE_Z, KEYCODE_X, KEYCODE_C, KEYCODE_V, KEYCODE_B, KEYCODE_N, KEYCODE_M, KEYCODE_K};
+	input_code const pri_keys[8] = {KEY_Z, KEY_X, KEY_C, KEY_V, KEY_B, KEY_N, KEY_M, KEY_K};
 #ifdef DEBUG_KEYS
 	for (int i = 0; i <= 7; i++)
 	{
@@ -1051,10 +1051,10 @@ u32 psikyosh_state::screen_update(screen_device &screen, bitmap_rgb32 &bitmap, c
 			pri_debug = true;
 
 	}
-	if (machine().input().code_pressed(KEYCODE_G))
+	if (machine().input().code_pressed(KEY_G))
 		sprites = false;
 
-	if (machine().input().code_pressed(KEYCODE_H))
+	if (machine().input().code_pressed(KEY_H))
 		backgrounds = false;
 
 #endif

@@ -365,12 +365,12 @@ void sdl_osd_interface::customize_input_type_list(std::vector<input_type_entry> 
 		// alt-enter for fullscreen
 		case IPT_OSD_1:
 			entry.configure_osd("TOGGLE_FULLSCREEN", N_p("input-name", "Toggle Fullscreen"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_ENTER, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_ENTER, KEY_LALT);
 			break;
 
 		// page down for fastforward (must be OSD_3 as per src/emu/ui.c)
 		case IPT_UI_FAST_FORWARD:
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_PGDN);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_PGDN);
 			break;
 
 		// OSD hotkeys use LALT/LCTRL and start at F3, they start
@@ -381,53 +381,53 @@ void sdl_osd_interface::customize_input_type_list(std::vector<input_type_entry> 
 		// LALT-F10 to toggle OpenGL filtering
 		case IPT_OSD_5:
 			entry.configure_osd("TOGGLE_FILTER", N_p("input-name", "Toggle Filter"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F10, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F10, KEY_LALT);
 			break;
 
 		// add a Not LALT condition to the throttle key
 		case IPT_UI_THROTTLE:
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F10, input_seq::not_code, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F10, input_seq::not_code, KEY_LALT);
 			break;
 
 		// LALT-F8 to decrease OpenGL prescaling
 		case IPT_OSD_6:
 			entry.configure_osd("DECREASE_PRESCALE", N_p("input-name", "Decrease Prescaling"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F8, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F8, KEY_LALT);
 			break;
 
 		// add a Not LALT condition to the frameskip dec key
 		case IPT_UI_FRAMESKIP_DEC:
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F8, input_seq::not_code, KEYCODE_LALT, input_seq::not_code, KEYCODE_LSHIFT, input_seq::not_code, KEYCODE_RSHIFT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F8, input_seq::not_code, KEY_LALT, input_seq::not_code, KEY_LSHIFT, input_seq::not_code, KEY_RSHIFT);
 			break;
 
 		// LALT-F9 to increase OpenGL prescaling
 		case IPT_OSD_7:
 			entry.configure_osd("INCREASE_PRESCALE", N_p("input-name", "Increase Prescaling"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F9, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F9, KEY_LALT);
 			break;
 
 		// add a Not LALT condition to the load state key
 		case IPT_UI_FRAMESKIP_INC:
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F9, input_seq::not_code, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F9, input_seq::not_code, KEY_LALT);
 			break;
 
 		// LSHIFT-LALT-F12 for fullscreen video (BGFX)
 		case IPT_OSD_8:
 			entry.configure_osd("RENDER_AVI", N_p("input-name", "Record Rendered Video"));
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_F12, KEYCODE_LSHIFT, KEYCODE_LALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_F12, KEY_LSHIFT, KEY_LALT);
 			break;
 
 		// disable the config menu if the ALT key is down
 		// (allows ALT-TAB to switch between apps)
 		case IPT_UI_MENU:
-			entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_TAB, input_seq::not_code, KEYCODE_LALT, input_seq::not_code, KEYCODE_RALT);
+			entry.defseq(SEQ_TYPE_STANDARD).set(KEY_TAB, input_seq::not_code, KEY_LALT, input_seq::not_code, KEY_RALT);
 			break;
 
 #if defined(__APPLE__) && defined(__MACH__)
 		// 78-key Apple MacBook & Bluetooth keyboards have no right control key
 		case IPT_MAHJONG_SCORE:
 			if (entry.player() == 0)
-				entry.defseq(SEQ_TYPE_STANDARD).set(KEYCODE_SLASH);
+				entry.defseq(SEQ_TYPE_STANDARD).set(KEY_SLASH);
 			break;
 #endif
 

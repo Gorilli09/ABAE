@@ -177,7 +177,7 @@ void action_replay_mk2_device::regs_map(address_map &map)
 
 static INPUT_PORTS_START( action_replay )
 	PORT_START("button")
-	PORT_BIT(0x01, IP_ACTIVE_HIGH, IPT_OTHER) PORT_NAME("Freeze") PORT_CODE(KEYCODE_F12) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(action_replay_device_base::freeze), 0)
+	PORT_BIT(0x01, IP_ACTIVE_HIGH, IPT_OTHER) PORT_NAME("Freeze") PORT_CODE(KEY_F12) PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(action_replay_device_base::freeze), 0)
 INPUT_PORTS_END
 
 ioport_constructor action_replay_device_base::device_input_ports() const

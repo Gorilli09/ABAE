@@ -769,9 +769,9 @@ K053244_CB_MEMBER(tmnt2_k053245_base_state::lgtnfght_sprite_callback)
 K053244_CB_MEMBER(blswhstl_state::blswhstl_sprite_callback)
 {
 #if 0
-	if (machine().input().code_pressed(KEYCODE_Q) && (*color & 0x20)) *color = machine().rand();
-	if (machine().input().code_pressed(KEYCODE_W) && (*color & 0x40)) *color = machine().rand();
-	if (machine().input().code_pressed(KEYCODE_E) && (*color & 0x80)) *color = machine().rand();
+	if (machine().input().code_pressed(KEY_Q) && (*color & 0x20)) *color = machine().rand();
+	if (machine().input().code_pressed(KEY_W) && (*color & 0x40)) *color = machine().rand();
+	if (machine().input().code_pressed(KEY_E) && (*color & 0x80)) *color = machine().rand();
 #endif
 
 	int pri = 0x20 | ((color & 0x60) >> 2);

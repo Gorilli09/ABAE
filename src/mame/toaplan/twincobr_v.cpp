@@ -325,10 +325,10 @@ void twincobr_state::wardner_sprite_w(offs_t offset, u8 data)
 void twincobr_state::log_vram()
 {
 #if 0
-	if (machine().input().code_pressed(KEYCODE_M))
+	if (machine().input().code_pressed(KEY_M))
 	{
 		int tcode[4]{};
-		while (machine().input().code_pressed(KEYCODE_M)) ;
+		while (machine().input().code_pressed(KEY_M)) ;
 		logerror("Scrolls             BG-X BG-Y  FG-X FG-Y  TX-X  TX-Y\n");
 		logerror("------>             %04x %04x  %04x %04x  %04x  %04x\n",m_bgscrollx,m_bgscrolly,m_fgscrollx,m_fgscrolly,m_txscrollx,m_txscrolly);
 		for (offs_t tile_voffs = 0; tile_voffs < (m_txvideoram_size / 2); tile_voffs++)

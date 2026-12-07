@@ -349,12 +349,12 @@ bool menu_crosshair::handle(event const *ev)
 
 		// left decrements
 		case IPT_UI_LEFT:
-			newval -= machine().input().code_pressed(KEYCODE_LSHIFT) ? 10 : 1;
+			newval -= machine().input().code_pressed(KEY_LSHIFT) ? 10 : 1;
 			break;
 
 		// right increments
 		case IPT_UI_RIGHT:
-			newval += machine().input().code_pressed(KEYCODE_LSHIFT) ? 10 : 1;
+			newval += machine().input().code_pressed(KEY_LSHIFT) ? 10 : 1;
 			break;
 		}
 

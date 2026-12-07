@@ -344,7 +344,7 @@ static INPUT_PORTS_START( astron )
 	PORT_START("IN0")
 	PORT_BIT ( 0x01, IP_ACTIVE_LOW, IPT_COIN1 )                                           /* SW0 = nonJAMMA pin 15 = coin1 & coin2 (?) */
 	PORT_BIT ( 0x02, IP_ACTIVE_LOW, IPT_UNUSED )                                          /* SW1 = nonJAMMA pin S  = unused (maybe coin2?) */
-	PORT_BIT ( 0x04, IP_ACTIVE_LOW, IPT_TEST ) PORT_NAME("TEST") PORT_CODE(KEYCODE_F1) /* SW2 = nonJAMMA pin T  = test switch */
+	PORT_BIT ( 0x04, IP_ACTIVE_LOW, IPT_TEST ) PORT_NAME("TEST") PORT_CODE(KEY_F1) /* SW2 = nonJAMMA pin T  = test switch */
 	PORT_BIT ( 0x08, IP_ACTIVE_LOW, IPT_TEST )                                         /* SW3 = nonJAMMA pin 16 = service switch */
 	PORT_BIT ( 0x10, IP_ACTIVE_LOW, IPT_START1 )                                          /* SW4 = nonJAMMA pin 8  = start */
 	PORT_BIT ( 0x20, IP_ACTIVE_LOW, IPT_UNUSED )                                          /* SW5 = nonJAMMA pin J  = unused? */

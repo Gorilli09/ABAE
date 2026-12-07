@@ -878,8 +878,8 @@ void adam_state::adam_io(address_map &map)
 
 static INPUT_PORTS_START( adam )
 	PORT_START("RESET") // switches on either side of cartridge slot
-	PORT_BIT(1, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("Computer Reset") PORT_CODE(KEYCODE_F11) PORT_WRITE_LINE_MEMBER(FUNC(adam_state::computer_reset_w))
-	PORT_BIT(2, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("Cartridge Reset") PORT_CODE(KEYCODE_F12) PORT_WRITE_LINE_MEMBER(FUNC(adam_state::game_reset_w))
+	PORT_BIT(1, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("Computer Reset") PORT_CODE(KEY_F11) PORT_WRITE_LINE_MEMBER(FUNC(adam_state::computer_reset_w))
+	PORT_BIT(2, IP_ACTIVE_LOW, IPT_OTHER) PORT_NAME("Cartridge Reset") PORT_CODE(KEY_F12) PORT_WRITE_LINE_MEMBER(FUNC(adam_state::game_reset_w))
 INPUT_PORTS_END
 
 

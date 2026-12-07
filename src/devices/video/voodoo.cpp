@@ -2711,7 +2711,7 @@ int voodoo_1_device::update_common(bitmap_rgb32 &bitmap, const rectangle &clipre
 
 	// select the buffer to draw
 	int drawbuf = m_frontbuf;
-	if (DEBUG_BACKBUF && machine().input().code_pressed(KEYCODE_L))
+	if (DEBUG_BACKBUF && machine().input().code_pressed(KEY_L))
 		drawbuf = m_backbuf;
 
 	// copy from the current front buffer
@@ -2729,11 +2729,11 @@ int voodoo_1_device::update_common(bitmap_rgb32 &bitmap, const rectangle &clipre
 	}
 
 	// update stats display
-	if (DEBUG_STATS && m_stats.update_display_state(machine().input().code_pressed(KEYCODE_BACKSLASH)))
+	if (DEBUG_STATS && m_stats.update_display_state(machine().input().code_pressed(KEY_BACKSLASH)))
 		popmessage(m_stats.string(), 0, 0);
 
 	// overwrite with the depth buffer if debugging and the ENTER key is pressed
-	if (DEBUG_DEPTH && machine().input().code_pressed(KEYCODE_ENTER))
+	if (DEBUG_DEPTH && machine().input().code_pressed(KEY_ENTER))
 		for (s32 y = cliprect.min_y; y <= cliprect.max_y; y++)
 		{
 			u16 const *const src = aux_buffer() + (y - m_yoffs) * rowpixels - m_xoffs;

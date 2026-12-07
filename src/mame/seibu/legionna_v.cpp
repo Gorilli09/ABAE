@@ -347,7 +347,7 @@ u32 legionna_state::screen_update_legionna(screen_device &screen, bitmap_ind16 &
 	if (BIT(~m_layer_disable, 4))
 		m_spritegen->draw_sprites(screen, bitmap, cliprect, m_spriteram, m_spriteram.bytes());
 
-	//if (machine().input().code_pressed_once(KEYCODE_Z))
+	//if (machine().input().code_pressed_once(KEY_Z))
 	//  if (m_raiden2cop) m_raiden2cop->dump_table();
 
 	return 0;
@@ -368,7 +368,7 @@ u32 legionna_state::screen_update_heatbrl(screen_device &screen, bitmap_ind16 &b
 	if (BIT(~m_layer_disable, 4))
 		m_spritegen->draw_sprites(screen, bitmap, cliprect, m_spriteram, m_spriteram.bytes());
 
-	//if (machine().input().code_pressed_once(KEYCODE_Z))
+	//if (machine().input().code_pressed_once(KEY_Z))
 	//  if (m_raiden2cop) m_raiden2cop->dump_table();
 
 	return 0;
@@ -389,7 +389,7 @@ u32 legionna_state::screen_update_godzilla(screen_device &screen, bitmap_ind16 &
 	if (BIT(~m_layer_disable, 4))
 		m_spritegen->draw_sprites(screen, bitmap, cliprect, m_spriteram, m_spriteram.bytes());
 
-	//if (machine().input().code_pressed_once(KEYCODE_Z))
+	//if (machine().input().code_pressed_once(KEY_Z))
 	//  if (m_raiden2cop) m_raiden2cop->dump_table();
 
 
@@ -409,7 +409,7 @@ u32 legionna_state::screen_update_grainbow(screen_device &screen, bitmap_ind16 &
 	if (BIT(~m_layer_disable, 4))
 		m_spritegen->draw_sprites(screen, bitmap, cliprect, m_spriteram, m_spriteram.bytes());
 
-	//if (machine().input().code_pressed_once(KEYCODE_Z))
+	//if (machine().input().code_pressed_once(KEY_Z))
 	//  if (m_raiden2cop) m_raiden2cop->dump_table();
 
 	return 0;

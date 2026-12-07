@@ -890,7 +890,7 @@ u32 cv1k_blitter_device::screen_update(screen_device &screen, bitmap_rgb32 &bitm
 	int curr_height = m_curr_screen_height;
 	rectangle curr_visarea = m_curr_screen_visarea;
 
-	if (machine().input().code_pressed_once(KEYCODE_T)) m_debug_vram_view_en = !m_debug_vram_view_en;
+	if (machine().input().code_pressed_once(KEY_T)) m_debug_vram_view_en = !m_debug_vram_view_en;
 	if (m_debug_vram_view_en)
 	{
 		curr_width = 8192;

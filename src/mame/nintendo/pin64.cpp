@@ -290,10 +290,10 @@ void pin64_t::mark_frame(running_machine& machine) {
 	}
 
 #if PIN64_ENABLE_CAPTURE
-	if (machine.input().code_pressed_once(KEYCODE_N) && !m_capture_file) {
+	if (machine.input().code_pressed_once(KEY_N) && !m_capture_file) {
 		start(1);
 		machine.popmessage("Capturing PIN64 snapshot to pin64_%d.cap", m_capture_index - 1);
-	} else if (machine.input().code_pressed_once(KEYCODE_M)) {
+	} else if (machine.input().code_pressed_once(KEY_M)) {
 		if (m_capture_file) {
 			finish();
 			machine.popmessage("Done recording.");

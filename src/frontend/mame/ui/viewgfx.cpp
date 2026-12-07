@@ -565,9 +565,9 @@ private:
 		static int scroll_step(running_machine &machine)
 		{
 			auto &input = machine.input();
-			if (input.code_pressed(KEYCODE_LCONTROL) || input.code_pressed(KEYCODE_RCONTROL))
+			if (input.code_pressed(KEY_LCONTROL) || input.code_pressed(KEY_RCONTROL))
 				return 64;
-			else if (input.code_pressed(KEYCODE_LSHIFT) || input.code_pressed(KEYCODE_RSHIFT))
+			else if (input.code_pressed(KEY_LSHIFT) || input.code_pressed(KEY_RSHIFT))
 				return 1;
 			else
 				return 8;
@@ -731,9 +731,9 @@ void gfx_viewer::palette::handle_keys(running_machine &machine)
 	int const screencount = rowcount * rowcount;
 
 	// handle keyboard navigation
-	bool const alt_pressed = machine.input().code_pressed(KEYCODE_LALT) || machine.input().code_pressed(KEYCODE_RALT);
-	bool const ctrl_pressed = machine.input().code_pressed(KEYCODE_LCONTROL) || machine.input().code_pressed(KEYCODE_RCONTROL);
-	bool const shift_pressed = machine.input().code_pressed(KEYCODE_LSHIFT) || machine.input().code_pressed(KEYCODE_RSHIFT);
+	bool const alt_pressed = machine.input().code_pressed(KEY_LALT) || machine.input().code_pressed(KEY_RALT);
+	bool const ctrl_pressed = machine.input().code_pressed(KEY_LCONTROL) || machine.input().code_pressed(KEY_RCONTROL);
+	bool const shift_pressed = machine.input().code_pressed(KEY_LSHIFT) || machine.input().code_pressed(KEY_RSHIFT);
 
 	if (input.pressed_repeat(IPT_UI_UP, 4))
 		m_offset -= shift_pressed ? 1 : rowcount;
@@ -758,9 +758,9 @@ void gfx_viewer::palette::handle_keys(running_machine &machine)
 
 bool gfx_viewer::gfxset::handle_keys(running_machine &machine, int xcells, int ycells)
 {
-	bool const alt_pressed = machine.input().code_pressed(KEYCODE_LALT) || machine.input().code_pressed(KEYCODE_RALT);
-	bool const ctrl_pressed = machine.input().code_pressed(KEYCODE_LCONTROL) || machine.input().code_pressed(KEYCODE_RCONTROL);
-	bool const shift_pressed = machine.input().code_pressed(KEYCODE_LSHIFT) || machine.input().code_pressed(KEYCODE_RSHIFT);
+	bool const alt_pressed = machine.input().code_pressed(KEY_LALT) || machine.input().code_pressed(KEY_RALT);
+	bool const ctrl_pressed = machine.input().code_pressed(KEY_LCONTROL) || machine.input().code_pressed(KEY_RCONTROL);
+	bool const shift_pressed = machine.input().code_pressed(KEY_LSHIFT) || machine.input().code_pressed(KEY_RSHIFT);
 
 	auto &input = machine.ui_input();
 	bool result = false;

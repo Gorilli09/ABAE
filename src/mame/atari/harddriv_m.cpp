@@ -633,7 +633,7 @@ void harddriv_state::hd68k_adsp_buffer_w(offs_t offset, uint16_t data, uint16_t 
 
 TIMER_CALLBACK_MEMBER(harddriv_state::deferred_adsp_bank_switch)
 {
-	if (LOG_COMMANDS && m_m68k_adsp_buffer_bank != param && machine().input().code_pressed(KEYCODE_L))
+	if (LOG_COMMANDS && m_m68k_adsp_buffer_bank != param && machine().input().code_pressed(KEY_L))
 	{
 		static FILE *commands;
 		if (!commands) commands = fopen("commands.log", "w");

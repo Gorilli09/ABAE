@@ -1746,7 +1746,7 @@ static INPUT_PORTS_START( vimana )
 
 	/* P1 : 0x44000b.b */
 	PORT_MODIFY("P1")
-	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Fast Scrolling") PORT_CODE(KEYCODE_F1)   /* see notes */
+	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_OTHER ) PORT_NAME("Fast Scrolling") PORT_CODE(KEY_F1)   /* see notes */
 
 	/* P2 : 0x44000d.b */
 	/* SYSTEM : 0x440009.b */

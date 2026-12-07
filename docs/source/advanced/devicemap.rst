@@ -39,8 +39,8 @@ here.
 The ``controller`` attribute specifies the input token for the input device type
 (i.e. ``JOYCODE``, ``GUNCODE``, ``MOUSECODE``) and number to assign to the
 device, separated by an underscore.  Numbering starts from 1.  For example the
-token for the first joystick device will be ``JOYCODE_1``, the second will be
-``JOYCODE_2``, and so on.
+token for the first joystick device will be ``JOY_1``, the second will be
+``JOY_2``, and so on.
 
 
 Example
@@ -51,14 +51,14 @@ Here’s an example:
 |       <mameconfig version="10">
 |           <system name="default">
 |               <input>
-|                   **<mapdevice device="VID_D209&amp;PID_1601" controller="GUNCODE_1" />**
-|                   **<mapdevice device="VID_D209&amp;PID_1602" controller="GUNCODE_2" />**
-|                   **<mapdevice device="XInput Player 1" controller="JOYCODE_1" />**
-|                   **<mapdevice device="XInput Player 2" controller="JOYCODE_2" />**
+|                   **<mapdevice device="VID_D209&amp;PID_1601" controller="GUN_1" />**
+|                   **<mapdevice device="VID_D209&amp;PID_1602" controller="GUN_2" />**
+|                   **<mapdevice device="XInput Player 1" controller="JOY_1" />**
+|                   **<mapdevice device="XInput Player 2" controller="JOY_2" />**
 |
 |                   <port type="P1_JOYSTICK_UP">
 |                       <newseq type="standard">
-|                           JOYCODE_1_YAXIS_UP_SWITCH OR KEYCODE_8PAD
+|                           JOY_1_YAXIS_UP_SWITCH OR KEY_8PAD
 |                       </newseq>
 |                   </port>
 |                   ...

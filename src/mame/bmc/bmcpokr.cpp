@@ -323,12 +323,12 @@ uint32_t bmcpokr_state::screen_update(screen_device &screen, bitmap_ind16 &bitma
 	int layers_ctrl = -1;
 
 #ifdef MAME_DEBUG
-	if (screen.machine().input().code_pressed(KEYCODE_Z))
+	if (screen.machine().input().code_pressed(KEY_Z))
 	{
 		int msk = 0;
-		if (screen.machine().input().code_pressed(KEYCODE_Q))   msk |= 1;
-		if (screen.machine().input().code_pressed(KEYCODE_W))   msk |= 2;
-		if (screen.machine().input().code_pressed(KEYCODE_A))   msk |= 4;
+		if (screen.machine().input().code_pressed(KEY_Q))   msk |= 1;
+		if (screen.machine().input().code_pressed(KEY_W))   msk |= 2;
+		if (screen.machine().input().code_pressed(KEY_A))   msk |= 4;
 		if (msk != 0) layers_ctrl &= msk;
 	}
 #endif
@@ -913,7 +913,7 @@ static INPUT_PORTS_START( mjmaglmp )
 
 	PORT_BIT( 0x0040, IP_ACTIVE_LOW, IPT_COIN2          ) // NOTE
 	PORT_BIT( 0x0080, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT  ) // KEY DOWN
-	PORT_BIT( 0x0100, IP_ACTIVE_LOW, IPT_OTHER ) PORT_NAME("Pay Out") PORT_CODE(KEYCODE_O) // PAY
+	PORT_BIT( 0x0100, IP_ACTIVE_LOW, IPT_OTHER ) PORT_NAME("Pay Out") PORT_CODE(KEY_O) // PAY
 	PORT_BIT( 0x0200, IP_ACTIVE_HIGH,IPT_CUSTOM        ) PORT_READ_LINE_MEMBER(FUNC(bmcpokr_state::hopper_r))  // HOPPER
 	PORT_SERVICE_NO_TOGGLE( 0x0400, IP_ACTIVE_LOW       ) // ACCOUNT
 	PORT_BIT( 0x0800, IP_ACTIVE_LOW, IPT_SERVICE1       ) PORT_NAME("Reset") // RESET
@@ -1023,7 +1023,7 @@ static INPUT_PORTS_START( fengyunh )
 
 	PORT_BIT( 0x0040, IP_ACTIVE_LOW, IPT_COIN2          ) // NOTE
 	PORT_BIT( 0x0080, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT  ) // KEY DOWN
-	PORT_BIT( 0x0100, IP_ACTIVE_LOW, IPT_OTHER ) PORT_NAME("Pay Out") PORT_CODE(KEYCODE_O) // PAY
+	PORT_BIT( 0x0100, IP_ACTIVE_LOW, IPT_OTHER ) PORT_NAME("Pay Out") PORT_CODE(KEY_O) // PAY
 	PORT_BIT( 0x0200, IP_ACTIVE_HIGH,IPT_CUSTOM        ) PORT_READ_LINE_MEMBER(FUNC(bmcpokr_state::hopper_r))  // HOPPER
 	PORT_SERVICE_NO_TOGGLE( 0x0400, IP_ACTIVE_LOW       ) // ACCOUNT
 	PORT_BIT( 0x0800, IP_ACTIVE_LOW, IPT_SERVICE1       ) PORT_NAME("Reset") // RESET
@@ -1249,7 +1249,7 @@ static INPUT_PORTS_START( xyddzhh )
 	PORT_BIT( 0x0020, IP_ACTIVE_LOW, IPT_BUTTON1 )        PORT_CONDITION("DSW2",0x01,EQUALS,0x00) // choose
 	PORT_BIT( 0x0040, IP_ACTIVE_LOW, IPT_GAMBLE_KEYIN )
 	PORT_BIT( 0x0080, IP_ACTIVE_LOW, IPT_GAMBLE_KEYOUT )
-	PORT_BIT( 0x0100, IP_ACTIVE_LOW, IPT_GAMBLE_PAYOUT )  PORT_CODE(KEYCODE_O)
+	PORT_BIT( 0x0100, IP_ACTIVE_LOW, IPT_GAMBLE_PAYOUT )  PORT_CODE(KEY_O)
 	PORT_BIT( 0x0200, IP_ACTIVE_HIGH,IPT_CUSTOM )         PORT_READ_LINE_MEMBER(FUNC(bmcpokr_state::hopper_r))
 	PORT_SERVICE_NO_TOGGLE( 0x0400, IP_ACTIVE_LOW )
 	PORT_BIT( 0x0800, IP_ACTIVE_LOW, IPT_SERVICE1 )

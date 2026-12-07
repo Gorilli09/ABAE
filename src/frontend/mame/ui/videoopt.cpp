@@ -368,7 +368,7 @@ bool menu_video_options::handle(event const *ev)
 					auto timeout = ui().pointer_activity_timeout(m_config_target.index());
 					if (timeout >= std::chrono::milliseconds(100))
 					{
-						bool const shift_pressed = machine().input().code_pressed(KEYCODE_LSHIFT) || machine().input().code_pressed(KEYCODE_RSHIFT);
+						bool const shift_pressed = machine().input().code_pressed(KEY_LSHIFT) || machine().input().code_pressed(KEY_RSHIFT);
 						std::chrono::milliseconds const increment(shift_pressed ? 100 : 1'000);
 						auto const remainder = timeout % increment;
 						timeout -= remainder.count() ? remainder : increment;
@@ -392,7 +392,7 @@ bool menu_video_options::handle(event const *ev)
 					}
 					else
 					{
-						bool const shift_pressed = machine().input().code_pressed(KEYCODE_LSHIFT) || machine().input().code_pressed(KEYCODE_RSHIFT);
+						bool const shift_pressed = machine().input().code_pressed(KEY_LSHIFT) || machine().input().code_pressed(KEY_RSHIFT);
 						int const increment(shift_pressed ? 100 : 1'000);
 						ui().set_pointer_activity_timeout(
 								m_config_target.index(),

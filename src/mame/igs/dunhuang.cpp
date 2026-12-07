@@ -212,11 +212,11 @@ uint32_t dunhuang_state::screen_update(screen_device &screen, bitmap_ind16 &bitm
 	int layers_ctrl = -1;
 
 #if DUNHUANG_DEBUG
-	if (machine().input().code_pressed(KEYCODE_Z))
+	if (machine().input().code_pressed(KEY_Z))
 	{
 		int msk = 0;
-		if (machine().input().code_pressed(KEYCODE_Q))  msk |= 1;
-		if (machine().input().code_pressed(KEYCODE_W))  msk |= 2;
+		if (machine().input().code_pressed(KEY_Q))  msk |= 1;
+		if (machine().input().code_pressed(KEY_W))  msk |= 2;
 		if (msk != 0) layers_ctrl &= msk;
 	}
 #endif
