@@ -810,11 +810,11 @@ public class SDLActivity extends Activity implements View.OnSystemUiVisibilityCh
 
         int keyCode = event.getKeyCode();
         // Ignore certain special keys so they're handled by Android
-        if (keyCode == KeyEvent.KEY_VOLUME_DOWN ||
-            keyCode == KeyEvent.KEY_VOLUME_UP ||
-            keyCode == KeyEvent.KEY_CAMERA ||
-            keyCode == KeyEvent.KEY_ZOOM_IN || /* API 11 */
-            keyCode == KeyEvent.KEY_ZOOM_OUT /* API 11 */
+        if (keyCode == KeyEvent.KEYCODE_VOLUME_DOWN ||
+            keyCode == KeyEvent.KEYCODE_VOLUME_UP ||
+            keyCode == KeyEvent.KEYCODE_CAMERA ||
+            keyCode == KeyEvent.KEYCODE_ZOOM_IN || /* API 11 */
+            keyCode == KeyEvent.KEYCODE_ZOOM_OUT /* API 11 */
             ) {
             return false;
         }
@@ -1463,7 +1463,7 @@ public class SDLActivity extends Activity implements View.OnSystemUiVisibilityCh
             return false;
         }
 
-        return event.isPrintingKey() || event.getKeyCode() == KeyEvent.KEY_SPACE;
+        return event.isPrintingKey() || event.getKeyCode() == KeyEvent.KEYCODE_SPACE;
     }
 
     public static boolean handleKeyEvent(View v, int keyCode, KeyEvent event, InputConnection ic) {
@@ -1509,12 +1509,12 @@ public class SDLActivity extends Activity implements View.OnSystemUiVisibilityCh
             } else {
                 // on some devices key events are sent for mouse BUTTON_BACK/FORWARD presses
                 // they are ignored here because sending them as mouse input to SDL is messy
-                if ((keyCode == KeyEvent.KEY_BACK) || (keyCode == KeyEvent.KEY_FORWARD)) {
+                if ((keyCode == KeyEvent.KEYCODE_BACK) || (keyCode == KeyEvent.KEYCODE_FORWARD)) {
                     switch (event.getAction()) {
                     case KeyEvent.ACTION_DOWN:
                     case KeyEvent.ACTION_UP:
                         // mark the event as handled or it will be handled by system
-                        // handling KEY_BACK by system will call onBackPressed()
+                        // handling KEYCODE_BACK by system will call onBackPressed()
                         return true;
                     }
                 }
@@ -1711,10 +1711,10 @@ public class SDLActivity extends Activity implements View.OnSystemUiVisibilityCh
             if (buttonFlags[i] != 0) {
                 // see SDL_messagebox.h
                 if ((buttonFlags[i] & 0x00000001) != 0) {
-                    mapping.put(KeyEvent.KEY_ENTER, button);
+                    mapping.put(KeyEvent.KEYCODE_ENTER, button);
                 }
                 if ((buttonFlags[i] & 0x00000002) != 0) {
-                    mapping.put(KeyEvent.KEY_ESCAPE, button); /* API 11 */
+                    mapping.put(KeyEvent.KEYCODE_ESCAPE, button); /* API 11 */
                 }
             }
             button.setText(buttonTexts[i]);

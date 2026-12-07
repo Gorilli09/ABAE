@@ -38,7 +38,7 @@ class SDLInputConnection extends BaseInputConnection
          * as we do with physical keyboards, let's just use it to hide the keyboard.
          */
 
-        if (event.getKeyCode() == KeyEvent.KEY_ENTER) {
+        if (event.getKeyCode() == KeyEvent.KEYCODE_ENTER) {
             if (SDLActivity.onNativeSoftReturnKey()) {
                 return true;
             }
